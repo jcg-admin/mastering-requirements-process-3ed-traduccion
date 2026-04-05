@@ -1,0 +1,49 @@
+=================================================================
+FASE 0 — LÍNEA BASE: cap01 / part0000.html (Title Page)
+=================================================================
+Archivo : part0000.html
+Bytes   : 1021
+Líneas  : 12
+
+Encoding    : ['UTF-8']
+Párrafos <p>: 5
+  P000 class='subtitle': 'Getting Requirements Right'
+  P001 class='edition': 'Third Edition'
+  P002 class='author': 'Suzanne RobertsonJames Robertson'
+  P003 class='publisher': ''
+  P004 class='publisher1': 'Upper Saddle River, NJ &#8226; Boston &#8226; Indianapolis &#8226; San'
+
+Headings    : 1
+  <h1> id='title': 'Mastering the Requirements Process'
+
+Imágenes    : 1
+  src='../Images/image00483.jpeg'  alt='Image'
+
+IDs (anclas): ['title', 'page_iii']
+
+CSS links   : ['../Styles/style0001.css']
+XPGT (Adobe): ['page-template.xpgt']
+
+<title>     : 'Title Page'
+
+Entidades   : {'&#8226;'}
+<br/>       : 3
+
+=================================================================
+RESUMEN
+=================================================================
+  Párrafos      : 5
+  Headings      : 1
+  Imágenes      : 1
+  IDs (anclas)  : 2
+  <br/>         : 3
+  Entidades HTML: {'&#8226;'}
+
+  Elementos traducibles:
+    <title>: 'Title Page'
+    <h1>: 'Mastering the Requirements Process'  → EVALUAR
+    P000 [subtitle]: 'Getting Requirements Right'  → EVALUAR
+    P001 [edition]: 'Third Edition'  → EVALUAR
+    P002 [author]: 'Suzanne RobertsonJames Robertson'  → EVALUAR
+    P003 [publisher]: ''  → EVALUAR
+    P004 [publisher1]: 'Upper Saddle River, NJ &#8226; Boston &#8226; Indianapolis &'  → EVALUAR
