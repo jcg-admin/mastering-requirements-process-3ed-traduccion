@@ -1,0 +1,60 @@
+=================================================================
+FASE 1 — ANÁLISIS DE ESTRUCTURA: cap00 / cover_page.html
+=================================================================
+Archivo : cover_page.html
+Bytes   : 656
+Líneas  : 16
+
+── 1. ENCABEZADOS ──
+  <h1>: (ninguno)
+  <h2>: (ninguno)
+  <h3>: (ninguno)
+  <h4>: (ninguno)
+
+── 2. PÁRRAFOS <p> ──
+  (ninguno)
+
+── 3. IMÁGENES ──
+  [línea  12] SVG xlink:href: '../Images/cover00669.jpeg'
+
+── 4. IDs (anclas) ──
+  (ninguno)
+
+── 5. ATRIBUTOS DE IDIOMA ──
+  [línea   1] lang=='en'
+  [línea   1] xml:lang=='en'
+
+── 6. <title> ──
+  [línea   3] <title>: 'Mastering the Requirements Process: Getting Requirements Right, Third Edition'
+
+── 7. SVG ──
+  SVG presente: 1 bloque
+  Atributos: xmlns="http://www.w3.org/2000/svg" height="100%" preserveAspectRatio="xMidYMid meet" version="1.1" viewBox="0 0 600 772" width="100%" xmlns:xlink="http://www.w3.org/1999/xlink"
+  Contenido: imagen embebida (xlink:href)
+
+── 8. CSS ──
+  <style> inline: 85 chars
+    'svg {padding: 0pt; margin:0pt}
+body { text-align: center; padding:0pt; margin: 0pt; }'
+
+=================================================================
+RESUMEN DE ACCIONES PARA FASE 3 (traducción)
+=================================================================
+
+  TRADUCIR:
+    <title> [línea 4]:
+      EN: 'Mastering the Requirements Process: Getting Requirements Right, Third Edition'
+      ES: 'Dominando el Proceso de Requisitos: Obteniendo los Requisitos Correctos, Tercera Edición'
+
+  CAMBIAR:
+    xml:lang='en'  →  xml:lang='es'
+
+  CONSERVAR (sin modificar):
+    - Toda la estructura SVG
+    - xlink:href='../Images/cover00669.jpeg'
+    - Atributos técnicos del SVG (viewBox, preserveAspectRatio, etc.)
+    - CSS inline (centrado de imagen)
+
+  ELEMENTOS TRADUCIBLES: 1 (<title>)
+  ELEMENTOS A MODIFICAR: 1 (xml:lang)
+  ELEMENTOS CONSERVADOS: todos los demás
