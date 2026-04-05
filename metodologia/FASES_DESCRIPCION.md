@@ -2,6 +2,22 @@
 # Proyecto: Mastering the Requirements Process (EN→ES)
 # Versión: 1.0
 
+
+---
+
+## Metodología de análisis aplicada
+
+Ver **METODOLOGIA_LLM.md** para el estándar completo. Resumen:
+- Análisis semántico completo (sin muestras ni aproximaciones)
+- Inventario exhaustivo de TODOS los elementos del archivo
+- Trazabilidad línea por línea: cada script produce `nombre.output.txt`
+- Reporte con correspondencias exactas y sin falsos positivos
+
+**Regla invariante:** `python3 script.py 2>&1 | tee script.output.txt`
+
+---
+
+
 ---
 
 ## Flujo completo
