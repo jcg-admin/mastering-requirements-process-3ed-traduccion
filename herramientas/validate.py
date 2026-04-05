@@ -98,7 +98,12 @@ def _get_orig_path(cap: str, nombre_split: str) -> Path:
 
 def validar_split(cap: str, nombre_split: str, verbose: bool = True) -> bool:
     orig_p = _get_orig_path(cap, nombre_split)
+    # La traducción puede ser .html aunque el original sea .xhtml
     trad_p = CAP_DIR / cap / 'fase3' / nombre_split
+    if not trad_p.exists():
+        trad_alt = trad_p.with_suffix('.html')
+        if trad_alt.exists():
+            trad_p = trad_alt
 
     if orig_p is None:
         if verbose:
@@ -139,10 +144,12 @@ def validar_split(cap: str, nombre_split: str, verbose: bool = True) -> bool:
 
 def validar_capitulo(cap: str) -> tuple[int, int]:
     """Retorna (n_pass, n_total)."""
-    indices = CAPITULO_MAP.get(cap, [])
-    if not indices:
+    valor = CAPITULO_MAP.get(cap)
+    if valor is None:
         print(f"  {cap}: no definido en CAPITULO_MAP")
         return 0, 0
+    # Normalizar: string → [string]  |  lista → lista
+    indices = [valor] if isinstance(valor, str) else valor
 
     print(f"\n── {cap} ──")
     ok = total = 0

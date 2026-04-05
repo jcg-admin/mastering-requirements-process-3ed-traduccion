@@ -1,0 +1,5 @@
+
+── cap00 ──
+  ✓ cover_page.xhtml: PASS  (0p orig / 0p trad)
+
+  1/1 PASS en cap00

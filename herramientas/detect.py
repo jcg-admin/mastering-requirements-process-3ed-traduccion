@@ -169,7 +169,8 @@ def main():
     resumen  = []
 
     for cap in caps_target:
-        indices = CAPITULO_MAP.get(cap, [])
+        valor   = CAPITULO_MAP.get(cap)
+        indices = [valor] if isinstance(valor, str) else (valor or [])
         splits  = [_nombre_split(i) for i in indices]
         cap_problemas = 0
         cap_ok = 0

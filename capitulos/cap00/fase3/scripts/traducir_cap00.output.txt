@@ -1,0 +1,39 @@
+=================================================================
+FASE 3 — TRADUCCIÓN: cap00 / cover_page.html
+=================================================================
+Fuente : /home/claude/mastering-requirements-process-3ed-traduccion/capitulos/cap00/fase0/cover_page.html
+Destino: /home/claude/mastering-requirements-process-3ed-traduccion/capitulos/cap00/fase3/cover_page.html
+
+  CAMBIO 1: xml:lang="en" → xml:lang="es"  ✓
+  CAMBIO 2: <title> traducido  ✓
+    EN: 'Mastering the Requirements Process: Getting Requirements Right, Third Edition'
+    ES: 'Dominando el Proceso de Requisitos: Obteniendo los Requisitos Correctos, Tercera Edición'
+
+── Verificación línea a línea ──
+  Línea  1 modificada:
+    ORIG: <?xml version="1.0" encoding="utf-8"?><!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+    TRAD: <?xml version="1.0" encoding="utf-8"?><!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">
+  Línea  3 modificada:
+    ORIG: <title>Mastering the Requirements Process: Getting Requirements Right, Third Edition</title>
+    TRAD: <title>Dominando el Proceso de Requisitos: Obteniendo los Requisitos Correctos, Tercera Edición</title>
+
+  Total líneas modificadas: 2 (esperadas: 2)  ✓
+
+── Verificación de integridad ──
+  ✓ SVG presente
+  ✓ Imagen conservada
+  ✓ xml:lang cambiado a es
+  ✓ Título en español presente
+  ✓ Título EN eliminado
+
+  Archivo guardado: /home/claude/mastering-requirements-process-3ed-traduccion/capitulos/cap00/fase3/cover_page.html
+  Bytes: 668
+
+=================================================================
+RESUMEN
+=================================================================
+  Cambios aplicados: 2
+    xml:lang: '"en"' → '"es"'
+    <title>: 'Mastering the Requirements Process: Getting Requir...' → 'Dominando el Proceso de Requisitos: Obteniendo los...'
+  Líneas sin modificar: 14
+  Estado: OK — listo para validate.py
