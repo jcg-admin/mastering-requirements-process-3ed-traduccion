@@ -1,0 +1,20 @@
+Archivo      : cover_page.html
+Bytes        : 656
+Líneas       : 15
+Párrafos <p> : 0
+Imágenes     : ['../Images/cover00669.jpeg']
+SVG          : True
+<title>      : ['Mastering the Requirements Process: Getting Requirements Right, Third Edition']
+xml:lang     : ['en']
+IDs          : []
+H2           : []
+H3           : []
+
+--- Contenido traducible ---
+  <title>  : 'Mastering the Requirements Process: Getting Requirements Right, Third Edition' → TRADUCIR
+  xml:lang : 'en' → cambiar a 'es'
+  Imagen   : '../Images/cover00669.jpeg' → CONSERVAR
+
+--- Decisión ---
+  Archivo de portada visual. Sin párrafos de texto.
+  Solo se modifica <title> y xml:lang.
