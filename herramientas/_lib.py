@@ -2,63 +2,83 @@
 """
 _lib.py  —  Funciones puras compartidas
 =========================================
-Mastering the Requirements Process (EN→ES)
+Mastering the Requirements Process: Getting Requirements Right (3ra ed.)
+James Robertson, Suzanne Robertson — Pearson Education / Addison-Wesley
 
-ESTADO: PLANTILLA — completar CAPITULO_MAP y rutas tras ejecutar extraer.py
+Estructura del epub:
+  OEBPS/Text/       → 36 xhtml (cover_page + part0000-part0038)
+  OEBPS/Images/     → 187 jpeg  (rutas: ../Images/imageNNNNN.jpeg)
+  OEBPS/Styles/     → style0001.css  (rutas: ../Styles/style0001.css)
 """
 
 import re
 from pathlib import Path
-from typing import NamedTuple, Iterator
-
-# ─── Rutas base ───────────────────────────────────────────────────────────────
+from typing import NamedTuple
 
 BASE     = Path(__file__).parent.parent
-ORIG_DIR = BASE / 'epub_extraido'      # splits originales EN
-CAP_DIR  = BASE / 'capitulos'          # trazabilidad por capítulo
+ORIG_DIR = BASE / 'epub_extraido' / 'OEBPS' / 'Text'
+CAP_DIR  = BASE / 'capitulos'
 
-# ─── CAPITULO_MAP ─────────────────────────────────────────────────────────────
-# PENDIENTE: Completar después de ejecutar extraer.py y revisar la estructura.
-#
-# Formato para splits múltiples (como basiswissen):
-#   'cap01': [0, 1, 2],           # splits 000, 001, 002
-#
-# Formato para archivo único (como qemu-kvm):
-#   'cap01': 'chapter001',        # un solo xhtml
-#
-# Ejemplo tentativo basado en la estructura típica de libros Pearson/AW:
-# (REEMPLAZAR con el mapeo real tras extraer.py)
-
-CAPITULO_MAP: dict = {}  # PENDIENTE — definir tras extraer.py
-
-# ─── Tipo Par ────────────────────────────────────────────────────────────────
+CAPITULO_MAP = {
+    'cap00': 'cover_page',
+    'cap01': 'part0000',
+    'cap02': 'part0001',
+    'cap03': 'part0002',
+    'cap04': 'part0003',
+    'cap05': 'part0004',
+    'cap06': 'part0005',
+    'cap07': 'part0006',
+    'cap08': 'part0007',
+    'cap09': 'part0008',
+    'cap10': 'part0009',
+    'cap11': 'part0010',
+    'cap12': 'part0011',
+    'cap13': 'part0012',
+    'cap14': 'part0013',
+    'cap15': 'part0014',
+    'cap16': 'part0015',
+    'cap17': 'part0016',
+    'cap18': 'part0017',
+    'cap19': 'part0018',
+    'cap20': 'part0019',
+    'cap21': 'part0020',
+    'cap22': 'part0021',
+    'cap23': 'part0022',
+    'cap24': 'part0023',
+    'cap25': 'part0024',
+    'cap26': 'part0025',
+    'cap27': 'part0026',
+    'cap28': 'part0027',
+    'cap29': 'part0028',
+    'cap30': 'part0029',
+    'cap31': 'part0030',
+    'cap32': 'part0031',
+    'cap33': 'part0036',
+    'cap34': 'part0037',
+    'cap35': 'part0038',
+}
 
 class Par(NamedTuple):
     indice: int
     html:   str
     texto:  str
 
-# ─── Funciones de lectura ─────────────────────────────────────────────────────
-
 def leer_html(ruta: Path) -> str:
     return ruta.read_text(encoding='utf-8', errors='replace')
 
-def extraer_parrafos(html: str) -> list[Par]:
-    """Extrae párrafos <p> del HTML con índice, html interno y texto plano."""
-    parrafos = []
-    for i, m in enumerate(re.finditer(r'<p\b[^>]*>(.*?)</p>', html, re.DOTALL)):
-        inner = m.group(1)
-        texto = re.sub(r'<[^>]+>', '', inner).strip()
-        parrafos.append(Par(i, inner, texto))
-    return parrafos
+def extraer_parrafos(html: str) -> list:
+    return [
+        Par(i, m.group(1), re.sub(r'<[^>]+>', '', m.group(1)).strip())
+        for i, m in enumerate(re.finditer(r'<p\b[^>]*>(.*?)</p>', html, re.DOTALL))
+    ]
 
-def extraer_ids(html: str) -> list[str]:
+def extraer_ids(html: str) -> list:
     return re.findall(r'\bid=["\']([^"\']+)["\']', html)
 
-def extraer_hrefs(html: str) -> list[str]:
+def extraer_hrefs(html: str) -> list:
     return re.findall(r'\bhref=["\']([^"\']+)["\']', html)
 
-def extraer_srcs(html: str) -> list[str]:
+def extraer_srcs(html: str) -> list:
     return re.findall(r'\bsrc=["\']([^"\']+)["\']', html)
 
 def contar_tag(html: str, tag: str) -> int:
@@ -67,36 +87,29 @@ def contar_tag(html: str, tag: str) -> int:
 def contar_spans_semanticos(html: str) -> int:
     return len(re.findall(r'<span\b[^>]*class=["\'][^"\']+["\']', html))
 
-# ─── Detectores de idioma ─────────────────────────────────────────────────────
+TERMINOS_CONSERVADOS = {
+    'requirements', 'requirement', 'stakeholder', 'stakeholders',
+    'use case', 'use cases', 'volere', 'sprint', 'backlog',
+    'business analyst', 'fit criterion', 'rationale', 'trawling',
+    'shall', 'agile', 'scrum', 'kanban', 'user story',
+}
+
+_PATRON_EN = re.compile(
+    r'\b(the\s|requirements?\s|stakeholders?\s|'
+    r'whereas\b|furthermore\b|nevertheless\b|'
+    r'thereof\b|herein\b|whereby\b)\b',
+    re.IGNORECASE
+)
 
 def tiene_ingles_residual(texto: str) -> bool:
-    """
-    Detecta inglés residual en traducciones EN→ES.
-    Heurística: presencia de palabras funcionales inglesas comunes
-    en contexto donde deberían estar en español.
-    """
-    # Palabras que casi nunca aparecen en español
-    patron = re.compile(
-        r'\b(the|requirements?|stakeholder|shall|must|should|'
-        r'whereas|furthermore|nevertheless|thereof|herein|'
-        r'whereby|notwithstanding)\b',
-        re.IGNORECASE
-    )
-    # Excluir términos técnicos que se conservan (de glosario)
-    conservados = {'requirements', 'stakeholder', 'use case', 'sprint'}
-    palabras = patron.findall(texto)
-    reales   = [p for p in palabras if p.lower() not in conservados]
+    palabras = _PATRON_EN.findall(texto)
+    reales   = [p for p in palabras if p.strip().lower() not in TERMINOS_CONSERVADOS]
     return len(reales) > 3
 
 def es_ruta_imagen_valida(src: str) -> bool:
-    """
-    Valida rutas de imagen según la estructura del epub.
-    Se actualiza tras conocer la estructura real del epub extraído.
-    """
-    # Patrones comunes en epubs Pearson/AW
-    return (
-        src.startswith('../images/')
-        or src.startswith('../Images/')
-        or src.startswith('images/')
-        or (not src.startswith('/') and not src.startswith('http'))
-    )
+    return src.startswith('../Images/') and not src.startswith('/')
+
+def es_ruta_css_valida(href: str) -> bool:
+    return (href.startswith('../Styles/')
+            or href == 'page-template.xpgt'
+            or not href.startswith('/'))

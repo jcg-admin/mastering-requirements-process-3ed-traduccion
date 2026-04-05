@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+<title>10. Functional Requirements</title>
+<link rel="stylesheet" type="text/css" href="../Styles/style0001.css"/>
+<link rel="stylesheet" type="application/vnd.adobe-page-template+xml" href="page-template.xpgt"/>
+</head><body>
+<h2 id="ch10"><a id="page_223"></a>10. Functional Requirements</h2>
+<p class="blockquote"><em>in which we look at those requirements that cause the product to do something</em></p>
+<p class="noindent">Functional requirements specify what the product must do&#8212;the actions it must perform to satisfy the fundamental reasons for its existence. For example, this functional requirement describes something the product has to do if it is to complete the work that it is intended to perform:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note01"></a><strong><em>The product shall predict which road sections will freeze within the selected time parameters.</em></strong></p>
+<hr/></div>
+<p class="indent">The reason for functional requirements is that once the business analyst has understood the necessary functionality of the product, he uses the functional requirements to explain to the developers what has to be built.</p>
+<p class="indent">In <a href="part0011.xhtml#ch05">Chapters 5</a> and <a href="part0013.xhtml#ch07">7</a>, we described how to discover the business needs. In <a href="part0012.xhtml#ch06">Chapter 6</a>, we described how the requirements analyst uses business use case (BUC) scenarios to illustrate the functionality for the interested stakeholders, and product use case (PUC) scenarios to define ideas for the product boundary. Determining the product boundary is discussed in <a href="part0014.xhtml#ch08">Chapter 8</a>.</p>
+<p class="indent">We assume that you have read the previously mentioned chapters; the interesting part of them now is the transition from the PUC scenarios to the functional requirements. When the stakeholders reach consensus on the PUC scenarios, the business analyst writes a set of functional requirements to specify the functionality indicated by the scenario. These requirements are then used by the developers to build the product. This process is illustrated in <a href="part0016.xhtml#ch10fig01">Figure 10.1</a>.</p>
+<div class="image"><a id="ch10fig01"></a><img src="../Images/image00574.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.1. The functionality of the work is determined during the trawling activity, and you usually communicate this back to the stakeholders by writing a scenario. You then write functional requirements from the scenario. The end result is a set of functional requirements that specify what the product has to do to support the work.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch10note02"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> <a href="part0011.xhtml#ch05">Chapters 5</a> and <a href="part0013.xhtml#ch07">7</a> describe how to discover requirements. <a href="part0012.xhtml#ch06">Chapter 6</a> explores how to use scenarios to describe business use cases and product use cases.</p>
+<hr/></div>
+<p class="indent"><a id="page_224"></a>To get the most out of this chapter, it is necessary to understand the difference between a requirement&#8212;a need for your product to do something to support the owner&#8217;s business&#8212;and a solution&#8212;the technological implementation of that requirement. It is also necessary to understand that while we are describing how to write requirements, the most important thing is to understand what the real business need is, and to communicate it in a way that ensures you get the right product built.</p>
+<p class="indent">Toward the end of this chapter, we discuss some alternative ways of describing the product&#8217;s functionality. You may care to jump ahead and preview them, as one (or more) might be suitable for your project.</p>
+<h3 id="ch10lev1sec1">Formality Guide</h3>
+<div class="image1"><img src="../Images/image00499.jpeg" alt="Image"/></div>
+<p class="noindent">Rabbit projects&#8212;the small, fast projects&#8212;are probably using some form of agile method. These methods emphasize iteration and not producing heavy documentation. We applaud this goal, and suggest that it is not necessary for rabbits to produce the complete requirements specification. Nevertheless, the idea of the description and its rationale contribute greatly to understanding the real requirement and the conversation with the business stakeholders, and should be included in stories. We look at user stories later in the chapter, and discuss alternative ways of specifying the necessary functionality.</p>
+<div class="image1"><img src="../Images/image00500.jpeg" alt="Image"/></div>
+<p class="indent">Horse projects usually have a need to write their requirements in some communicable form. Compared to rabbits, horses have longer release cycles and geographically scattered stakeholders. This wider distribution of project participants puts greater emphasis on communicating requirements in a more precise and consistent form. It is crucial that team members have a solid understanding of what a functional requirement is, and what the functional requirements mean for the eventual product. That said, horse projects should maximize the potential for communicating the requirements using scenarios and a class model of the work&#8217;s stored data.</p>
+<div class="image1"><a id="page_225"></a><img src="../Images/image00501.jpeg" alt="Image"/></div>
+<p class="indent">Elephant projects must have a complete and correct requirements specification. All of the information in this chapter is relevant to elephants, and the discussion on level of granularity is particularly pertinent.</p>
+<h3 id="ch10lev1sec2">Functional Requirements</h3>
+<p class="noindent">You have, by this stage, decided how much of your owner&#8217;s work is to be done by your automated product. Now you have to describe the functionality of that product.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note03"></a><strong><em>Functional requirements describe what the product has to do to support and enable the owner&#8217;s work. They should be, as far as possible, independent of the technology used by the eventual product.</em></strong></p>
+<hr/></div>
+<p class="indent">Functional requirements are the things your product does to support the work. They should be, as far as possible, expressed independently from any technology that will be used to implement them. This separation might seem strange, as these requirements apply to an automated product. Keep in mind, however that you, as the business analyst, are not attempting to craft a technological solution, but rather to specify what that technological solution must do. How it achieves that outcome is a matter for the designer.</p>
+<p class="indent">The functional requirements specify the product to be developed, so they must contain sufficient detail for the developer to build the correct product with only the minimum of clarification and explanation from the requirements analyst and the stakeholders. Note that we do not say &#8220;<em>no</em> clarification.&#8221; If the developer has absolutely no questions, then you have done too much work and provided too detailed a requirements specification. We explain this point further as we proceed.</p>
+<h3 id="ch10lev1sec3">Uncovering the Functional Requirements</h3>
+<p class="noindent">Several artifacts help to describe the product&#8217;s functionality. We will look at these items over the course of this chapter, but let&#8217;s start with the most obvious one&#8212;the scenario. You arrive at scenarios by partitioning the work using the business events that affect it. For each business event, there is a business use case that responds to the business event, and a BUC scenario describes this functionality from the business point of view. From this BUC you derive one, and sometimes more than one, product use case.</p>
+<p class="indent">In <a href="part0012.xhtml#ch06">Chapter 6</a>, we described writing a scenario that shows the PUC&#8217;s functionality as a series of steps. The value of the PUC scenario is that it enables you, your business stakeholders, and your developers to have an overview of the functionality for which you are about to write atomic requirements. The steps in the scenario are readily recognizable to the business stakeholders&#8212;you write them in the stakeholders&#8217; language. Given this fact, the steps are generalized to encapsulate the details of the product&#8217;s functions. Think of the details contained within each step as its functional requirements; your task now is to expose them by writing them as atomic functional requirements. <a href="part0016.xhtml#ch10fig02">Figure 10.2</a> illustrates this progression.</p>
+<div class="image"><a id="page_226"></a><a id="ch10fig02"></a><img src="../Images/image00575.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.2. The scenario is a convenient way to work with stakeholders to determine the necessary functionality for a product use case. Each of the scenario&#8217;s steps is decomposed into its functional requirements. The collection of functional requirements reveals what the product has to do to fulfill the product use case.</p>
+<p class="indent">Let&#8217;s look at how this process works by using an example of a product use case scenario. In the IceBreaker road de-icing system, one of the PUCs is &#8220;Produce road de-icing schedule.&#8221; The actor&#8212;the person or thing immediately adjacent to the product (often called a user)&#8212;for this use case is the <em>Truck Depot Supervisor</em>. He triggers the product to produce the schedule for de-icing the roads in his district. This situation is illustrated in <a href="part0016.xhtml#ch10fig03">Figure 10.3</a>.</p>
+<div class="image"><a id="ch10fig03"></a><img src="../Images/image00576.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.3. This use case diagram shows the product generating the road de-icing schedule. This PUC is triggered by the <em>Truck Depot Supervisor</em>; the <em>Thermal Mapping Database</em> is a cooperative adjacent system providing information to the product use case upon request.</p>
+<p class="indent">The product must do several things to achieve the outcome needed by the actor. The following scenario describes this product use case:</p>
+<p class="indent">Product use case: Produce road de-icing schedule</p>
+<p class="indenthangingN"><strong>1.</strong> Engineer provides a scheduling date and district identifier to the product.</p>
+<p class="indenthangingN"><strong>2.</strong> Product retrieves the relevant thermal maps.</p>
+<p class="indenthangingN"><strong>3.</strong> Product uses the thermal maps, district temperature readings, and weather forecasts to predict temperatures for each road section for the district.</p>
+<p class="indenthangingN"><strong>4.</strong> Product predicts which roads will freeze and when they will freeze.</p>
+<p class="indenthangingN"><strong>5.</strong> Product schedules available trucks from the relevant depots.</p>
+<p class="indenthangingN"><strong>6.</strong> Product advises the engineer of the schedule.</p>
+<p class="indent"><a id="page_227"></a>The steps in this product use case are sufficient, in general terms, to describe the work, and, as discussed in <a href="part0012.xhtml#ch06">Chapter 6</a>, they can be verified with the interested stakeholders. Having a limited number of steps&#8212;we suggest between three and ten&#8212;in the scenario prevents you from getting enmeshed in details and ensures that the scenario is written in stakeholder-friendly language.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note04"></a><strong><em>Three to ten steps in the scenario give a reasonable level of detail, without making it too complex for nontechnical stakeholders.</em></strong></p>
+<hr/></div>
+<p class="indent">Once you and your stakeholders have agreed on the scenario, for each of the steps ask, &#8220;What does the product have to do to complete this step?&#8221; For example, the first step in the scenario is</p>
+<p class="indenthangingN"><strong>1.</strong> Engineer provides a scheduling date and district identifier.</p>
+<p class="noindent">What does the product have to do to complete this step? The first thing is fairly obvious, so this is your first functional requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note05"></a><em><strong>The product shall accept a scheduling date.</strong></em></p>
+<hr/></div>
+<p class="indent">When you ask the stakeholders whether there is anything special about the scheduling date, they tell you that due to imprecise forecasts, scheduling is never done more than two days in advance. This information suggests another functional requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note06"></a><em><strong>The product shall warn if the scheduling date is neither today nor the next day.</strong></em></p>
+<hr/></div>
+<p class="indent">Another requirement from the first step is</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note07"></a><em><strong>The product shall accept a valid district identifier.</strong></em></p>
+<hr/></div>
+<p class="noindent">You discover another requirement when you inquire what is meant by &#8220;valid.&#8221; The identifier is valid if it identifies one of the districts for which the engineer has responsibility. It would also be valid if it is the identity of a district that is intended by the engineer. This leads us to two more functional requirements:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note08"></a><em><strong>The product shall verify that the district is within the de-icing responsibility of the area covered by this installation.</strong></em></p>
+<p class="notepara"><em><strong>The product shall verify that the district is the one wanted by the engineer.</strong></em></p>
+<hr/></div>
+<p class="indent"><a id="page_228"></a>The number of requirements you derive from any step is not important, although experience tells us that it is usually fewer than six. If you uncover only one requirement from each step, it suggests either the level of detail in your scenarios is too granular or your functional requirements are too coarse. If you find you are writing more than six requirements per step, either your requirements are too fine-grained or you have a very complex use case. The objective is to write enough functional requirements for your developers to build exactly the product your client is expecting and your actor needs to do the work.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note09"></a><strong><em>The objective is to write enough functional requirements for your developers to build exactly the product your client is expecting and your actor needs to do the work.</em></strong></p>
+<hr/></div>
+<p class="indent">Let&#8217;s consider another of the use case steps in our example:</p>
+<p class="indenthangingN"><strong>4.</strong> Product determines which roads will freeze and when they will freeze.</p>
+<p class="noindent">This step in the use case scenario leads us to write three functional requirements:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note10"></a><em><strong>The product shall determine which areas in the district are predicted to freeze.</strong></em></p>
+<p class="notepara"><em><strong>The product shall determine which road sections are in the areas that are predicted to freeze.</strong></em></p>
+<p class="notepara"><em><strong>The product shall determine when each road section will freeze.</strong></em></p>
+<hr/></div>
+<p class="indent">Now continue in the same vein, working through each of the steps from the scenario. When you have exhausted the steps, you should have written the functional requirements for the product use case. You should test whether you have completed the use case by walking through the requirements with a group of colleagues, and demonstrating that the use case provides the correct outcome for the actor.</p>
+<h3 id="ch10lev1sec4">Level of Detail or Granularity</h3>
+<p class="noindent">Note the level of detail in the preceding examples&#8212;the requirements are written as a single sentence with a single verb. When you write this single sentence, you make the requirement much easier to test and far less susceptible to ambiguity. Note also the form &#8220;The product shall . . .&#8221;; it makes the sentence active and focuses on communicating what the product is intended to do. It also provides a consistent form for the developers and other stakeholders who need to have a clear understanding of what the product is intended to do. You can of course substitute &#8220;will&#8221; for &#8220;shall&#8221; (some people claim is it grammatically better), but be consistent with whichever you choose.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note11"></a><strong><em>Requirements are written as a single sentence with a single verb.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_229"></a>Incidentally, the word &#8220;shall&#8221; does not mean that you will definitely be able to find a solution to satisfy the requirement; it simply means that the requirement is a statement of the business intention. The developers are charged with deriving a technological solution to the requirement, and naturally there will be times when they cannot find a cost-effective solution. In the meantime, the requirement clarifies what the business needs the product to do.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note12"></a><strong><em>Use a separate component of your requirement to indicate the priority of the requirement.</em></strong></p>
+<hr/></div>
+<p class="indent">One last word on the form employed to write the requirements description: Sometimes people use a mixture of &#8220;shall,&#8221; &#8220;must,&#8221; &#8220;will,&#8221; &#8220;might,&#8221; &#8220;could&#8221; and so on, to indicate the priority of a requirement. This practice results in semantic confusion, and we advise against it. Instead, use one consistent form for writing your requirements&#8217; descriptions (&#8220;The product shall . . .&#8221; is the most common) and use a separate attribute of the requirement to identify its priority.</p>
+<h3 id="ch10lev1sec5">Description and Rationale</h3>
+<p class="noindent">The examples we have given above are what we call the <em>description</em> of the requirement. There is more to a requirement than that. We suggest&#8212;strongly suggest&#8212;that you add a <em>rationale</em> to your requirements to show why the requirement exists. In some cases this might be obvious, but in many circumstances it is a crucial component of the requirement.</p>
+<p class="indent">For example:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note13"></a><em><strong>Description: The product shall record roads that have been treated.</strong></em></p>
+<hr/></div>
+<p class="noindent">This might seem at first glance to be a routine requirement and of no great importance. Now let&#8217;s add the rationale for this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note14"></a><em><strong>Description: The product shall record roads that have been treated.</strong></em></p>
+<p class="notepara"><em><strong>Rationale: To be able to schedule untreated roads and highlight potential danger.</strong></em></p>
+<hr/></div>
+<p class="noindent">Now it looks a little more serious&#8212;human lives could possibly be at risk, or at least the owner of this product would not be carrying out his statutory duties. With the inclusion of the rationale, not only have you given the developer the opportunity to build a better solution&#8212;one that makes this information readily accessible to the functionality that discovers the untreated roads&#8212;but you have also told the tester how much effort to put into testing this requirement. Clearly, the rationale indicates that this requirement is worthy of some attention.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note15"></a><strong><em>The rationale indicates whether the requirement is worthy of some attention.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_230"></a>Now consider this example:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note16"></a><em><strong>Description: The product shall record the start and end time of a truck&#8217;s scheduled activity.</strong></em></p>
+<hr/></div>
+<p class="noindent">This is a normal kind of requirement, one that would not cause much comment. But does it contribute any value to the product? Let&#8217;s look at two possible rationales:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note17"></a><em><strong>Rationale: The truck depot foreman wants to know which trucks are being most used.</strong></em></p>
+<hr/></div>
+<p class="noindent">or:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note18"></a><em><strong>Rationale: Trucks are to be scheduled a maximum of 20 out of 24 hours to allow for maintenance and cleaning.</strong></em></p>
+<hr/></div>
+<p class="indent">Now we are getting somewhere. The first rationale says that the requirement is very low priority and might not be worthwhile implementing. After all, the depot foreman can discover the trucks&#8217; usage simply by reading their tachometers. The second rationale, however, indicates that this is a valuable requirement&#8212;if it is not implemented, then the truck fleet will suffer when the trucks are not properly maintained.</p>
+<p class="indent">By including a rationale with the description, the requirement itself becomes more useful. By knowing <em>why</em> something is there, the developers and the testers know much more about the effort they should expend on it. It also indicates to future maintainers why the requirement exists in the first place.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note19"></a><strong><em>By knowing why something is there, the developers and the testers know much more about the effort they should expend on it.</em></strong></p>
+<hr/></div>
+<p class="indent">The rationale also helps to overcome the possibility of inadvertently writing a solution instead of the real need. For example, this requirement description is written for a machine to sell bus tickets for a city bus company:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note20"></a><em><strong>Description: The product shall provide the bus network route map on a touch screen.</strong></em></p>
+<hr/></div>
+<p class="noindent">The description is actually a solution to the problem. When the rationale was added, the real need becomes visible:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note21"></a><em><strong>Description: The product shall provide the bus network route map on a touch screen.</strong></em></p>
+<p class="notepara"><em><strong>Rationale: Passengers have to provide their destination for the fare to be calculated.</strong></em></p>
+<hr/></div>
+<p class="noindent"><a id="page_231"></a>The real need&#8212;in other words, the real requirement&#8212;is for passengers to provide a destination. How they do so is best left to the experience designer and the technology folks. The touch screen might be the best way to accomplish this goal, but then again, it might not. If tourists were prominent users of the buses, then they would not be familiar with the layout of the network, and finding the stop on a map might be a very slow process. This would not please passengers standing behind them in the queue to buy tickets. Also, if the network is divided into zones for charging purposes, then for regular commuters, it might be more efficient to have a way to indicate the number of zones to be covered, and to ignore the actual stops.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note22"></a><strong><em>Regardless of how the need is finally implemented, it is clear that writing both the description and the rationale leads to discovery of the real requirement.</em></strong></p>
+<hr/></div>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch10note23"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> Refer to <a href="part0022.xhtml#ch16">Chapter 16</a>, Communicating the Requirements, for the other attributes of a requirement; <a href="part0018.xhtml#ch12">Chapter 12</a>, Fit Criteria and Rationale, for details of how to make the requirements testable; and <a href="part0019.xhtml#ch13">Chapter 13</a>, The Quality Gateway, for guidelines on testing the requirements.</p>
+<hr/></div>
+<p class="indent">Why is this aspect of requirements development important? Because it is far too easy to hide important functionality by describing an implementation, and far too easy to select the most obvious implementation when better ones may exist. Regardless of how the need is finally implemented, it is clear that writing both the description and the rationale leads to discovery of the real requirement.</p>
+<p class="indent">We have not yet talked about how to ensure that each requirement is measurable and hence testable. We do it by adding a <em>fit criterion</em>&#8212;and this is so crucial that we have devoted <a href="part0018.xhtml#ch12">Chapter 12</a> to it. We will also illustrate how the requirement description and rationale both serve as input that help you write the correct fit criterion.</p>
+<h3 id="ch10lev1sec6">Data, Your Secret Weapon</h3>
+<p class="noindent">As soon as you start to converge on common terminology, you should define what the terms mean in your data dictionary. The first opportunity to do so usually arrives when you have identified the inputs and outputs on the work context diagram. You define these flows by listing their attributes, and these attributes, in turn, enable you to build a business data model. This data model acts as the definition of some of your functional requirements, and provides a common language for your team.</p>
+<h4 id="ch10lev2sec1">Data Models</h4>
+<p class="noindent">Data models&#8212;also called class diagrams or entity relationship models&#8212;are a rich indicator of the product&#8217;s functionality. <a href="part0016.xhtml#ch10fig04">Figure 10.4</a> shows a data model (using UML class diagram notation) for the IceBreaker product. Take a moment to look at it as we discuss how some of the product&#8217;s functionality can be derived from this model.</p>
+<div class="image"><a id="ch10fig04"></a><img src="../Images/image00577.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.4. A class diagram showing the stored data that the business needs to predict the formation of ice on roads. A truck is dispatched to treat a road when the readings from the weather station and the forecast indicate the road section is about to freeze.</p>
+<p class="indent">The class model shows the classes (or entities) as rectangles. A class is a logical collection of data attributes that is needed by the product to carry out its functionality. The lines between the classes indicate an association between two classes, and the name on the line indicates the reason for the association. The asterisks and the 1s define the multiplicity of the association. For <a id="page_232"></a>example, a <em>Road Section</em> will be recorded as having been treated by one <em>Truck</em> (the business policy says that one truck is sufficient to treat a road section, with the sections being about 5 kilometers long), but one <em>Truck</em> would be expected to treat many <em>Road Sections</em>. The model shows that a <em>Road Section</em> has a <em>Treating</em> association with one (1) <em>Truck</em>, and the <em>Truck</em> has the same association with many (*) <em>Road Sections</em>.</p>
+<p class="indent">There is a dependency between a product&#8217;s stored data and its functionality: You cannot have stored data unless there is some functionality to store and retrieve it, and functions can exist only if they process data. Or, as the song goes, &#8220;You can&#8217;t have one without the other.&#8221;</p>
+<p class="indent">Note that the class model is a business data model; it represents the data that must be stored so that the business can do its work. It is not a design for a database, so it does not need to show any implementation details&#8212;the database designers will add this information later.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note24"></a><strong><em>You cannot have stored data unless there is some functionality to store and retrieve it, and functions can only exist if they process data.</em></strong></p>
+<hr/></div>
+<p class="indent">Let&#8217;s examine each of the data classes: <em>Weather Station</em> is a data representation of the real-world device installed beside a road. The ice prediction product must have functionality to record the installation of the sensor and its precise location, and to time-stamp and record the <em>Temperature Readings</em> as the weather station transmits them. Similarly, there must be functionality to record, change, and delete the <em>Roads</em> and their <em>Road Sections</em>, and to know which sections are the responsibility of which <em>Depots</em>. The product must know which <em>Trucks</em> have their home base at a depot, and which are available for scheduling. All of the information we get from the class model indicates the functionality of the product.</p>
+<h4 id="ch10lev2sec2">Data Dictionary</h4>
+<p class="noindent">Your data dictionary defines the meaning of the classes, attributes, and associations on your data model. For example, the data dictionary definition of the class <em>Road</em> is</p>
+<p class="indent2"><em>Road = Road Name + Road Number</em></p>
+<p class="noindent"><a id="page_233"></a>Thus, whenever you use the term <em>Road</em> in this requirements specification, it complies with this definition. To make it clear why we are interested in a road, there should also be a description of each class. For example:</p>
+<p class="indent2"><em>A road is stretch of contiguous (but not necessarily linear) highway that can freeze over causing traffic accidents.</em></p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch10note25"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> The Volere Requirements Specification Template in <a href="part0024.xhtml#app01">Appendix A</a> shows an example of the data model and <a href="part0028.xhtml#gloss01_21">data dictionary</a> for the road de-icing project.</p>
+<hr/></div>
+<p class="indent">Similarly, your dictionary should also contain a definition of each attribute and association.</p>
+<p class="indent">The data model is not an indicator of the complete functionality. However, if you routinely build such a model, it will serve as part of the specification of your functional requirements.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch10note26"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> See the section in <a href="part0023.xhtml#ch17">Chapter 17</a> on the CRUD check for more about the connection between the data model and the functional requirements.</p>
+<hr/></div>
+<h3 id="ch10lev1sec7">Exceptions and Alternatives</h3>
+<p class="noindent">Exceptions are unwanted but inevitable deviations from the normal case caused by errors of processing and incorrect actions. The exception scenario (which we discussed in <a href="part0012.xhtml#ch06">Chapter 6</a>) demonstrates how the product recovers from the unwanted happening. The procedure for writing the requirements remains the same: go through each of the exception steps and determine what the product must do to accomplish that step.</p>
+<p class="indent">For these requirements, you must make it clear that they become reality only if the exception exists. To do so, you might identify a block of requirements as being attached to a particular exception or write each one to include the exception condition:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note27"></a><strong><em>If there are no trucks available, the product shall generate an emergency request to truck depots in adjacent counties.</em></strong></p>
+<hr/></div>
+<p class="indent">Alternatives are allowable variations from the normal case, which are usually provided at the behest of the business stakeholders. A well-known example is Amazon&#8217;s 1-Click. If you have already saved a credit card with Amazon, you have an alternative path available to you when buying goods: Instead of going through the normal check-out routine, you can have the goods be recorded as sold as soon as you click on them. The normal case would look like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note28"></a><strong><em>The product shall add the selected item to the shopping cart.</em></strong></p>
+<hr/></div>
+<p class="noindent">Here is the alternative:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note29"></a><strong><em>If 1-Click is used, the product shall record the sale of the selected item.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_234"></a>Be prepared to create many requirements to handle the exceptions and alternatives for your product; sometimes these nonroutine cases account for the bulk of the requirements. Given that human users of software systems are capable of the most bizarre actions, you will need to specify a great deal of recovery functionality.</p>
+<h3 id="ch10lev1sec8">Conditional Requirements</h3>
+<p class="noindent">Sometimes, you need to add a condition to a requirement. This happens when the requirement comes into play only if certain processing circumstances have occurred. For example:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note30"></a><strong><em>If a road scheduled for treatment has not been reported within 30 minutes of its scheduled time, the product shall issue an untreated road alert.</em></strong></p>
+<hr/></div>
+<p class="noindent">Alternatively, you might find that the requirement reads more easily if you write it with the condition at the end:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note31"></a><strong><em>The product shall play the music if requested.</em></strong></p>
+<hr/></div>
+<p class="noindent">Or even this way:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note32"></a><strong><em>The product shall highlight any overdrawn accounts.</em></strong></p>
+<hr/></div>
+<p class="indent">This approach works if the conditions rarely appear in your specification&#8212;but sometimes that is not true. We discussed alternatives and exceptions earlier, and you will probably find that when these cases arise, many requirements are needed to handle the exception/alternative. Repeatedly writing the condition as an &#8220;if&#8221; statement is awkward; we suggest that where needed, you tag the requirement with the step of the scenario and write the requirement in the normal imperative way (&#8220;The product shall . . .&#8221;). You must make your developers aware that the tagged requirements have to be read in conjunction with the scenario to see which are conditional and which are not.</p>
+<h3 id="ch10lev1sec9">Avoiding Ambiguity</h3>
+<p class="noindent">Whether the sources of your requirements consist of written documents or verbal statements from interviews, you should be aware of the enormous potential for ambiguity and the misunderstanding that ambiguity can cause. Ambiguity arises from several sources.</p>
+<p class="indent"><a id="page_235"></a>First, the English language is full of homonyms. English contains an estimated 500,000 words in normal usage and about the same number of technical, scientific, and other specialized words. Normal-language words have been almost randomly added by many different people and from many sources over a long period of time. This growth has led to different usages and meanings of the same word.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note33"></a><strong><em>It is difficult to imagine why, when the language contains a huge number of words, that so many of them have multiple meanings.</em></strong></p>
+<hr/></div>
+<p class="indent">Consider the word &#8220;file,&#8221; which is used so commonly in information technology. In addition to meaning an automated storage place for information, it means a metal instrument for abrading or smoothing; a collection of documents; a row of people, as in &#8220;single file&#8221;; a slang term for an artful or shrewd person; a verb meaning to rub away or smooth; and more recently a verb used by lawyers, as when they &#8220;file suits.&#8221; Of course, &#8220;suit&#8221; itself also means the clothing the lawyer wears in court, as well as a set of playing cards such as hearts, diamonds, spades, and clubs. It is difficult to imagine why, when the language contains a huge number of words, that so many of them have multiple meanings.</p>
+<p class="indent">When writing requirements, we have to contend with more challenges than just homonyms. If the context of your product is not clear, then it will also lead to ambiguity. Suppose you have the following requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note34"></a><strong><em>The product shall show the weather for the next 24 hours.</em></strong></p>
+<hr/></div>
+<p class="noindent">The meaning here depends on the type of requirement and what is near it in the specification. Does the requirement mean the product is to communicate the weather that is expected to happen in the forthcoming 24 hours, or must it communicate some weather and continue to do so until one full day has elapsed?</p>
+<p class="indent">We advise you to group your requirements by product use case, and write your requirements one PUC at a time. This system of organization will, to a large extent, reduce ambiguity. For example, consider this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note35"></a><strong><em>The product shall communicate all roads predicted to freeze.</em></strong></p>
+<hr/></div>
+<p class="noindent">Does &#8220;all&#8221; refer to every road known to the product? Or just those roads being examined by the user? The PUC scenario tells us that the actor has previously identified a district or an area within the district. Thus we may safely say that &#8220;all&#8221; refers to the geographical area selected. In fact, the meaning of almost any requirement depends on its context. This is quite a good thing, because we do not need to waste stakeholders&#8217; time by laboriously qualifying every word of every requirement. While anything has the potential to be ambiguous, the PUC scenario, by setting a context for the requirement, minimizes the risk of ambiguity.</p>
+<p class="indent"><a id="page_236"></a>We love the example erected by the city traffic authority in New York some years ago when it introduced red zones. Red zones are sections of streets where the authorities are particularly anxious that traffic is not impeded. The zones are designated by red-painted curbs and adorned with signs such as that shown in <a href="part0016.xhtml#ch10fig05">Figure 10.5</a>.</p>
+<div class="image"><a id="ch10fig05"></a><img src="../Images/image00578.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.5. A traffic sign in New York. The meaning is very clear. Photo by Kenneth Uzquiano, used with the photographer&#8217;s permission.</p>
+<p class="indent">Although the last directive on the sign is ambiguous, the workers at the traffic authority made a reasonable judgment in taking the ambiguity risk. Taking into account the context, the authority decided that no driver was foolish enough to think the point intended was that drivers should not make jokes in their cars or give birth to baby goats. In other words, the context determines how drivers interpret the sign.</p>
+<p class="indent">Similarly, when one of the engineers says, &#8220;We want to have the trucks treat the roads before they freeze,&#8221; it is fairly clear that he does not mean that the roads have to be treated before the trucks freeze. At the very least, the context in which it was said should indicate the meaning.</p>
+<p class="indent">We have already emphasized how progressive definition of terms in your data dictionary (<a href="part0024.xhtml#app01lev1sec13">Section 7</a>, The Business Data Model and Data Dictionary, of the Volere Requirements Specification Template) will greatly reduce ambiguity. It&#8217;s also beneficial to check that the terms defined in the dictionary are being consistently used in the requirements.</p>
+<p class="indent">Here&#8217;s another tip: Eliminate all pronouns from your requirements and replace them with the subject or object to which the pronouns refer. (Note the potential ambiguity of the preceding sentence if we had said &#8220;they&#8221; instead of &#8220;the pronouns.&#8221;)</p>
+<p class="indent">When you write a requirement, read it aloud. If possible, have a colleague read it aloud. Confirm with your stakeholder that you both reach the same understanding of the requirement. This may seem obvious, but &#8220;send the bill to the customer&#8221; may mean that the bill goes to the person who actually bought the goods or that the bill is sent to the account holder. It is also <a id="page_237"></a>unclear whether the bill is sent immediately after the purchase or at the end of the month. And does &#8220;bill&#8221; refer to an invoice, a bill of materials, or a bill of lading? A short conversation with the appropriate stakeholders about the definition and consistent use of terminology will clarify the intention.</p>
+<p class="indent">Keep in mind that you are writing a <em>description</em> of the requirement. The real requirement is revealed when you write the fit criterion. Until you add the fit criterion, a good description and its rationale are both worthwhile and sufficient.</p>
+<h3 id="ch10lev1sec10">Technological Requirements</h3>
+<p class="noindent">Technological requirements are functionality that is needed purely because of the chosen technology. In the example of the use case that produces the de-icing schedule, the product interacts with the thermal mapping database. Suppose the designer decides that handling this interaction via an Internet connection is the best option. Because of this technological choice, the product has a need to establish a secure connection. This need is a technological requirement; that is, it arises purely because of the chosen technology. If the designer had selected a different technology to handle this part of the work&#8212;say, a direct fiber-optic link&#8212;the result would be different technological requirements.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note36"></a><strong><em>Technological requirements arise purely because of the chosen technology.</em></strong></p>
+<hr/></div>
+<p class="indent">The technological requirements are not there for business reasons, but rather to make the chosen implementation work. We suggest that these requirements either be recorded in a separate specification or be identified clearly as technological requirements and recorded along with the business requirements. Stakeholders must understand clearly why a requirement appears in the specification, so it is important that the technological requirements are not introduced before the business requirements are fully understood.</p>
+<h3 id="ch10lev1sec11">Grouping Requirements</h3>
+<p class="noindent">We suggested earlier that you group the functional requirements by use case. The advantage achieved by doing so is that it becomes easy to discover related groups of requirements and to test the completeness of the functionality. Nevertheless, sometimes other groupings may prove more useful.</p>
+<p class="indent">The word &#8220;feature&#8221; springs to mind here. The meaning and scope of a feature vary depending on the situation. A feature could be as small as turning on an indicator light or as large as allowing the user to navigate across a continent. Indeed, the feature itself is often important from a marketing point of view. Even so, different features have different degrees of value to the organization. For this reason, you might find it necessary to discard or radically curtail features. Grouping the requirements by feature makes it easier to manipulate them and to adjust your specification when the market <a id="page_238"></a>(or the marketing department&#8217;s request) changes. Bear in mind that a feature will usually contain requirements from a number of different product use cases. Thus, if you are grouping requirements by feature so that you can trace changes from and to the business, it makes sense to be able to group them by product use case as well (as illustrated in <a href="part0016.xhtml#ch10fig06">Figure 10.6</a>).</p>
+<div class="image"><a id="ch10fig06"></a><img src="../Images/image00579.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.6. A hierarchy of requirements. The work context is the highest-level statement of requirements; it is decomposed into the next level, the business events. The level below the business events comprises the product use cases, each of which is decomposed into a number of product use case steps. The lowest level includes the atomic requirements, each of which can be traced back up the hierarchy. Activity diagrams and user stories are also used to group atomic requirements. Features are a grouping often used by stakeholders from marketing or product version planning.</p>
+<p class="indent">It helps to think of the atomic requirements as the lowest level of requirement specification. You group these into a requirements hierarchy for three reasons:</p>
+<p class="indenthangingB">&#8226; To be able to involve stakeholders with different depths, breadths, and focuses of interest</p>
+<p class="indenthangingB">&#8226; To help you discover the atomic requirements in the first place</p>
+<p class="indenthangingB">&#8226; To be able to deal with volume and complexity</p>
+<p class="indent">A leveled requirements specification meets these expectations as long as you have a non-subjective traceable path from one level to another. We have seen people run into trouble when they create &#8220;high-level requirements&#8221; and &#8220;low-level requirements&#8221; that do not have a formal, non-subjective link. This practice creates problems and arguments because &#8220;high-level&#8221; and &#8220;low-level&#8221; are subjective. To avoid such conflicts, we recommend that you work with a non-subjective hierarchy such as this: work context, business event, product use case, product use case step, and atomic requirement.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch10note37"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> Refer to <a href="part0027.xhtml#app04">Appendix D</a> for a complete Requirements Knowledge Model that you can use to define your own nonsubjective hierarchy.</p>
+<hr/></div>
+<h3 id="ch10lev1sec12">Alternatives to Functional Requirements</h3>
+<p class="noindent">We have just taken you through most of a chapter that tells you how to write functional requirements, and most of this chapter implies that we think <a id="page_239"></a>writing functional requirements is a good thing to do. However, just as there is more than one way to skin a cat (we have often wondered why anyone would want to skin a cat, and why they would need several methods for doing it&#8212;the cat can participate only once), so there is more than one way to describe the functionality of your product.</p>
+<p class="indent">Please keep in mind that whatever you do, you must first understand the correct functionality. The alternatives presented here indicate other forms of capturing and communicating that understanding.</p>
+<h4 id="ch10lev2sec3">Scenarios</h4>
+<p class="noindent">In this and a previous chapter, we suggested that you write product use case scenarios. Earlier in this chapter, we described the process of writing the functional requirements using the steps of the BUC scenario. However, if the intended product is routine and the business area well understood, and if your developers are experienced and willing to collaborate, you might consider simply adding implementation details to the scenario, and use that as your specification. With this approach, you might have to revise the scenario a little to make the steps read from the point of view of the product. You and your developers and testers must be confident that they can write and test the product based on this enhanced scenario.</p>
+<p class="indent">If the scenario becomes too long or too elaborate, then revert to writing the functional requirements in the normal manner.</p>
+<p class="indent">Do not follow this path if you are outsourcing construction to an external supplier or another department in your organization. For outsourcing, it is better to avoid the increased potential for misinterpretation by writing the atomic functional requirements.</p>
+<h4 id="ch10lev2sec4">User Stories</h4>
+<p class="noindent">User stories are another way to describe the necessary functionality of the product. User stories are used by several agile methods, and you might consider them as an alternative to writing functional requirements.</p>
+<p class="indent">The user story is written in this form:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note38"></a><strong><em>As a [role] I want [functionality] so that [reason for or use of the functionality].</em></strong></p>
+<hr/></div>
+<p class="indent">User stories are usually written on story cards by the Product Owner (the representative of the customer), who is part of the agile team and represents the business view. The stories are often about features that the product owner thinks should be part of the product.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch10note39"></a><a id="page_240"></a><strong><em>As a moviegoer I want to have my tickets sent to my mobile phone so that I can avoid the box-office queue at the cinema.</em></strong></p>
+<hr/></div>
+<p class="indent">The intention of the story card is not to specify the requirements, but rather to act as a starting point, or placeholder, for the requirements. These are discovered as development progresses through conversations between the developers and the stakeholders. Stories are usually written on cards, and the developers annotate the cards with their fleshed-out requirements and the necessary test cases.</p>
+<p class="indent">We have written much more about user stories and their use in <a href="part0020.xhtml#ch14">Chapter 14</a>, Requirements and Iterative Development. We refer you to that chapter for a full explanation.</p>
+<h4 id="ch10lev2sec5">Business Process Models</h4>
+<p class="noindent">If, as a matter of course, you build activity diagrams (or any other type of process model), then consider whether they, together with their process descriptions, can serve as the functional requirements. Many organizations (perhaps that should be &#8220;many business analysts&#8221;) prefer to use process modeling as a way of arriving at an understanding of the necessary functionality. They find their stakeholders relate more easily to diagrams than to text scenarios.</p>
+<p class="indent">You can use whatever notation you find most convenient for your process models. There are few bad notations but, unfortunately, many bad ways of using notations. Probably the most popular techniques are the UML activity diagram (<a href="part0016.xhtml#ch10fig07">Figure 10.7</a>), the BPMN process model (<a href="part0016.xhtml#ch10fig08">Figure 10.8</a>), and the data <a id="page_241"></a>flow model of a business use case (<a href="part0016.xhtml#ch10fig09">Figure 10.9</a>). We have found that analysts have their own preferences when it comes to these diagrams&#8212;and these preferences are sometimes expressed with a religious fervor&#8212;so we make no attempt to state a preference. Instead, we just ask you to consider them for yourself.</p>
+<div class="image"><a id="ch10fig07"></a><img src="../Images/image00580.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.7. An activity diagram showing the product use case &#8220;Truck Depot reports problem with truck.&#8221;</p>
+<div class="image"><a id="ch10fig08"></a><img src="../Images/image00581.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.8. A BPMN process model for the BUC that produces the de-icing schedule. Consider how much extra specification your developers need to build the correct product.</p>
+<div class="image"><a id="ch10fig09"></a><img src="../Images/image00582.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 10.9. A data flow model of the product use case &#8220;Truck Depot reports problem with truck.&#8221; This diagram is supported by process specifications for each of the processes shown, and a data dictionary to define the data flows and stores.</p>
+<p class="indent">Of course, it is also possible to use the process model as a basis, and then write atomic requirements from each of the activities shown on the diagram.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch10note40"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Robertson, James, and Suzanne Robertson. <em>Complete Systems Analysis: The Workbook, the Textbook, the Answers</em>. Dorset House, 1998.</p>
+<hr/></div>
+<h3 id="ch10lev1sec13">Requirements for COTS</h3>
+<p class="noindent">We are using the term COTS (commercial off-the-shelf) product to mean any installable software product. It does not matter whether this item is a commercial off-the-shelf software product, an open-source product, or a product that you found in an abandoned bus shelter; we will refer to it as COTS.</p>
+<p class="indent">The COTS product is seen as an alternative to building software from scratch. It contains much of the needed functionality, but usually requires a certain amount of post-installation modification. Sometimes this is easily done using parameters; at other times developers have to write additional code to bring the COTS software into line with what is needed.</p>
+<p class="indent"><a id="page_242"></a>Many organizations buy a COTS product, and then rearrange the organization and their business processes to fit the COTS. Some organizations consider this approach to be the cheapest way of installing software. Sometimes, some of the rearrangement of the organization seeks to change some of the COTS functionality to meet the needed functionality. When this happens, the business analyst must be able to indicate to the organization the areas of deficiency, and the areas where the COTS product is a mismatch with the desired workings of the organization.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note41"></a><strong><em>We recommend that you begin your business analysis by building a context diagram of the work area that will be affected by the COTS product.</em></strong></p>
+<hr/></div>
+<p class="indent">There is little point in attempting to document the functionality of the COTS product. However, we recommend that you begin your business analysis by building a context diagram of the work area that will be affected by the COTS product. This activity leads you to the business events of that business area, which you can then compare with the equivalent business event supported by the COTS product. It is not necessary to write a full BUC scenario, as the COTS provider has probably already done so. Nevertheless, you should pay attention to the incoming and outgoing data from each of the business events. Compare this data to the data inputs and outputs of the COTS product, and write requirements for any modifications needed to bring the COTS data in line with the organizational need for data.</p>
+<p class="indent">Alternatively, you can choose to change the organization rather than the COTS product. In this case you write a user manual for the people involved in the business area. This document would describe the new work practices necessary to accommodate the COTS product.</p>
+<p class="indent">Using COTS products does not obviate the need for business analysis. In fact, business analysis is crucial to ensuring that the COTS product functions so that it truly matches the needs of the organization. The task of the business analyst here is to discover and understand the differences between the COTS product and the organization.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch10note42"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> Refer to <a href="part0015.xhtml#ch09">Chapter 9</a>, Strategies for Today&#8217;s Business Analyst, for more on requirements strategy when you are working with external suppliers.</p>
+<hr/></div>
+<h3 id="ch10lev1sec14">Summary</h3>
+<p class="noindent">The functional requirements describe the product&#8217;s processing&#8212;the things it has to do to support and enable the business. The functional requirements should be a complete and, as far as possible, unambiguous description of the product&#8217;s functionality.</p>
+<p class="indent">The functional requirements are derived from the product use cases. The most convenient way we have found to generate the functional requirements is to write a scenario that breaks the product use case into between three and ten steps. Examine each of the steps and ask, &#8220;What does the product have to do to accomplish this step?&#8221; The things that it does are the functional requirements.</p>
+<p class="indent"><a id="page_243"></a>We suggest that you write these requirements (for the moment) using two components: a description and a rationale. The latter is the reason for the former&#8217;s existence. Elsewhere in this book, we discuss how to formulate the rest of the requirement&#8217;s attributes.</p>
+<p class="indent">When you have sufficient functional requirements to achieve the outcome of a product use case, it is time to move on to the next one. As you progress through these PUCs, you may discover that a requirement you defined for one PUC also applies to other PUCs. Reuse the requirement you have already written by cross-referencing it to all relevant product use cases.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch10note43"></a><strong><em>When all of the product use cases have been treated this way, you will have defined the requirements that completely and unambiguously specify the functionality of the product.</em></strong></p>
+<hr/></div>
+<p class="indent">When all of the product use cases have been treated this way, you will have defined the requirements that completely and unambiguously specify the functionality of the product.</p>
+</body></html>

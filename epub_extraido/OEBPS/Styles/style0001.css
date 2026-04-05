@@ -1,0 +1,473 @@
+body
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-right: 15pt;
+}
+h1
+{
+	margin-top: 15pt;
+	margin-bottom: 12pt;
+	text-align: center;
+	font-weight: bold;
+	page-break-after: avoid;
+}
+h2
+{
+	margin-top: 7pt;
+	margin-bottom: 12pt;
+	font-weight: bold;
+	text-align: left;
+	page-break-after: avoid;
+}
+h3
+{
+	margin-top: 9pt;
+	margin-bottom: 8pt;
+	font-weight: bold;
+	text-align: left;
+	page-break-after: avoid;
+}
+h4
+{
+	margin-top: 9pt;
+	margin-bottom: 6pt;
+	font-weight: bold;
+	text-align: left;
+	page-break-after: avoid;
+}
+h5
+{
+	margin-top: 9pt;
+	margin-bottom: 6pt;
+	font-weight: bold;
+	text-align: left;
+	page-break-after: avoid;
+}
+h6
+{
+	margin-top: 9pt;
+	margin-bottom: 6pt;
+	font-weight: bold;
+	text-align: left;
+	page-break-after: avoid;
+}
+p
+{
+	margin-top: 5pt;
+	margin-bottom: 4pt;
+	text-indent: 0.002pt;
+}
+.cover
+{
+	margin-top: 2pt;
+	margin-bottom: 2pt;
+	text-align: center;
+}
+.publisher
+{
+	margin-top: 80pt;
+	margin-bottom: 2pt;
+	text-align: center;
+}
+.publisher1
+{
+	margin-top: 10pt;
+	margin-bottom: 2pt;
+	text-align: center;
+}
+.author
+{
+	margin-top: 50pt;
+	margin-bottom: 20pt;
+	text-align: center;
+	font-weight: bold;
+}
+div.image, img
+{
+	 
+	 
+	clear: both;
+}
+.image
+{
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+	text-align: center;
+}
+.image1
+{
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+        margin-left: 25pt;
+	text-align: left;
+}
+.toc-chapter
+{
+	margin-top: 20pt;
+	margin-left: 33pt;
+	margin-bottom: 5pt;
+        text-indent: -10pt;
+	text-align: left;
+}
+.toc-chapter1
+{
+	margin-top: 20pt;
+	margin-left: 31pt;
+	margin-bottom: 5pt;
+        text-indent: -15pt;
+	text-align: left;
+}
+.toc-section
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 45pt;
+	text-align: left;
+}
+.toc-section1
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 60pt;
+	text-align: left;
+}
+.toc-section2-1
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 45pt;
+	text-align: left;
+}
+.toc-section2
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 50pt;
+	text-align: left;
+}
+.toc-section2a
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 62pt;
+	text-align: left;
+}
+.toc-app
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 45pt;
+	text-align: left;
+}
+.toc-index
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 45pt;
+	text-align: left;
+}
+.indexmain
+{
+	margin-top: 2pt;
+	margin-bottom: 2pt;
+	text-align: left;
+}
+.indexsub
+{
+	margin-top: 2pt;
+	margin-bottom: 2pt;
+	margin-left: 31pt;
+	text-indent: -15pt;
+	text-align: left;
+}
+.indexsubsub
+{
+	margin-top: 2pt;
+	margin-bottom: 2pt;
+	margin-left: 50pt;
+	text-indent: -15pt;
+	text-align: left;
+}
+.copy
+{
+	margin-top: 8pt;
+	margin-bottom: 8pt;
+	text-indent: 0.024pt;
+	text-align: left;
+}
+.copy1
+{
+	margin-top: 8pt;
+	margin-bottom: 8pt;
+	margin-left: 24pt;
+	text-align: left;
+}
+.indent
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	text-indent: 15pt;
+	text-align: left;
+}
+.indent1
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left:15pt;
+	text-align: left;
+}
+.indent-auth
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-right: 50pt;
+	text-align: right;
+}
+.indenthangingB
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 35pt;
+	text-indent: -9pt;
+	text-align: left;
+}
+.fig-caption
+{
+	font-weight: bold;
+	page-break-before: avoid;
+	page-break-inside: avoid;
+	margin-top: 14pt;
+	margin-bottom: 8pt;
+	text-align: center;
+}
+.caption
+{
+	font-weight: bold;
+	page-break-after: avoid;
+	page-break-inside: avoid;
+	margin-top: 14pt;
+	margin-bottom: 8pt;
+	text-align: center;
+}
+.attribution
+{
+	margin-top: 2pt;
+	margin-bottom: 14pt;
+	text-align: center;
+}
+.blockquote
+{
+	margin-top: 7pt;
+	margin-bottom: 7pt;
+	margin-right: 20pt;
+	text-align: right;
+}
+.subtitle
+{
+	font-size: 1.33rem;
+	margin-top: 3pt;
+	margin-bottom: 20pt;
+	font-weight: bold;
+	text-align: center;
+}
+.edition
+{
+	font-size: 1.25rem;
+	margin-top: 30pt;
+	margin-bottom: 20pt;
+	font-weight: bold;
+	text-align: center;
+}
+.toc-preface
+{
+	margin-top: 4pt;
+	margin-bottom: 5pt;
+	text-align: left;
+	margin-left: 32pt;
+}
+.bib
+{
+	margin-top: 10pt;
+	margin-bottom: 5pt;
+	margin-left: 10pt;
+	text-align: left;
+}
+.noindent
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	text-align: left;
+	text-indent: 0.02pt;
+}
+.indenthangingN
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 35pt;
+	text-indent: -14pt;
+	text-align: left;
+}
+.indenthangingN1
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 35pt;
+	text-indent: -20pt;
+	text-align: left;
+}
+.indenthangingN1a
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 65pt;
+	text-indent: -30pt;
+	text-align: left;
+}
+.indenthangingNN
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 50pt;
+	text-indent: -14pt;
+	text-align: left;
+}
+.notepara
+{
+	margin-top: 4pt;
+	margin-bottom: 5pt;
+	margin-left: 22pt;
+	margin-right: 22pt;
+}
+.note
+{
+	margin-top: 6pt;
+	margin-bottom: 12pt;
+	margin-left: 24pt;
+	margin-right: 24pt;
+}
+.tab-caption
+{
+	font-weight: bold;
+	margin-top: 14pt;
+	margin-bottom: 8pt;
+	text-align: center;
+	page-break-after: avoid;
+	page-break-inside: avoid;
+}
+.gloss
+{
+	margin-top: 14pt;
+	margin-bottom: 4pt;
+	margin-left: 20pt;
+        text-align: left;
+}
+.indent2
+{
+	margin-top: 4pt;
+	margin-bottom: 5pt;
+	margin-left: 15pt;
+	text-align: left;
+}
+.indentb
+{
+	margin-top: 4pt;
+	margin-bottom: 5pt;
+	margin-left: 30pt;
+	text-align: left;
+}
+.blockquotea
+{
+	margin-top: 18pt;
+	margin-bottom: 8pt;
+	margin-left: 35pt;
+	margin-right: 50pt;
+}
+.blockquoteb
+{
+	margin-top: 12pt;
+	margin-bottom: 2pt;
+	margin-left: 35pt;
+	margin-right: 35pt;
+}
+.attributiona
+{
+	margin-top: 2pt;
+	margin-bottom: 20pt;
+	margin-right: 60pt;
+        text-align: right;
+        page-break-before: avoid;
+}
+.note1
+{
+	margin-top: 6pt;
+	margin-bottom: 12pt;
+	margin-left: 20pt;
+	margin-right: 20pt;
+	background-color: #DDDDDD;
+}
+.title
+{
+	margin-top: 10pt;
+	margin-bottom: 4pt;
+	font-weight: bold;
+	page-break-inside: avoid;
+}
+.note2
+{
+	margin-top: 15pt;
+	margin-bottom: 12pt;
+	margin-left: 30pt;
+	margin-right: 30pt;
+	page-break-inside: avoid;
+	page-break-after: avoid;
+}
+.notea
+{
+	margin-top: 15pt;
+	margin-bottom: 12pt;
+	margin-left: 30pt;
+	margin-right: 30pt;
+	page-break-inside: avoid;
+	page-break-after: avoid;
+}
+.footnote
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 35pt;
+	text-indent: -14pt;
+}
+.indenthangingBP
+{
+	margin-top: 4pt;
+	margin-bottom: 4pt;
+	margin-left: 46pt;
+	text-indent: -10pt;
+}
+.ded01
+{
+	margin-top: 10pt;
+	margin-bottom: 10pt;
+	margin-left: 150pt;
+        font-style: italic;
+        font-size: 110%;
+}
+.ded02
+{
+	margin-top: 100pt;
+	margin-bottom: 5pt;
+	margin-left: 150pt;
+        font-style: italic;
+}
+.ded
+{
+	margin-top: 10pt;
+	margin-bottom: 12pt;
+	margin-left: 150pt;
+        font-style: italic;
+}
+.middle, img
+{
+     vertical-align: middle;
+}

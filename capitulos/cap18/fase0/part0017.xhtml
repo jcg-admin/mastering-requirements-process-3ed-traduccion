@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+<title>11. Non-functional Requirements</title>
+<link rel="stylesheet" type="text/css" href="../Styles/style0001.css"/>
+<link rel="stylesheet" type="application/vnd.adobe-page-template+xml" href="page-template.xpgt"/>
+</head><body>
+<h2 id="ch11"><a id="page_245"></a>11. Non-functional Requirements</h2>
+<p class="blockquote"><em>in which we look at the requirements that specify how well your product does what it does</em></p>
+<p class="noindent">How can something called &#8220;non-functional&#8221; be important? Consider this, a story that really happened: The client rejected the delivered help desk software. The functionality was correct&#8212;it supported the help desk&#8217;s activity, and did all that it was supposed to do, but the client didn&#8217;t want it. Why not? Because the users&#8212;the help desk operators&#8212;refused to use it, preferring to use the existing manual procedures. Why was the product so bad? Because the requirements team had paid almost no attention to the non-functional requirements.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note01"></a><strong><em>Why was the product so bad? Because the requirements team had paid almost no attention to the non-functional requirements.</em></strong></p>
+<hr/></div>
+<p class="indent">We should explain that: The help desk staff already had nine other applications running on their desktops. The requirements team did not bother inquiring about the users&#8217; look and feel requirements. As a consequence, the new software had a completely different interface style with a different set of icons and screen layouts. The help desk people had to use nine other applications and, quite rightfully, refused to learn a new, non-standard interface. The requirements team also ignored the usability requirements&#8212;the new software employed work sequences, metaphors, and terminology unfamiliar to the users.</p>
+<p class="indent">If that was not bad enough, the requirements team failed to gather the performance requirements, which should have specified the speeds and volumes of data handled. The result? A product with a woefully inadequate database that failed to handle the volume of requests made to the help desk. The operational requirements should have set out the operating environment and collaborating products, but didn&#8217;t. Security was overlooked, and because cultural requirements were not taken into account, the end product contained several icons considered offensive by some members of the help desk.</p>
+<p class="indent"><a id="page_246"></a>All of these issues were non-functional requirements. In this unfortunate case, their omission meant that the project was a complete failure.</p>
+<h3 id="ch11lev1sec1">An Introduction to Non-functional Requirements</h3>
+<p class="noindent">Projects that pay little or no heed to non-functional requirements often produce a product that we call &#8220;Soviet Style.&#8221; If you recall the heavy-handed, awkward designs of the Soviet era, you get the idea. The Soviet products were almost impossible to use, were inconvenient, and often were downright ugly. The central planners had no time for niceties such as usability&#8212;and if the comrades didn&#8217;t like the look of it, there was always the Gulag.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch11note02"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Soviet Style is one of the patterns of project behavior discussed in our book, <em>Adrenaline Junkies and Template Zombies: Patterns of Project Behavior.</em> Dorset House, 2009. Authors: Tom DeMarco, Peter Hruschka, Tim Lister, Steve McMenamin, James Robertson, and Suzanne Robertson.</p>
+<hr/></div>
+<p class="indent">The non-functional requirements describe the qualities that your product must have or, to put that another way, how well it does the things it does. Such requirements make the product attractive, or usable, or fast, or reliable, or safe. You use non-functional requirements to specify response times, or accuracy limits on calculations. You write non-functional requirements when you need your product to have a particular appearance, or be used by people in particular circumstances, or adhere to laws applicable to your kind of business.</p>
+<p class="indent">These properties are not required because they are the functional activities of the product&#8212;activities such as computations, data manipulations, and so on&#8212;but rather are included because the client expects the activities to be performed in a certain manner and to a specific degree of quality.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note03"></a><strong><em>The non-functional requirements describe how well your product does the things it does.</em></strong></p>
+<hr/></div>
+<p class="indent">As an example of non-functional requirements in real life, let&#8217;s look at Amazon: The Amazon site is easy to navigate, which makes it easier for customers to find things&#8212;this, of course, being the purpose of the site. It is also friendly and makes you feel like a valued customer&#8212;you can write reviews, get guidance from fellow customers and Amazon&#8217;s recommendations, check out and arrange delivery easily, and so on. Amazon has made it so incredibly attractive to shop at its site that people do just that; as a result, Amazon has become the world&#8217;s largest online retailer. Likewise, Apple&#8217;s iPad is intuitive and a joy to look at; its ease of use is attested to by stories of six-year-old children using iPads without coaching from their parents. As another example, the look and feel of the <em>New York Times</em> app boldly says, &#8220;This is a newspaper&#8212;not a collection of blogs.&#8221; Everywhere we see successful products, we see clever discovery of their non-functional requirements.</p>
+<h3 id="ch11lev1sec2">Formality Guide</h3>
+<p class="noindent">On some occasions, the non-functional aspects of the product are the prime reason for doing the project. If the users find the existing product difficult to use, slow, or unreliable, then usability, performance, and reliability, <a id="page_247"></a>respectively, could be considered the most important requirements for the new product. Paradoxically, these non-functional requirements are often overlooked, and sometimes this neglect leads to the downfall of the project.</p>
+<p class="indent">Some, though not all, of the non-functional requirements should be the earliest to be gathered and understood. They should <em>never</em> be assumed, as frequently happens, even when the customers and the developers believe they are obvious.</p>
+<div class="image1"><img src="../Images/image00499.jpeg" alt="Image"/></div>
+<p class="indent">Rabbit projects should use the requirements specification template (see <a href="part0024.xhtml#app01">Appendix A</a>) as a checklist of non-functional requirements types. Go through the list&#8212;ensuring that you check the subtypes&#8212;with your key stakeholders and determine their priorities regarding non-functional requirements. &#8220;All of them&#8221; is not an acceptable answer. Keep the project team aware of these high-priority requirements as you work through the user stories. Also keep in mind that you can write non-functional story cards that are a stand-alone requirement, and have no functional component.</p>
+<div class="image1"><img src="../Images/image00500.jpeg" alt="Image"/></div>
+<p class="indent">Horse projects have multiple stakeholders. The requirements analysts must ensure that they capture everyone&#8217;s non-functional requirements, as well as identify and deal with the conflicts between non-functional requirements originating from the different and scattered stakeholders.</p>
+<div class="image1"><img src="../Images/image00501.jpeg" alt="Image"/></div>
+<p class="indent">Elephant projects have a need to capture all of their requirements in written form, including the non-functional ones. We suggest you group the non-functional requirements by type in the specification. Requirements can be grouped by use case, but as there will be overlap between use cases, grouping by type prevents duplication.</p>
+<h3 id="ch11lev1sec3">Functional Versus Non-functional Requirements</h3>
+<p class="noindent">In our ongoing example, we have explored various aspects of the IceBreaker product in earlier chapters. Part of this product&#8217;s functionality is to record road temperatures and moisture levels each time this data is transmitted by the weather stations. Recording data is a functional requirement&#8212;it is part of the fundamental business process. Now suppose that this data has to be recorded within half a second; moreover, once it is recorded, no one except a supervising engineer is allowed to alter the data. These two requirements are non-functional, with the first being a performance requirement and the second a security requirement. Although these requirements are not part of the functional reason for the product&#8217;s existence, they are needed to make the product perform in the desired manner.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note04"></a><strong><em>Think of the functional requirements as those that cause the product to do the work, and the non-functional requirements as those that give character to the work.</em></strong></p>
+<hr/></div>
+<p class="indent">Non-functional requirements do not alter the product&#8217;s essential functionality. That is, the functional requirements remain the same no matter which properties you attach to them. At the risk of confusing matters, the non-functional requirements might add functionality to the product. In the <a id="page_248"></a>security example, the product would have to do things to make certain that only supervising engineers alter the data, but that functionality is needed for a non-functional reason&#8212;in this case, security. Perhaps it is easier to think of the functional requirements as those that cause the product to do the work and the non-functional requirements as those that give character to the work, and even easier to say that functional requirements are verbs and non-functional requirements are adjectives.</p>
+<p class="indent">Non-functional requirements make up a significant part of the specification. Provided the product meets the required amount of functionality, the non-functional properties&#8212;how usable, convenient, and inviting it is (see, for example, Apple&#8217;s iPad in <a href="part0017.xhtml#ch11fig01">Figure 11.1</a>)&#8212;may be the difference between an accepted, well-liked product and an unused one. Keep in mind that a large part of what people see or feel with your product is there because of the non-functional requirements.</p>
+<div class="image"><a id="ch11fig01"></a><img src="../Images/image00583.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.1. Apple&#8217;s iPad is a runaway success, largely due to its non-functional requirements. The look and feel of the product is simple and elegant, the usability is legendary (very young children use it), and the performance (the capacity of its memory, battery life, and so on) is impressive. Of course, it is also downright cool (another nonfunctional requirement). While other tablets offer similar functionality, the iPad has won its dominant market share thanks to its superior non-functional qualities. Photo courtesy of Apple.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note05"></a><strong><em>Non-functional properties may be the difference between an accepted, well-liked product and an unused one.</em></strong></p>
+<hr/></div>
+<h3 id="ch11lev1sec4">Use Cases and Non-functional Requirements</h3>
+<p class="noindent">A product use case represents a chunk of work the product does when the work is responding to a business event. In earlier chapters, you saw how the scenario breaks the product use case into a number of steps; for each of these steps, you determine the functional requirements.</p>
+<p class="indent">The non-functional requirements, however, do not fit so neatly into this partitioning theme. Some of them can be linked directly to a functional requirement, some apply to the product use case as a whole, and some apply to the entire product. <a href="part0017.xhtml#ch11fig02">Figure 11.2</a> shows the links between the functionality and the associated non-functional requirements.</p>
+<div class="image"><a id="page_249"></a><a id="ch11fig02"></a><img src="../Images/image00584.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.2. Non-functional requirements are properties that the functionality must have. The functionality can be represented either by a product use case or by its constituent functional requirements. In this example, the product use case has three functional requirements, each having some non-functional properties. The use case as a whole must meet certain usability requirements, whereas the look and feel requirements relate to the entire product.</p>
+<h3 id="ch11lev1sec5">The Non-functional Requirements Types</h3>
+<p class="noindent">We went back over the many requirements specifications we have written and extracted a list of the most useful properties for products to have. For the sake of convenience, we grouped them into eight major non-functional requirement types, and within those, subtypes or variations on the type. You can see these non-functional types and their identifying numbers in the Volere Requirements Specification Template.</p>
+<p class="indent">There is nothing sacred about the categories we have assigned to the non-functional requirements; feel free to make your own. We assigned categories because we have found that having a checklist of requirements types makes it easier to discover all of them&#8212;once you are aware of the different types of requirements, you ask your questions about them.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch11note06"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> <a href="part0024.xhtml#app01">Appendix A</a> contains the Volere Requirements Specification Template.</p>
+<hr/></div>
+<p class="indent">Following are the non-functional requirement types we use and recommend. Each number is the identifier allocated to that type of requirement in the requirements specification template.</p>
+<p class="indenthangingN1"><strong>10</strong> <em>Look and Feel:</em> the spirit of the product&#8217;s appearance</p>
+<p class="indenthangingN1"><strong>11</strong> <em>Usability and Humanity:</em> the product&#8217;s ease of use, and any special considerations needed for a better user experience</p>
+<p class="indenthangingN1"><strong>12</strong> <em>Performance:</em> how fast, how safe, how many, how available, and how accurate the functionality must be</p>
+<p class="indenthangingN1"><a id="page_250"></a><strong>13</strong> <em>Operational:</em> the operating environment of the product, and any considerations that must be taken into account for this environment</p>
+<p class="indenthangingN1"><strong>14</strong> <em>Maintainability and Support:</em> expected changes, and the time needed to make them; also specification of the support to be given to the product</p>
+<p class="indenthangingN1"><strong>15</strong> <em>Security:</em> access, confidentiality, recoverability, and auditability of the product</p>
+<p class="indenthangingN1"><strong>16</strong> <em>Cultural and Political:</em> special requirements that come about because of the culture and customs of people who can come in contact with the product</p>
+<p class="indenthangingN1"><strong>17</strong> <em>Legal:</em> the laws and standards that apply to the product</p>
+<p class="indent">We look at each of these categories in more detail as we go through this chapter. In some cases, the nature of the non-functional requirement suggests how you might go about finding any requirements of the types applicable to your product. If nothing suggests itself, refer to the discussion later in the chapter regarding how to go about eliciting the non-functional requirements.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note07"></a><strong><em>The requirement type is a device to help you to find the requirements; think of it as a pointer to questions you have to ask.</em></strong></p>
+<hr/></div>
+<p class="indent">As you read though these requirement types, keep in mind that sometimes it is difficult to say exactly which type a requirement is. When this sort of uncertainty arises, it could indicate that you have several requirements posturing as one, or that you have one of those not-uncommon requirements that is just too difficult to categorize. If this bothers you, then you can give a requirement multiple types. Don&#8217;t sweat it&#8212;the category is not important; the requirement is.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note08"></a><strong><em>Later you will add a fit criterion to the requirement to clarify it and make it testable.</em></strong></p>
+<hr/></div>
+<p class="indent">One other thing to keep in mind as you go through the various non-functional requirements: For the moment, we are dealing only with the description and rationale of the requirement. Some of the examples we give might seem a little vague, ambiguous, or loosely worded. The method of attack is to initially capture the stakeholder&#8217;s <em>intention</em> for the requirement. Later you will add a measurement&#8212;we call it a fit criterion&#8212;to the requirement to clarify it and make it testable. We discuss fit criteria in <a href="part0018.xhtml#ch12">Chapter 12</a>, but for the moment we ask you to accept that it is possible to measure such things as &#8220;attractive,&#8221; &#8220;exciting,&#8221; &#8220;easy,&#8221; and other adjectives that appear in the descriptions of non-functional requirements.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch11note09"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Miller, Roxanne. <em>The Quest for Software Requirements</em>. MavenMark Books, 2009. This book contains an extensive list of questions to help you discover the nonfunctional requirements.</p>
+<hr/></div>
+<h3 id="ch11lev1sec6">Look and Feel Requirements: Type 10</h3>
+<p class="noindent">Look and feel requirements describe the intended spirit, the mood, the style of the product&#8217;s appearance. These requirements specify the <em>intention</em> of the appearance, and are not a detailed design of an interface. For example, suppose you have a look and feel requirement like this:</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note10"></a><a id="page_251"></a><strong><em>Description: The product shall comply with corporate branding standards.</em></strong></p>
+<hr/></div>
+<p class="noindent">This requirement does not say the company logo must occupy 10 percent of the screen, nor does it talk about the colors or the typefaces to be used. It simply states that the product must comply with the branding standards your organization has established. These standards are published elsewhere&#8212;your own organization has a department (usually the communications department) or group responsible for these standards&#8212;and the designer has access to them. The fit criterion, when you add it, measures compliance with the standards.</p>
+<p class="indent">Consider the look and feel requirements that you might build into your next product. Among other appearances appropriate for your product, you might want it to have some of the following characteristics:</p>
+<p class="indenthangingB">&#8226; Appears to be simple to use</p>
+<p class="indenthangingB">&#8226; Approachable, so that people do not hesitate to use it</p>
+<p class="indenthangingB">&#8226; Authoritative, so that users feel they can rely on it and trust it</p>
+<p class="indenthangingB">&#8226; Conforming to the client&#8217;s other products</p>
+<p class="indenthangingB">&#8226; Attractive to children or some other specific group</p>
+<p class="indenthangingB">&#8226; Unobtrusive, so that people are not aware of it</p>
+<p class="indenthangingB">&#8226; Innovative and appearing to be state of the art</p>
+<p class="indenthangingB">&#8226; Professional looking</p>
+<p class="indenthangingB">&#8226; Exciting</p>
+<p class="indenthangingB">&#8226; Cool</p>
+<p class="indent">In some application areas, software has become a commodity, and the distinction between the functionality of competing products has largely disappeared. In such cases, it falls to the non-functional requirements to differentiate one product from another. Usually, the noticeable and exceptional products have a distinctly superior look and feel.</p>
+<p class="indent">You should also consider the audience for your product (see <a href="part0017.xhtml#ch11fig03">Figure 11.3</a>). You are probably not building a product for vampires <a id="page_252"></a>and their taste for the dark and the gothic, but even when the product will be used in-house, your users have needs when it comes to the appearance of the software. If your product is for sale, then its appearance makes a major contribution to the customer&#8217;s buying decision.</p>
+<div class="image"><a id="ch11fig03"></a><img src="../Images/image00585.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.3. This is your user&#8212;will she be happy with the standard Windows interface? The intended audience for the product largely determines its look and feel requirements. These requirements make it attractive to the audience and sometimes make the difference between a successful product and one that no one wants to use.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note11"></a><strong><em>Developers of Web products should place a great deal of emphasis on the look and feel requirements.</em></strong></p>
+<hr/></div>
+<p class="indent">Developers of products intended for the Web should place a great deal of emphasis on the look and feel requirements. Your client has in mind the kind of experience he wants visitors to the site to have. Your task is to determine these requirements and to specify them with look and feel requirement descriptions such as these:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note12"></a><strong><em>The product shall be conservative.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be intriguing.</em></strong></p>
+<p class="notepara"><strong><em>The product shall appear authoritative.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be attractive to an older audience.</em></strong></p>
+<p class="notepara"><strong><em>The product shall appear simple to use.</em></strong></p>
+<p class="notepara"><strong><em>The product shall appear state of the art.</em></strong></p>
+<p class="notepara"><strong><em>The product shall have an expensive appearance.</em></strong></p>
+<hr/></div>
+<p class="indent">You might be tempted to describe the required look and feel by using a prototype; however, we urge caution because a prototype does not always convey the requirements accurately enough. Prototypes (we usually refer to them as &#8220;sketches&#8221;), when used to aid requirements discovery, are not intended to be designs for the final product. Instead, they are experiments conducted to find the appropriate functionality, and are usually created before all the requirements are known. Unfortunately, because a prototype is a physical artifact, the developer might assume that the end product is supposed to be an almost exact reproduction of the prototype. He has no way of knowing which of the prototype&#8217;s features must be implemented exactly as they appear, and which of them are not intended to be definitive. Thus it is important to write the look and feel requirements specifically, and not leave it to someone&#8217;s interpretation of a prototype.</p>
+<p class="indent">If you know your product will be implemented using software, then some of your look and feel requirements can be described by citing the appropriate interface standards.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note13"></a><strong><em>The product shall comply with Windows User Experience Interaction Guidelines for Windows 8.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_253"></a>And here&#8217;s one other requirement that you should consider:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note14"></a><strong><em>The product shall conform to the established look and feel of the owning organization&#8217;s products.</em></strong></p>
+<hr/></div>
+<p class="indent">To reiterate the key point, the look and feel requirements describe the intention of the appearance, and are not the design of the interface. To design the product at this stage would be premature&#8212;you do not yet know the complete requirements of the product. Designing is the task of the product&#8217;s designers, once they know the requirements.</p>
+<h3 id="ch11lev1sec7">Usability and Humanity Requirements: Type 11</h3>
+<p class="noindent">These days, usability is crucial. Your users have become accustomed to products for both personal and business use that make for a pleasant, user-oriented experience. To ignore these usability needs is folly&#8212;and yet we find that usability requirements are often overlooked owing to the assumption that no sane developer would build a product that is <em>hard</em> to use. In the end, the product&#8217;s usability might be one of the key factors that determine whether the intended users actually use it.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch11note15"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> For more on how to define your users, refer to the &#8220;Stakeholders&#8221; section in <a href="part0009.xhtml#ch03">Chapter 3</a>, Scoping the Business Problem. <a href="part0025.xhtml#app02">Appendix B</a> provides stakeholder templates.</p>
+<hr/></div>
+<p class="indent">The usability and humanity requirements make the product conform to the users&#8217; abilities and expectations. In <a href="part0024.xhtml#app01lev1sec9">Section 3</a> of the requirements specification template, we describe Users of the Product, and explain how to classify their skill levels. What kind of people are they? What kind of product do they need to do their jobs? The usability requirements ensure that you make a successful product for them. (See <a href="part0017.xhtml#ch11fig04">Figure 11.4</a>.)</p>
+<div class="image"><a id="ch11fig04"></a><img src="../Images/image00586.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.4. Consider the capabilities and knowledge of your intended audience when writing the usability requirements.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch11note16"></a><strong><em>Usability requirements make the product conform to the user&#8217;s abilities and expectations of the usage experience.</em></strong></p>
+<hr/></div>
+<p class="indent">The usability of a product affects productivity, efficiency, error rates, and acceptance (i.e., whether people actually use the product). Carefully consider what your client is trying to achieve with the product before writing <a id="page_254"></a>these requirements. For example, you might write the following usability requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note17"></a><strong><em>The product shall be usable by customers with limited experience of using computers.</em></strong></p>
+<hr/></div>
+<p class="noindent">You could also target a different user group:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note18"></a><strong><em>The product shall be easy to use by certified mechanical engineers.</em></strong></p>
+<hr/></div>
+<p class="noindent">This requirement captures the intention of your client, and for the moment, it is sufficient; later you will complete it and make it testable. &#8220;Easy to use&#8221; and &#8220;easy to learn&#8221; are slightly different characteristics. Easy-to-use products are designed to facilitate an ongoing efficiency, so perhaps some training is necessary before using the product. For example, suppose you were specifying a product to be used for some repetitive task in an office by clerical workers. You would be well advised to make it easy to use, even if the ease of use means training people to use the product, because the ongoing efficiency will pay for this extra effort many times over.</p>
+<p class="indent">Adobe Photoshop is a case in point. Photoshop is a complex product that offers an amazing wealth of options for the manipulation of digital images to its intended audience of graphic artists and photographers. The Photoshop learning curve is a steep one: There is lot to be learned, and we would venture to say that it is not particularly easy to learn (at least it was not for one of your authors). However, once learned, Photoshop&#8217;s features make manipulating images a straightforward&#8212;even easy&#8212;task. Given the depth of functionality needed to do the task and its inherent complexity, Adobe has made its product easy to use once you have learned how to use it.</p>
+<p class="indent">By contrast, easy-to-learn products are aimed at those tasks that are done infrequently and, therefore, may be forgotten between uses&#8212;yearly reports, rarely used features of a software product, and so on. Products that are used by the public&#8212;for which no prior training is feasible&#8212;must also be easy to learn. For example, telephones, Internet connections in public places, and dispensing machines must be easy to learn.</p>
+<p class="indent">You might describe your requirement as follows:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note19"></a><strong><em>Description: The product shall be easy to learn.</em></strong></p>
+<hr/></div>
+<p class="noindent">Alternatively, you might write this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note20"></a><a id="page_255"></a><strong><em>Description: The product shall be easy to use on the first attempt by a member of the public without training.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: This is a new product and we need our customers to voluntarily switch to using it.</em></strong></p>
+<hr/></div>
+<p class="noindent">This description might at first seem blindingly obvious. But it <em>is</em> a requirement: Your stakeholder wants the product to be easy to learn, and the rationale gives some insight into why the stakeholder has included the requirement. Later, when you add its fit criterion (which is so important that we have devoted the next chapter to it), you can quantify &#8220;easy to use on the first attempt.&#8221; A suitable fit criterion might be written this way:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note21"></a><strong><em>Fit Criterion: Ninety percent of a panel that is representative of the customer base shall successfully complete [list of tasks] within 90 seconds of their first encounter.</em></strong></p>
+<hr/></div>
+<p class="indent">We once had a client who asked for the product to be &#8220;friendly.&#8221; Because we could not immediately think of a suitable measurement for &#8220;friendly,&#8221; we felt, naturally enough, that we could not write &#8220;friendly&#8221; as a requirement. Later on, a little questioning revealed that the product the client had in mind would appeal to the personnel consultants who were to use it. He knew that the consultants would be more productive if they switched to the new product, but he also knew that they would not use it, or would use it badly, if they didn&#8217;t like it.</p>
+<p class="indent">With that understanding, the requirement began to look like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note22"></a><strong><em>The personnel consultants shall like the product.</em></strong></p>
+<hr/></div>
+<p class="noindent">We suggested to the client that we could measure the number of consultants who, after an initial training period, preferred to work with the new product rather than their old way. The client agreed with this plan: He said that he would be satisfied if 75 percent of the consultants were using the product after a six-week familiarization period. He decided to use an anonymous survey to poll the consultants.</p>
+<p class="indent">Thus we had the description and rationale for our usability requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note23"></a><strong><em>Description: The product shall provide the preferred way of working for the personnel consultants.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: To build the consultants&#8217; confidence in the product.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_256"></a>We also had the fit criterion:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note24"></a><strong><em>Fit Criterion: Seventy-five percent of the consultants shall switch to using the product after a six-week familiarization period.</em></strong></p>
+<hr/></div>
+<p class="indent">Usability and humanity requirements can cover areas such as the following:</p>
+<p class="indenthangingB">&#8226; Rate of acceptance or adoption by the users</p>
+<p class="indenthangingB">&#8226; Productivity gained as a result of the product&#8217;s introduction</p>
+<p class="indenthangingB">&#8226; Error rates (or reduction thereof)</p>
+<p class="indenthangingB">&#8226; Use by people who do not speak the language of the country where the product is to be used</p>
+<p class="indenthangingB">&#8226; Personalization and internationalization to allow users to change to local spelling, currency, and other preferences</p>
+<p class="indenthangingB">&#8226; Accessibility to handicapped people (this is sometimes mandated by law)</p>
+<p class="indenthangingB">&#8226; Use by people with no previous experience with computers (an important, albeit often-forgotten consideration)</p>
+<p class="indenthangingB">&#8226; Usage during the hours of darkness (this caters to the vampire community)</p>
+<p class="indent">Politeness is another aspect of usability that is often overlooked. Have you ever used a website that asks you to create an account by filling in all of your personal details and then asks you to enter a password? Once you do so, you get this message: &#8220;Your password should be a mixture of 8 alphanumeric characters including one uppercase and one numeric digit; reenter your password.&#8221; Meanwhile all of the personal details that you entered on your previous attempt to create an account have been obliterated and you are expected to do it all again. We would not tolerate this behavior from another human being, so why should we tolerate it from a piece of software? This sort of behavior toward a user is indicative of a missing politeness requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note25"></a><strong><em>Description: The product shall avoid asking the user to duplicate any entered data.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: To build the user&#8217;s confidence in the product.</em></strong></p>
+<hr/></div>
+<p class="indent">Usability requirements are derived from what your client is trying to achieve with the operability of the product and from which kind of experience the users expect. Naturally, the users&#8217; characteristics make a difference to their expectations. You, as the requirements analyst, have to discover <a id="page_257"></a>these characteristics and determine which levels of usability will turn the product into a useful and pleasant experience for them.</p>
+<p class="indent">Before you write your usability requirements, it is helpful to have a very clear picture of who will be using your product. In <a href="part0013.xhtml#ch07">Chapter 7</a>, we discussed the process of constructing a persona: a virtual person that is a distillation of the majority of your users. You build a persona by surveying your user community, and then derive the archetypical character to represent that community. When the team derives the persona, team members know it so well that they are able to come to a quick consensus of what is appropriate for that persona. As a consequence, you write the usability requirements to suit the persona&#8212;the embodiment of almost all of the people who will actually use your product&#8212;instead of writing them to suit your own personal preferences, or the preferences of just the one or two loudest users.</p>
+<p class="indent">Pay attention to usability, as it often leads you to discover the differentiating factor between competing products.</p>
+<h3 id="ch11lev1sec8">Performance Requirements: Type 12</h3>
+<p class="noindent">Performance requirements are written when your product needs to perform some tasks in a given amount of time, some tasks need to be done to a specific level of accuracy, or the product needs to have certain data storage capacity, or it has to achieve a certain volume of throughput.</p>
+<p class="indent">Consider these requirements carefully. Everyone asks for a product with a quick response time, but the need for speed must be genuine. All too often, we want things to be done quickly when there is no real need to do so. If a task is to produce a monthly summary report, then there is probably no need to complete this job quickly. By contrast, the very success of the product may depend on speed:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note26"></a><strong><em>The product shall identify whether an aircraft is hostile or friendly within 0.25 second.</em></strong></p>
+<hr/></div>
+<p class="indent">Capacity is another performance requirement. This requirement is one of the most critical ones for an ATM network:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note27"></a><strong><em>The product shall support 2,000 concurrent users.</em></strong></p>
+<hr/></div>
+<p class="indent">The client for the IceBreaker product wanted to sell it to road authorities around the world. These authorities are responsible for geographical areas of varying sizes, so the client needed to ensure that the product could handle the largest area covered by any potential client. Initially we would have written the requirement as follows:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note28"></a><a id="page_258"></a><em><strong>The product shall accommodate the largest geographical area of any road authority in the world.</strong></em></p>
+<hr/></div>
+<p class="noindent">Of course, this is not a practical requirement to hand over to a designer, so eventually we refined it:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note29"></a><strong><em>Description: The product shall have the capacity for 5,000 roads.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: The maximum number of roads in the area of any potential customer for the product.</em></strong></p>
+<hr/></div>
+<p class="indent">When you are thinking about performance requirements, consider such aspects as these:</p>
+<p class="indenthangingB">&#8226; Speed to complete a task</p>
+<p class="indenthangingB">&#8226; Accuracy of the results</p>
+<p class="indenthangingB">&#8226; Safety to the operator</p>
+<p class="indenthangingB">&#8226; Volumes of data to be held by the product</p>
+<p class="indenthangingB">&#8226; Ranges of allowable values</p>
+<p class="indenthangingB">&#8226; Throughput, such as the rate of transactions</p>
+<p class="indenthangingB">&#8226; Efficiency of resource usage</p>
+<p class="indenthangingB">&#8226; Reliability, often expressed as the mean time between failures</p>
+<p class="indenthangingB">&#8226; Availability&#8212;the uptime or time periods when users can access the product</p>
+<p class="indenthangingB">&#8226; Fault tolerance and robustness</p>
+<p class="indenthangingB">&#8226; Scalability of most of the above</p>
+<p class="indent">Performance requirements include the risk of damage to people or property. If your product is a lawn mower, then there is a genuine need for the product to avoid cutting off the user&#8217;s toes. Isaac Asimov included this requirement in his laws of robotics:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note30"></a><strong><em>A robot shall not injure a human being.</em></strong></p>
+<hr/></div>
+<p class="indent">Hardware is not the only potential source of damage. You should consider whether your software product could cause damage, either directly or indirectly. The IceBreaker product schedules trucks to spread de-icing materials on roads. Because environmental damage from this material can be serious, the requirement covers this issue:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note31"></a><a id="page_259"></a><em><strong>Description: The product shall schedule de-icing activities so that the minimum necessary amounts of de-icing material are spread on roads.</strong></em></p>
+<p class="notepara"><em><strong>Rationale: To minimize environmental damage.</strong></em></p>
+<hr/></div>
+<p class="indent">In some cases, you may want to specify a performance requirement for the outcome of a use case. For example, we found this performance-related requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note32"></a><strong><em>Description: The product shall schedule de-icing activities so that the rescheduled de-icing truck is estimated to arrive at the breakdown location within 30 minutes of breakdown notification.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: To resume de-icing as soon as possible.</em></strong></p>
+<hr/></div>
+<p class="indent">The performance requirements come mainly from the operating environment. Each environment has its own set of circumstances and conditions. The people, machines, devices, environmental conditions, and so on all place demands on the product. The way your product responds to these conditions&#8212;how fast it has to be, how strong, how big, how often&#8212;dictates the appropriate performance requirements.</p>
+<h3 id="ch11lev1sec9">Operational and Environmental Requirements: Type 13</h3>
+<p class="noindent">Operational requirements specify what the product has to do if it is to operate correctly in its environment. In some cases the operating environment creates special circumstances that have an effect on the way the product must be constructed.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note33"></a><strong><em>Description: The product shall be used in and around trucks at night and during rainstorms, snow, and freezing conditions.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: These are the most likely conditions that the truck drivers encounter when de-icing roads.</em></strong></p>
+<hr/></div>
+<p class="noindent">Consider the negative impact on the product if this requirement had not been written, particularly if the designer failed to take into account that the truck driver would be wearing gloves.</p>
+<p class="indent">Not all products must operate in extreme environments&#8212;most products are written for personal computers or workstations situated in offices with an uninterruptible power supply. Even the seemingly simple environment may <a id="page_260"></a>be more demanding than it first appears, however, or it may become more demanding if the operational requirements are not considered carefully.</p>
+<p class="indent"><a href="part0017.xhtml#ch11fig05">Figure 11.5</a> refers to a cargo airline that built its own controller for the high-loader. High-loaders are the machines used to lift the pallets and containers up to the aircraft cargo doors; you have probably watched these devices while staring out the departure gate window waiting for your flight to board. For some reason, the airline&#8217;s requirements team failed to include the requirement that the product would be used outside for extended periods&#8212;the first rainstorm shorted out the electronics of version 1.0 of the controller.</p>
+<div class="image"><a id="ch11fig05"></a><img src="../Images/image00587.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.5. Will the product work in its intended operating environment?</p>
+<p class="indent">Operational requirements are also written when the product has to collaborate with partner products, access outside databases, or interact with other systems that supply information. These items show up as actors on the product use case diagram, or as adjacent systems on the work context model.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note34"></a><strong><em>The product shall interact in compliance with the Visa International and Regional Operating Regulations issued January 15, 2012.</em></strong></p>
+<hr/></div>
+<p class="indent">To find the operational requirements, look at your product boundary and consider the needs of each of the adjacent systems and/or actors. If necessary, interview each actor or representative of the system to find the requirements resulting from the way that it goes about its product-related work.</p>
+<p class="indent">You might have to describe the physical environment affecting the users when they use the product. This often means special constraints are placed on the way the product is constructed. For example, if the product will be used by people in wheelchairs or while people are driving their cars, then you must specify that constraint.</p>
+<p class="indent"><a id="page_261"></a>Operational requirements can cover these issues:</p>
+<p class="indenthangingB">&#8226; The operating environment.</p>
+<p class="indenthangingB">&#8226; The condition of the users. Are they in the dark (remember those vampires), in a hurry, and so on?</p>
+<p class="indenthangingB">&#8226; Partner or collaborating systems.</p>
+<p class="indent">Mobile devices have their own special set of requirements:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note35"></a><strong><em>The product shall survive being dropped from shoulder height.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be usable in variable lighting conditions.</em></strong></p>
+<p class="notepara"><strong><em>The product shall conserve battery life.</em></strong></p>
+<hr/></div>
+<p class="indent">If you are building products for sale, you should include any requirements needed to turn the product into a distributable or saleable item. It is also appropriate to describe any requirements that relate to the successful installation of the product.</p>
+<h3 id="ch11lev1sec10">Maintainability and Support Requirements: Type 14</h3>
+<p class="noindent">Usually at requirements time you do not know exactly how much maintenance your product will undergo in its lifetime, nor do you always know which type of maintenance it will need. Nevertheless, maintenance can, to some extent, be foreseen for certain products. Consider whether any expected changes will occur in the following areas:</p>
+<p class="indenthangingB">&#8226; Organization</p>
+<p class="indenthangingB">&#8226; Environment</p>
+<p class="indenthangingB">&#8226; Laws that apply to the product</p>
+<p class="indenthangingB">&#8226; Business rules</p>
+<p class="indent">Might other factors affect your product? If you know or strongly suspect that the product will undergo relatively heavy maintenance due to expected changes, then specify the types of expected changes and the amount of time allowed for those changes.</p>
+<p class="indent">If you are creating a software product that should be able to run on several different types of operating system, then specify it:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note36"></a><strong><em>Description: The product shall be readily portable to Android and iOS.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: We anticipate moving into the mobile device market.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_262"></a>Here you are saying to the developer that you want to be able to implement the product on another platform at some point in the future, and that you will hold him accountable for the adaptability of the product to a new device. When you attach the fit criterion to this requirement, you specify the characteristics of the device and the expected time or effort necessary to make the transition.</p>
+<p class="indent">The IceBreaker product had this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note37"></a><strong><em>The product shall be translated into various foreign languages. As yet, the languages are unknown.</em></strong></p>
+<hr/></div>
+<p class="noindent">This requirement had a major effect on the product&#8217;s designers. They designed the interface in such a way as to make it easy to add new languages. Also, they took into account the fact that different languages sometimes mean different cultures and different ways of presenting data.</p>
+<p class="indent">Support requirements are also covered in this section of the requirements specification. In some cases, your client may indicate that the product will be supported by the existing help desk; in other cases, the product must be entirely self-supporting. By making this point clear at requirements time, you ensure that the designer builds in the appropriate mechanisms for contacting the help desk, or providing answers for questions likely to arise with usage.</p>
+<h3 id="ch11lev1sec11">Security Requirements: Type 15</h3>
+<p class="noindent">Security is perhaps the most difficult type of requirement to specify, and potentially the one posing the greatest risk to the owning organization if it is not handled correctly. When you write security requirements, consider the nature of security as it is applied to software and allied products. Shari Lawrence Pfleeger points out that security can be thought of as having three aspects:</p>
+<p class="indenthangingB">&#8226; Access: The product&#8217;s data and functionality are accessible to authorized users and can be produced in a timely manner. Other access requirements focus on denying access to unauthorized people.</p>
+<p class="indenthangingB">&#8226; Privacy: Data stored by the product is protected from unauthorized or accidental disclosure.</p>
+<p class="indenthangingB">&#8226; Integrity: The product&#8217;s data is the same as the source, or authority, of the data, and is protected from corruption.</p>
+<p class="noindent">We have added a fourth security aspect:</p>
+<p class="indenthangingB">&#8226; Audit: what the product has to do to allow complete verification of its operations and data.</p>
+<h4 id="ch11lev2sec1"><a id="page_263"></a>Access</h4>
+<p class="noindent">Access also means the data is, well, accessible. In other words, the product stores its data in a way that users can get at it and understand it when they get it.</p>
+<p class="indent">In a security context, access requirements specify what the product has to do to ensure that the product&#8217;s data is available <em>only</em> to authorized users. We often use software &#8220;locks&#8221; to prevent anyone except the authorized users from reaching the data. At the same time, any security devices employed must not hinder or delay the authorized users from getting what they want when they want it.</p>
+<p class="indent">When you write this kind of requirement, you are specifying the allowable access&#8212;who is authorized, under which circumstances authorization is valid, and which data and what functions are accessible to each authorized user.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note38"></a><strong><em>The product shall ensure that only authorized users have access to the [name of] data (or function).</em></strong></p>
+<hr/></div>
+<p class="noindent">The term &#8220;authorized&#8221; may also need some further explanation. For example, are all authorized users authorized all the time? Does access depend on the time of day or the location of the user at the time of access? Must a user collaborate with another authorized user to gain access? In other words, is the authorization conditional? If so, write these conditions as a requirement.</p>
+<h4 id="ch11lev2sec2">Privacy</h4>
+<p class="noindent">Privacy is a concern to more and more people, as well as to organizations. We are dealing with privacy under the heading of security, but these requirements could also be envisioned as legal requirements; most Western countries have laws governing privacy of personal information held within computer systems.</p>
+<p class="indent">Your own concern is most likely writing the requirements for what the product has to do to ensure the privacy of its data. This capability is partly controlled by access, as we discussed earlier, and partly by the product ensuring that its data is not sent or distributed to unauthorized people.</p>
+<p class="indent">For example, if data held within the product can be printed, the product loses control of that data. Obviously, printed pages can be removed from the organization&#8217;s office, in which case they are no longer secure and privacy can no longer be guaranteed. In the United Kingdom, there have been several recent cases of sensitive government information being printed and then falling into the wrong hands. In one case&#8212;we are not making this up&#8212;the documents were left on a commuter train in a folder marked &#8220;Top Secret.&#8221;</p>
+<p class="indent"><a id="page_264"></a>You might consider adding this requirement to your specification:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note39"></a><strong><em>The product shall prevent all personal and confidential data from being printed.</em></strong></p>
+<hr/></div>
+<p class="noindent">This will prevent any embarrassing (or perhaps illegal) revelations of data. It will also not reveal the existence of any vampires in your records. You might also consider this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note40"></a><strong><em>The product shall deliver data in a manner that prevents further or second-hand use by unauthorized people.</em></strong></p>
+<hr/></div>
+<p class="indent">If your organization holds personal information about its customers, then a little effort expended at the requirements stage might well prevent significant fines being levied later if that private information is ever released, either accidentally or intentionally, from the organization.</p>
+<h4 id="ch11lev2sec3">Integrity</h4>
+<p class="noindent">Integrity means that the data held by the product corresponds exactly to what was delivered to the product from the adjacent system (the authority for the data). You must consider requirements for preventing the loss or corruption of data and, should the worst happen, recovering lost or corrupted data. Your product, when it goes into production, will hold data that is important to the owning organization&#8212;integrity requirements are intended to protect that data.</p>
+<p class="indent">In our de-icing example, weather stations send data about temperature and precipitation to the IceBreaker product. The weather station originates the data and, therefore, is the authority for it. Any copies of this data, such as those held by IceBreaker, must be faithful to the weather station&#8217;s version. Here is the integrity requirement for the IceBreaker product:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note41"></a><strong><em>The product shall ensure its road temperature data corresponds to the data transmitted by the weather station.</em></strong></p>
+<hr/></div>
+<p class="indent">You should also consider other integrity requirements, such as those that cause the product to prevent unintentional misuse by authorized users&#8212;the most common form of data corruption. Naturally, the product must protect itself against improper usage by outsiders as well.</p>
+<p class="indent">Integrity also covers those requirements to prove the integrity of the product after some abnormal happening. These events can include such things as a power failure, an exceptional operating condition, or unusual environmental conditions such as fire, flood, or bombing.</p>
+<h4 id="ch11lev2sec4"><a id="page_265"></a>Auditing</h4>
+<p class="noindent">You should consider normal auditing to be part of the security section of your specification. Most accounting products have a requirement that they be able to be audited, to ensure that no mistakes are made and that the results shown by the product are correct. Audits are also used to detect fraud or misuse, so audit requirements are often written to say that that the product must leave an audit trail. The precise nature of your audit requirements must be negotiated with your own auditors, who, naturally, are stakeholders for your project.</p>
+<p class="indent">Audit requirements are standard for any product dealing with money or valuables. Their inclusion often results in requirements for the product to retain its records for a given time.</p>
+<p class="indent">Audit may also mean that the product maintains data on who has accessed which information. The intention of this kind of requirement is to ensure that users cannot later deny they used the product or had access to its information.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note42"></a><strong><em>Description: The product shall retain a journal of all transactions for the statutory period.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: This is required by the auditors and is required by applicable accountancy laws.</em></strong></p>
+<hr/></div>
+<h4 id="ch11lev2sec5">. . . And No More</h4>
+<p class="noindent">Consider the effect of adding &#8220;. . . and no more&#8221; to all of your requirements. This phrase means that the product must do no more than the requirement specifies. For example, if the requirement is to find a name and address from a file, then the product must not delete or change the name and address after finding them.</p>
+<p class="indent">Consider this access requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note43"></a><strong><em>The product shall allow access to authorized users.</em></strong></p>
+<hr/></div>
+<p class="noindent">The &#8220;. . . and no more&#8221; heuristic yields a complementary requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note44"></a><strong><em>The product shall ensure that only authorized users are able to gain access.</em></strong></p>
+<hr/></div>
+<p class="noindent">For security reasons, you might consider adding an overriding requirement to your specification:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note45"></a><a id="page_266"></a><em><strong>The product shall not do anything except that which has been specified as a requirement.</strong></em></p>
+<hr/></div>
+<p class="indent">Sometimes well-meaning product builders make the product perform faster or be bigger than specified, or they add unspecified features. While these properties may be beneficial to one or more parts of the product, they may well have a detrimental effect on the product as a whole or on the security of the product. We know of several cases where unauthorized or unspecified features added to a bank&#8217;s website opened a serious security loophole. It is necessary to ensure that your development team does not build in extra features or properties without first negotiating their inclusion as requirements.</p>
+<p class="indent">Immunity is also part of the security requirements. Specify requirements for the product to protect itself against malevolent software such as viruses, worms, Trojan horses, and any of the many other variations on the theme of attacking another computer.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch11note46"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Pfleeger, Charles, and Shari Lawrence Pfleeger. <em>Analyzing Computer Security: A Threat/Vulnerability/Countermeasure Approach</em>. Prentice Hall, 2011.</p>
+<hr/></div>
+<p class="indent">Clearly, security is important, and sometimes essential. It should be assigned a priority that reflects the value of misusing the product. For example, if your product is to be used by a bank, or if it processes credit card or financial trading transactions, then the value of misuse (in financial terms) is high. Similarly, if your product is intended for the military, then misuse may result in loss of life (perhaps even your own) or loss of a military advantage. Thus, for financial, military, or life-support products, security has a higher priority, and consumes more of the budget, than for many commercial systems.</p>
+<p class="indent">You should consider calling in a security expert as a consultant stakeholder. Software developers are not usually trained in security, and the security of some functionality and data is so important that you need experts to advise you on the security requirements.</p>
+<h3 id="ch11lev1sec12">Cultural Requirements: Type 16</h3>
+<p class="noindent">Cultural requirements specify special factors that would make the product unacceptable because of customs, religions, languages, taboos, prejudices, or almost any other aspect of human behavior. Cultural requirements are needed when you try and sell a product into a different country, particularly when its culture and language are different from your own.</p>
+<p class="indent">While &#8220;hello&#8221; and &#8220;stop&#8221; are almost universally recognized words and have the same meaning in all cultures, most other words don&#8217;t. In English we have a single word for &#8220;you,&#8221; whether we are speaking to one or many people (excluding the Southern &#8220;y&#8217;all&#8221;). Many other languages, however, <a id="page_267"></a>have a different word for the plural and singular &#8220;you.&#8221; Matters become even more complicated in those languages that have a different &#8220;you&#8221; depending on the familiarity of the contact. In French, you use the formal <em>vous</em> to speak with people in a business situation&#8212;especially superiors&#8212;and <em>tu</em> when speaking to family and close friends. To use <em>tu</em> too soon in a relationship can be thought of as rude. In Denmark, the familiar <em>du</em> is used almost always except when speaking to old people, when you say <em>de</em>. To use the formal <em>de</em> is considered stiff and unnatural by most people.</p>
+<p class="indent">The first time your authors went to Italy, looking forward to experiencing the lively Italian atmosphere, we found an elegant, stainless steel coffee bar&#8212;the sort of place always full of beautifully dressed people all talking at once. We went to the bar and ordered two <em>cappuccini</em> and two pastries. The barman gave us a lengthy explanation in Italian, shook his head and pointed to the cashier. Thus we discovered a cultural requirement: In Italian coffee bars, it is necessary to first go to the cashier and pay, and only then to go to the bar, hand over your receipt, and place your order (<a href="part0017.xhtml#ch11fig06">Figure 11.6</a>). At the risk of being deprived of our morning coffee, we soon learned to fit into the culture.</p>
+<div class="image"><a id="ch11fig06"></a><img src="../Images/image00588.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.6. Sometimes cultural requirements are not immediately obvious.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch11note47"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Morrison, Terri, and Wayne Conaway. <em>Kiss, Bow, or Shake Hands: How to Do Business in 60 Countries</em>, second edition. Adams Media, 2006.</p>
+<hr/></div>
+<p class="indent">We take our own culture for granted, and we don&#8217;t give a lot of thought to how other people might perceive our products and ourselves. If your product is to be used outside your own country, and in some cases outside your own local region or state, consider whether you should call on the services of a cultural expert. Cultural requirements are often unexpected, and at first glance sometimes appear to be irrational, such as vampires will not enter your house unless you invite them. But you have to keep in mind that the reason behind the requirements lies outside your own culture. If your reaction is &#8220;Why on earth do they do it like that?&#8221;, it is possible that you have discovered a cultural requirement. It is also worth noting that different professions might have cultural differences. The culture of, say, engineering is quite different from that of marketing. Make sure that you do not specify a marketing-type solution for engineers.</p>
+<p class="indent"><a id="page_268"></a>Following are some requirements you might consider cultural.</p>
+<p class="noindent">Religious observances:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note48"></a><strong><em>The product shall not display religious symbols or words associated with mainstream religions.</em></strong></p>
+<hr/></div>
+<p class="noindent">Political correctness:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note49"></a><strong><em>The product shall not use any terms or icons that might possibly offend anyone on the planet.</em></strong></p>
+<hr/></div>
+<p class="noindent">Spelling:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note50"></a><strong><em>The product shall use American spelling.</em></strong></p>
+<hr/></div>
+<p class="noindent">Forcing political or cultural alignment:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note51"></a><strong><em>The product shall offer the choice of language in the order appropriate for the region of the country.</em></strong></p>
+<hr/></div>
+<p class="noindent">This last requirement comes from Belgium, where three or four languages are spoken (depending on whom you are speaking with); each region naturally considers its language to be the most important one. It is considered inappropriate to offer French <em>before</em> Flemish if the user is logged in from Flanders.</p>
+<p class="indent">The more we build products for use in different walks of life, by different professions, and for different socioeconomic groups in different countries, the more we need to consider cultural requirements.</p>
+<h3 id="ch11lev1sec13">Legal Requirements: Type 17</h3>
+<p class="noindent">The cost of litigation is one of the major risks for software-for-sale, and it can be expensive for other kinds of software as well. You must make yourself aware of the laws that apply to your kind of product, and write requirements to ensure that the product complies with these laws. Even if you are building software for use inside your own organization, be aware that laws applying to the workplace might be relevant.</p>
+<p class="indent">A legal requirement is written like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note52"></a><strong><em>The product shall comply with the Americans with Disabilities Act of 1990 as amended.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_269"></a>You may need to consult with your lawyers to determine which laws are applicable. The law itself may also specify its own requirements. For example, automated products built for drug development use by the pharmaceutical industry must be self-documenting, although the precise nature of this capability varies. Nevertheless, you (or anyone else writing requirements for these applications) have to understand that these legal requirements exist and write them into your specification.</p>
+<p class="indent">You are required by law to display copyright notices, particularly if you are using other people&#8217;s products. Products are required by law to display warning messages if there is any danger that some dim-witted user might do the wrong thing with it. For example, a blanket made in a southeast Asian country carries this warning:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note53"></a><strong><em>Warning. Do not use blanket as a hurricane shelter.</em></strong></p>
+<hr/></div>
+<p class="noindent">A label on a child&#8217;s scooter reads:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note54"></a><strong><em>This product moves when used.</em></strong></p>
+<hr/></div>
+<p class="indent">Start with your company&#8217;s lawyers; they have far more experience with the law than you. Here are several things that you can do to facilitate compliance:</p>
+<p class="indenthangingB">&#8226; Examine adjacent systems or actors&#8212;that is, the entities that have contact with your product. You can use your context diagram to identify them.</p>
+<p class="indenthangingB">&#8226; Consider their legal requirements and rights. For example, are any of the disabled-access laws applicable? Does the adjacent system have any rights to privacy for the data that you hold? Do you need proof of transaction? Or nondisclosure of the information your product has about the adjacent system?</p>
+<p class="indenthangingB">&#8226; Determine whether any laws are relevant to your product (or to the use case or the requirement). For example, are data protection, privacy laws, guarantees, consumer protection, consumer credit, or right to information laws applicable?</p>
+<h4 id="ch11lev2sec6">Sarbanes-Oxley Act<sup><a id="ch11fn01a" href="part0038.xhtml#ch11fn01">1</a></sup></h4>
+<p class="noindent">The Sarbanes-Oxley Act (SOx), officially titled the Public Company Accounting Reform and Investor Protection Act of 2002, marks a significant change to the U.S. securities laws. This legislation was enacted following a number of large-scale corporate financial scandals involving WorldCom, Enron, Arthur <a id="page_270"></a>Andersen, and Global Crossing. The act requires all publicly traded companies to report on the effectiveness of their internal accounting controls.</p>
+<p class="indent">SOx has an indirect impact on the requirements activity. That is, it makes it a criminal offense for CEOs and CFOs to neglect the integrity of the internal controls of their companies. As a consequence, traceability between the source of the information and the company&#8217;s financial reports is now essential. In effect, the executive needs to be able to review your product at some level (presumably not the code) to determine that it presents fair and accurate data about the financial status of the company. To satisfy this need, you may have to present your requirements to the executive. It certainly means that for all internal financial reporting, you must be able to produce the requirements.</p>
+<p class="indent">The Sarbanes-Oxley Act also includes provisions requiring the organization to have a credible and detailed security policy. (We looked at security previously in this chapter.) Section 404 of SOx is the part most closely tied to IT security.</p>
+<p class="indent">Even if you are outside the United States, if your product is to be used by an organization that does business with U.S. entities, then there could be SOx implications. Check with your lawyers.</p>
+<h4 id="ch11lev2sec7">Other Legal Obligations</h4>
+<p class="noindent">If you are reading this book in the United States, you should also be aware of the Health Insurance Portability and Accountability Act (HIPAA). This act restricts access and disclosure of personally identifiable medical records: You must not disclose personal medical information to unauthorized parties, and no third party must be able to reengineer statistical data to identify any individual. HIPAA has recently been extended as part of the Affordable Care Act (ACA) of 2010.</p>
+<p class="indent">The Gramm-Leach-Bliley Act applies to financial institutions and likewise prohibits the unauthorized disclosure of personal information.</p>
+<p class="indent">If your product is to be used by a unit of the U.S. government, the Federal Information Security Management Act of 2002 (FISMA) probably applies.</p>
+<p class="indent">If that is not enough to make your head ache, you should also check whether the Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010 applies to your project. This act implements financial regulatory reform, and in some cases is applicable to companies that, while outside the United States themselves, do business with U.S. companies. The act subjects foreign companies to prudential supervision in the United States if the company is adjudged to be carrying on significant financial activity in the United States.</p>
+<p class="indent">You should also check whether the Privacy and Electronic Communications (EC Directive) Regulations 2003 applies to your product. This directive, <a id="page_271"></a>which may shortly be updated, applies to non-European Union (EU) countries that are operating within the EU, as it does to EU companies that wish to export data to other countries, particularly the United States.</p>
+<p class="indent">In the United Kingdom, the Data Protection Act of 1998 prohibits using data&#8212;and this includes disclosing it&#8212;in any manner that does not comply with your organization&#8217;s registration under the Data Protection Act. The act prohibits most personal disclosure, but also provides for individuals&#8217; access to personal data held about them.</p>
+<p class="indent">There&#8217;s more. Lots more. We urge you to consult your organization&#8217;s lawyers. After all, they are paid to give advice on matters of legal compliance.</p>
+<h4 id="ch11lev2sec8">Standards</h4>
+<p class="noindent">Legal requirements are not limited to the law of the land. Some products must comply with industrial or professional standards. For example:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note55"></a><strong><em>The product shall comply with our ISO 9001 certification.</em></strong></p>
+<hr/></div>
+<p class="indent">Now that we have considered the content of the non-functional requirements, let&#8217;s look at ideas for finding them.</p>
+<h3 id="ch11lev1sec14">Finding the Non-functional Requirements</h3>
+<p class="noindent">Like all requirements, the non-functional ones can come to light at any time. Nevertheless, there are certain places where we can look that give us better opportunities to discover them.</p>
+<h4 id="ch11lev2sec9">Blogging the Requirements</h4>
+<p class="noindent">When you are trying to elicit non-functional requirements, blogs and wikis can be useful. Start a blog (or any other form of online collaborative thread) using the template&#8217;s non-functional sections and subsections as headings. That is, instead of limiting your search to &#8220;Usability Requirements,&#8221; instead use the subsections &#8220;Ease of Use,&#8221; &#8220;Personalization and Internationalization,&#8221; &#8220;Ease of Learning,&#8221; &#8220;Understandability and Politeness,&#8221; and &#8220;Accessibility.&#8221; Do not place any limits on what people can contribute, but encourage your team and your stakeholders to contribute what they think are the right properties for the product to have in these categories. You will inevitably receive a number of solutions instead of requirements, and some completely unworkable ideas, but they will provide you with the basis from which to create the abstraction needed to find the underlying requirement.</p>
+<h4 id="ch11lev2sec10"><a id="page_272"></a>Use Cases</h4>
+<p class="noindent">You can consider each use case from the point of its non-functional needs. For example, the IceBreaker product has a product use case called &#8220;Detect icy roads,&#8221; which produces the road de-icing schedule showing the roads to be treated and the trucks allocated to them. The relevant stakeholders tell you that the schedule will be used by a junior or medium-grade engineer. For each of the non-functional requirements types, interview these stakeholders about the product&#8217;s needs.</p>
+<p class="indent">For example&#8212;and we list these requirements in the order they appear in the template&#8212;the look and feel of the schedule should be such that new engineers (they have a high turnover rate) can immediately feel comfortable with it:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note56"></a><strong><em>Description: The product shall appear familiar to new engineers.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: We frequently have new junior engineers and want the product to have an appearance that is acceptable to them.</em></strong></p>
+<hr/></div>
+<p class="noindent">This requirement is slightly more difficult to quantify, but you will be able to write a suitable fit criterion for it after you have read <a href="part0018.xhtml#ch12">Chapter 12</a>. For the moment, the stakeholders&#8217; intention is sufficient.</p>
+<p class="indent">The usability and humanity requirements for the product use case are next. The stakeholders want the schedule to allow an engineer to easily direct the trucks to the correct roads. The requirement looks like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note57"></a><strong><em>Description: The product shall produce a schedule that is easy to read.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: It is important that only the correct roads are treated.</em></strong></p>
+<hr/></div>
+<p class="noindent">The rationale shows us that the reason for wanting an easy-to-read schedule relates to accuracy of the road treatment. Thus, when you write the fit criterion for this requirement, you would add a quantification that measures the number of correct roads have been treated, and thereby the success of the product in implementing this requirement.</p>
+<p class="indent">Performance requirements focus on issues such as how many, how fast, and so on. In this case, the schedule has to be produced within a few seconds of the engineer wanting it:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note58"></a><strong><em>The product shall produce the schedule within 3 seconds of the user&#8217;s request.</em></strong></p>
+<hr/></div>
+<p class="indent">Here&#8217;s another performance requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note59"></a><a id="page_273"></a><strong><em>The product shall be able to do ice prediction calculations for 5,000 roads.</em></strong></p>
+<hr/></div>
+<p class="indent">Operational and environmental requirements deal with the physical operating environment. In the IceBreaker example, they will be the same for all of the product use cases. Naturally, you need write them only once, as they describe the mandated computers, the database, and so on for the product as a whole.</p>
+<p class="indent">Maintainability and support requirements specify any special conditions that apply to keeping the product up-to-date or adapting it to another environment. The client for the IceBreaker product intends to monitor roads for different road authorities, so a maintainability requirement is written like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note60"></a><strong><em>The product shall enable the addition of new road authority areas within two days.</em></strong></p>
+<hr/></div>
+<p class="indent">Also, given that this product use case is usually activated at night, we have the following requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note61"></a><strong><em>Description: The product shall be self-supporting.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: The help desk will not be manned. There will be no fellow users available to help.</em></strong></p>
+<hr/></div>
+<p class="indent">Security requirements deal with access to the product. For the IceBreaker product, the client does not want unauthorized people running the schedule:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note62"></a><strong><em>The product shall allow access only to junior and higher-grade engineers.</em></strong></p>
+<hr/></div>
+<p class="indent">There is also an audit need here, as road authorities must be able to prove they treated the roads correctly:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note63"></a><strong><em>The product shall retain all ice predictions for all occasions on which the schedule is run.</em></strong></p>
+<hr/></div>
+<p class="indent">Cultural requirements for this product use case are concerned with fitting into the way that the engineers work:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note64"></a><strong><em>The product shall use terminology acceptable to the engineering community.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_274"></a>Finally, we reach the legal requirements. Many road authorities have a statutory obligation to prove that they have exercised due diligence in monitoring and treating the roads under their control:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note65"></a><strong><em>The product shall produce an audit report of all road schedules and their subsequent treatments. This must comply with ISO 93.080.99.</em></strong></p>
+<hr/></div>
+<h4 id="ch11lev2sec11">The Template</h4>
+<p class="noindent">Use the template as a checklist of non-functional requirement types when interviewing your stakeholders. Go through the template looking at each of the subtypes and probe for examples of each. Refer to the template in <a href="part0024.xhtml#app01">Appendix A</a> for more explanation and examples of the non-functional requirements.</p>
+<h4 id="ch11lev2sec12">Prototypes and Non-functional Requirements</h4>
+<p class="noindent">You can use prototypes to help drive out non-functional requirements. At requirements time, the prototype usually takes the form of a whiteboard sketch, a paper prototype, or some other quick-and-dirty mockup of what the product <em>might</em> be like. The intention here is not to design the product, but rather to ensure you have understood the needs by reverse-engineering the requirements from the prototype. We discussed this process in <a href="part0011.xhtml#ch05">Chapter 5</a>, Investigating the Work.</p>
+<p class="indent">In the case of the scheduling product use case, your stakeholders respond favorably to a sketch of a screen showing the roads to be treated in a glowing, cold blue color; the safe roads in green; and the treated roads in yellow. The engineers are delighted that they can see the topography of the district and the roads.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch11note66"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> See <a href="part0011.xhtml#ch05">Chapter 5</a> for guidance on building requirements prototypes.</p>
+<hr/></div>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note67"></a><strong><em>The product shall distinguish clearly between safe and unsafe roads.</em></strong></p>
+<p class="notepara"><strong><em>The product shall make any unsafe roads obvious.</em></strong></p>
+<hr/></div>
+<p class="noindent">You do not yet know that &#8220;a glowing, cold blue color&#8221; is intuitive&#8212;you need some ergonomic input or user surveys for that. Nevertheless, the intention is clear from the prototype.</p>
+<p class="indent">Go over your own prototypes using the template. For each of the non-functional types, which requirements does the prototype suggest? Go through the prototype carefully, and keep in mind that it is not the requirement, but rather a simulation of the requirement. It is unrealistic to hand over the prototype to the developer and expect the correct product to emerge.</p>
+<h4 id="ch11lev2sec13"><a id="page_275"></a>The Client</h4>
+<p class="noindent">The client for the product may also have expectations that are relevant here. In many cases, the reason for building a new product is to provide a service to the users or to the customers of the business, and the attractiveness of that service depends on one or more non-functional qualities. For example, providing portable, or highly usable, or secure functionality may be crucial to the development effort. Alternatively, your client may say that if you cannot provide an interactive and graphic display of the current trading position, then he does not want the product. Thus your client becomes the prime source of the critical non-functional requirements.</p>
+<p class="indent">Once the functional requirements are met, the non-functional qualities may be what persuade a potential customer to actually buy your product. After all, it might well have been its non-functional properties that influenced your own recent buying decisions. Also think about the non-functional requirements of products that you admire.</p>
+<p class="indent"><a href="part0017.xhtml#ch11tab01">Table 11.1</a> summarizes the questions to ask for a use case or a functional requirement. Ask your client to what degree these questions are relevant to the product that you are specifying. Your client, or the marketing department, is the source of information about what will make customers buy the product; make use of them.</p>
+<p class="tab-caption"><a id="ch11tab01"></a>Table 11.1. Finding Non-functional Requirements</p>
+<div class="image"><img src="../Images/image00589.jpeg" alt="Image"/></div>
+<p class="indent"><a id="page_276"></a>For each use case or the product as a whole, consider the factor in the first column of <a href="part0017.xhtml#ch11tab01">Table 11.1</a>. When you have an adequate knowledge of this factor, use it as a trigger to start questioning your stakeholders about the requirement types in the second column. The numbers in parentheses correspond to the sections in the Volere Requirements Specification Template.</p>
+<p class="indent">We should also mention Roxanne Miller&#8217;s book, <em>The Quest for Software Requirements</em> (cited earlier). It offers an extensive treatment of non-functional requirements; the book can be used as a guide and checklist for the business analyst when uncovering the non-functional needs.</p>
+<h3 id="ch11lev1sec15">Don&#8217;t Write a Solution</h3>
+<p class="noindent">We have already mentioned the danger of writing a solution instead of a requirement. This problem is so widespread (especially with non-functional requirements) and potentially so serious that you will forgive us if we mention it again.</p>
+<p class="indent">Don&#8217;t presuppose a design solution, or enforce a solution, by the way you write your requirement. By the same token, don&#8217;t adopt a current solution to a problem and write that as the requirement. Suppose, for example, that you write a security requirement like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note68"></a><strong><em>The product shall require a password to access account data.</em></strong></p>
+<hr/></div>
+<p class="noindent">Now the designer is forced to use a password as the solution. As a result, even if a better security device than passwords is available&#8212;and there are many to choose from&#8212;the product builder may not use it. In this case, a poorly-written requirement prevents the designer from searching for an alternative, and possibly better, solution.</p>
+<p class="indent">By writing</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note69"></a><strong><em>The product shall ensure account data can be accessed only by authorized users.</em></strong></p>
+<hr/></div>
+<p class="noindent">you are asking the product designer or a security consultant&#8212;people qualified to do this&#8212;to find the most effective security solution.</p>
+<p class="indent">Apart from potentially solving the wrong problem, one of the main concerns with writing a solution instead of a requirement is that technology is constantly changing. Solutions lock you into one technology or another, and whatever is chosen may be out of date by the time the product is built. By writing a requirement that does not include any technological component, you not only allow the designer to use the most appropriate, up-to-date technology, but also allow the product to change and adapt to new technologies as they emerge.</p>
+<p class="indent"><a id="page_277"></a>Consider this usability requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note70"></a><strong><em>The product shall use a mouse.</em></strong></p>
+<hr/></div>
+<p class="noindent">We can eliminate the technological component by rewriting the requirement in this way:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note71"></a><strong><em>The product shall use a pointing device.</em></strong></p>
+<hr/></div>
+<p class="noindent">Actually, the requirement can be improved even further by writing it as follows:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch11note72"></a><strong><em>The product shall allow the user to directly manipulate all interface items.</em></strong></p>
+<hr/></div>
+<p class="noindent">This non-solution requirement would naturally accommodate touch screen and direct finger manipulation of the content, or even eye-movement detection.</p>
+<p class="indent">To follow the guideline of not writing solutions, examine your requirement. If it contains any item of technology or any method, rewrite it to avoid mentioning the technology or method. It may be necessary to make several attempts before you reach the desired level of technological independence, but the effect on the design of the end product is worthwhile.</p>
+<p class="indent">Earl Beede suggests a &#8220;three strikes&#8221; approach to improving the requirement: List three things wrong with the requirement, and then rewrite the requirement to solve those problems. Do this a total of three times. At that stage the requirement is as good as it is ever likely to be.</p>
+<h3 id="ch11lev1sec16">Summary</h3>
+<p class="noindent">The non-functional requirements describe the qualitative behavior, or the &#8220;how well&#8221; qualities, of the product&#8212;whether it has to be fast, or safe, or attractive, and so on. These qualities come about because of the functions that the product is required to carry out.</p>
+<p class="indent">Even something as simple as the common bathroom tap shown in <a href="part0017.xhtml#ch11fig07">Figure 11.7</a> has non-functional requirements that make the difference between success and failure:</p>
+<p class="indenthangingB">&#8226; Look and Feel: The product shall appear to be easy to operate.</p>
+<p class="indenthangingB">&#8226; Usability: The product shall be able to be used by someone with wet hands.</p>
+<p class="indenthangingB">&#8226; Performance: The full flow of water shall be achievable with fewer than three hand movements.</p>
+<p class="indenthangingB"><a id="page_278"></a>&#8226; Operational: The product shall operate correctly with water up to temperatures of 70&#176;C.</p>
+<p class="indenthangingB">&#8226; Maintainability: The product shall allow any routine maintenance (such as changing a washer) to be completed in fewer than 4 minutes by a skilled operator.</p>
+<p class="indenthangingB">&#8226; Security: The product shall not be able to be operated by a child younger than six years old.</p>
+<p class="indenthangingB">&#8226; Cultural: The handle or lever shall turn in the direction dictated by local custom.</p>
+<p class="indenthangingB">&#8226; Legal: The product shall conform to the Queensland Plumbers and Drainers Board code of installation.</p>
+<div class="image"><a id="ch11fig07"></a><img src="../Images/image00590.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 11.7. How many nonfunctional requirements does a common bathroom tap have?</p>
+<p class="indent">At this stage you have written a <em>description</em> and usually a <em>rationale</em> that capture the intention of the non-functional requirements. Some of them may seem a little vague, and some of them may appear to be well intentioned and little more. Please keep in mind that you have not finished with these requirements, because you have yet to write the fit criteria. When you do so, you will write a measurement to quantify the meaning of each requirement. We look at this task in the next chapter.</p>
+</body></html>

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+<title>13. The Quality Gateway</title>
+<link rel="stylesheet" type="text/css" href="../Styles/style0001.css"/>
+<link rel="stylesheet" type="application/vnd.adobe-page-template+xml" href="page-template.xpgt"/>
+</head><body>
+<h2 id="ch13"><a id="page_303"></a>13. The Quality Gateway</h2>
+<p class="blockquote"><em>in which we prevent unsuitable requirements from becoming part of the specification</em></p>
+<p class="noindent">Consider how requirements come about. It isn&#8217;t exactly random&#8212;we give you trawling techniques to help with your elicitation&#8212;and it isn&#8217;t exactly badly formed&#8212;we give you a template and a snow card to help formulate your requirements. But the requirement comes from people who are not always sure of what they need, are not always able to explain what it is that they want, and it cannot always be carefully written so it is unambiguous and complete.</p>
+<p class="indent">Here is the point of doing requirements: You have to ensure that what is handed to the developers is a precise, complete, and unambiguous statement of the real need. Anything less negates the reason for doing requirements. Your developers can build anything, but first they have to know what it is they have to build.</p>
+<p class="indent">This, then, is the job of the Quality Gateway&#8212;to ensure that from here on, each requirement is as close to perfect as it can be. It achieves this feat by means of the gatekeepers validating each requirement before allowing it to be included in the specification.</p>
+<p class="indent">Note in <a href="part0019.xhtml#ch13fig01">Figure 13.1</a> that the incoming flow to the Quality Gateway process is a <em>formalized potential requirement,</em> where &#8220;potential&#8221; indicates that it is not yet ready to see the light of day. Before it is released into the world, it must be tested (and it must pass the test) by the Quality Gateway. Only then does it become an <em>accepted requirement.</em></p>
+<div class="image"><a id="ch13fig01"></a><img src="../Images/image00595.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 13.1. (An extract from the Volere requirements process.) The Quality Gateway is the activity where each requirement is tested to ensure its suitability. Suitability in this sense means that the requirement provides downstream activities with a clear, complete, unambiguous description of what to build. To ensure a suitable requirements specification, all requirements must be validated by the Quality Gateway.</p>
+<p class="indent">When the formalized potential requirement arrives at the Quality Gateway, it should be complete enough that it can undergo tests to determine whether it can be accepted into the specification. Rejected requirements are returned to their originator for clarification, revision, or discarding.</p>
+<p class="indent"><a id="page_304"></a>The Quality Gateway tests individual requirements. Later, in <a href="part0023.xhtml#ch17">Chapter 17</a>, Requirements Completeness, we look at how you can assure yourself that you have a complete set of requirements.</p>
+<p class="indent">You should also consider the <em>effect</em> of the Quality Gateway. When requirements analysts know the standards the gatekeepers use to test the requirements against, they are forced to raise their game and improve the quality of the requirements that arrive at the Quality Gateway.</p>
+<h3 id="ch13lev1sec1">Formality Guide</h3>
+<p class="noindent">This chapter discusses the Quality Gateway in its most formal incarnation. It is worth emphasizing that you can&#8212;in fact, you should&#8212;apply some or all of the Quality Gateway tests to a requirement at any stage of your requirements gathering. The way that you implement the Quality Gateway depends on the degree of formality needed for your project.</p>
+<div class="image1"><img src="../Images/image00499.jpeg" alt="Image"/></div>
+<p class="indent">Rabbit projects, because of the proximity and small number of stakeholders, can make good use of verbally communicated requirements. However, the lack of a written requirement makes it slightly more difficult to determine whether the requirement is correct. Before attempting to implement a requirement, the developer must ensure that it is within scope, is testable, is <a id="page_305"></a>not gold plating, and meets several other criteria that we cover in this chapter. The Quality Gateway is applicable to rabbit projects, but probably not as a formal checkpoint in the sense that we present it here. Rabbit team members should read this chapter and continuously apply its principles when reviewing their user stories.</p>
+<div class="image1"><img src="../Images/image00500.jpeg" alt="Image"/></div>
+<p class="indent">Horse projects typically use written requirements within an iterative development cycle. This practice results in a short time elapsing between the discovering of requirements and the release of a partial working version of the product. But putting the product in the user&#8217;s hands quickly should not be viewed as a way of avoiding testing the requirements. Even for the fastest of cycles, it is still far more efficient and effective to test the requirements before attempting any implementation. Horse projects should use a fairly informal Quality Gateway.</p>
+<div class="image1"><img src="../Images/image00501.jpeg" alt="Image"/></div>
+<p class="indent">Elephant projects produce a written specification, because of either outsourcing, the number of stakeholders, or legal reasons. The sheer size of elephant projects means that even small errors in requirements have the potential to balloon into major problems if not caught early. The size of the final specification precludes effective testing of the entire document&#8212;people stop seriously reading at about page <a href="part0008.xhtml#page_15">15</a> and start skimming. The idea of testing individual requirements (or cohesive groups of requirements) as they are generated and before they are allowed into the specification has a much better chance of success.</p>
+<h3 id="ch13lev1sec2">Requirements Quality</h3>
+<p class="noindent">At this stage, let us take a moment to consider the effect of requirements quality and to explain why it matters.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note01"></a><strong><em>For the purposes of this chapter, the word &#8220;specification&#8221; means the collection of requirements held in whatever manner you use, including the requirements held inside your head.</em></strong></p>
+<hr/></div>
+<p class="indent">We are about to talk about a specification. Keep in mind that it need not take the traditional form of a written, sometimes long, usually boring document with sign-offs, versions, release dates, and other administrative niceties appended. We recognize the need for this kind of document in some situations, and the lack of a need for it in others. So, for the purposes of this chapter, the word &#8220;specification&#8221; means the collection of one or more requirements held in whatever manner you choose, including the requirements held inside your head.</p>
+<p class="indent">The requirements specification is used by several downstream activities and eventually to build your product, whatever it may be. As a result, if the specification is wrong, the product will also be wrong. The Quality Gateway testing is meant to ensure, as far as humanly possible, that the requirements are right.</p>
+<p class="indent">Approximately 50 to 60 percent of errors in software development originate in the requirements and design activity. Another five percent of software errors originate in the coding part of the development. This distribution <a id="page_306"></a>implies&#8212;strongly implies&#8212;that it is beneficial to get the requirements right. Errors in requirements are expensive and, if allowed to continue to the downstream activities beyond the requirements process, become more and more expensive.</p>
+<p class="indent">The cost of repairing an error increases each time the product reaches a new phase. It is contested as to exactly how much this increase is (some software commentators put it as much as a thousand times if the product reaches the maintenance phase), but whatever the increment is, it is significant. The cost of repairing an error increases regardless of which type of life cycle you use&#8212;waterfall, incremental, or any other. All downstream activities have dependencies on the requirements, so an undiscovered error in requirements means a disproportionate effort to correct it later. Capers Jones of Software Productivity Research estimates that the rework needed to remove requirements errors typically accounts for as much as 50 percent of total software development costs.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note02"></a><strong><em>The earlier an error is discovered, the cheaper it is to correct.</em></strong></p>
+<hr/></div>
+<p class="indent">You may dispute some of the research, and you may dispute some of the numbers, but the underlying message remains true: The earlier an error is discovered, the cheaper it is to correct.</p>
+<p class="indent">The numbers suggest&#8212;no, let&#8217;s be honest here, they scream&#8212;that you should spend the time testing and correcting your requirements <em>during the requirements activity</em> instead of allowing incorrect requirements to percolate through to a downstream activity. Simply put, testing the requirements is the cheapest and fastest way to develop your product.</p>
+<h3 id="ch13lev1sec3">Using the Quality Gateway</h3>
+<p class="noindent">In medieval times, castles and fortified towns had gateways designed to keep invaders and unwanted travelers out. The gateways usually sported a portcullis and were manned by gatekeepers&#8212;people charged with the protection of the inner sanctum. The Quality Gateway we describe here has the same role&#8212;to defend the specification against unwelcome, unwanted, and undesirable requirements.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note03"></a><strong><em>The Quality Gateway defends the specification against unwelcome, unwanted, and undesirable requirements.</em></strong></p>
+<hr/></div>
+<p class="indent">To pass through the Quality Gateway and be included in the requirements specification (remember the specification does not have to be a formal, written document), a requirement must pass a number of tests. These tests ensure that the requirements are complete and accurate, and do not cause problems by being unsuitable for the design and implementation stages later in the project. We illustrate this situation in <a href="part0019.xhtml#ch13fig02">Figure 13.2</a>.</p>
+<div class="image"><a id="ch13fig02"></a><img src="../Images/image00596.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 13.2. The Quality Gateway tests each requirement for correctness and suitability. Accepted requirements are added to the specification; rejected requirements are returned to their originator.</p>
+<p class="indent">In the next part of this chapter, we discuss the requirements tests. As we do, keep in mind that it takes longer to describe the tests than it does to perform them.</p>
+<h3 id="ch13lev1sec4"><a id="page_307"></a>Within Scope?</h3>
+<p class="noindent">A very common problem in projects is out-of-scope requirements. It is all too easy for your stakeholders to become over-enthusiastic and start giving you requirements that are irrelevant to the purpose of your product, or as we talk about it here, out of scope.</p>
+<p class="indent">This kind of exuberance happens on most projects. Uncontrolled scope creep leads to the project running over time and over budget, and even then it might not deliver the product it set out to build in the first place. We will have more to say about scope creep later in this chapter.</p>
+<p class="indent">Back in <a href="part0009.xhtml#ch03">Chapter 3</a>, Scoping the Business Problem, we discussed how to determine the scope of the work by building a context model. Here we present another use for the context model; this time we use it as the arbiter of whether a requirement is in or out of scope.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note04"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> <a href="part0009.xhtml#ch03">Chapter 3</a>, Scoping the Business Problem, discusses how to determine the scope of the work, and build a context model to define this scope.</p>
+<hr/></div>
+<p class="indent">You have seen how the flows of data in the context model that enter or leave the work area determine its functionality. Naturally enough, if you choose to automate any of this functionality, you must write requirements. Let&#8217;s see how you can use this link between the flows of data and the requirements.</p>
+<p class="indent">Suppose you are the gatekeeper, and you have been given this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note05"></a><strong><em>The product shall pay truck drivers for working overtime.</em></strong></p>
+<hr/></div>
+<p class="noindent">Look at the context model in <a href="part0019.xhtml#ch13fig03">Figure 13.3</a>: There is no data flowing into the work to provide information about drivers. The work knows about trucks, but not who is driving them. The requirement means that a number of flows would be needed&#8212;driver information, work hours, rates of pay, deductions, <a id="page_308"></a>paychecks, and many other things&#8212;which would clearly increase the scope of the work.</p>
+<div class="image"><a id="ch13fig03"></a><img src="../Images/image00597.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 13.3. The context model shows the scope of the work using the flows of data that enter and leave it.</p>
+<p class="indent">You can see that either this requirement is out of scope or the scope of the work is incorrect. Given the nature of the work being done, you would decide the requirement is out of scope and reject it.</p>
+<p class="indent">Now suppose the potential requirement was this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note06"></a><strong><em>The product shall report on the accuracy of weather forecasts.</em></strong></p>
+<hr/></div>
+<p class="noindent">There is no data flow on the context model that has anything to do with reporting on the weather forecasts. Presumably the report would have to be sent to some entity outside of the work. By adding a flow to carry that information, you are increasing the scope of the work. While its subject matter might seem relevant to the work being done, the lack of a data flow says clearly that it is not part of the work as it stands.</p>
+<p class="indent"><a id="page_309"></a>Here is another potential requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note07"></a><strong><em>The product shall record the hours that the trucks are active.</em></strong></p>
+<hr/></div>
+<p class="noindent">This requirement could be in or out of scope. To judge it accurately, you need the rationale for the requirement. On the one hand, if the rationale is to provide some kind of report on truck activity, then we can say it is out of scope&#8212;there is no flow on the context model that carries such information. On the other hand, suppose we have this situation:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note08"></a><strong><em>Description: The product shall record the hours that the trucks are active.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: Trucks may not be scheduled for more than 22 out of 24 hours to allow for maintenance and cleaning.</em></strong></p>
+<hr/></div>
+<p class="noindent">The rationale says that the data is kept and used inside the work, and there is no reason for it to ever leave the work. Given this rationale, you can say that the requirement is within scope.</p>
+<h4 id="ch13lev2sec1">Relevancy</h4>
+<p class="noindent">While the context model is a clear indicator of scope, you also have to consider the relevancy of the requirement.</p>
+<p class="indent">In <a href="part0009.xhtml#ch03">Chapter 3</a>, we discussed how to identify the purpose of the project and to record it as quantified project goals. These goals serve as the arbiter of relevancy throughout the project.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note09"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> <a href="part0009.xhtml#ch03">Chapter 3</a>, Scoping the Business Problem, discusses how to define the purpose of the product.</p>
+<hr/></div>
+<p class="indent">To test a requirement for relevancy, compare its intention with the project goals. The test is fairly simple: Does this requirement contribute to the purpose of the project? Does this requirement help make the product, directly or indirectly, meet the project&#8217;s purpose?</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note10"></a><strong><em>Does this requirement contribute to the purpose of the project?</em></strong></p>
+<hr/></div>
+<p class="indent">Let&#8217;s go back to the IceBreaker project. Suppose you are the gatekeeper and you encounter this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note11"></a><strong><em>The product shall maintain a lookup table of the times of sunrise and sunset throughout the year.</em></strong></p>
+<hr/></div>
+<p class="noindent">At first this requirement appears to be relevant. The product has to predict the formation of ice on roads, and ice usually forms at night. Thus this requirement appears to contribute to the project goal:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note12"></a><strong><em>Project Goal: To accurately predict when ice will form on road surfaces and to efficiently schedule the appropriate de-icing treatment.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_310"></a>However, if we dig a little deeper, we discover that the temperature of the road surface is the determinant of whether ice will form, and road temperature is monitored and transmitted by weather stations&#8212;whether it is night or day does not override the actual temperature. As ice is perfectly capable of forming during the daylight hours, there is no reason for the product to have any knowledge of day or night.</p>
+<p class="indent">Requirements can contribute indirectly to the product. Sometimes the requirement may call for the product to do something that has no immediate connection to the purpose; however, without this requirement, the product could not achieve its purpose. As an example, consider this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note13"></a><strong><em>Description: The product shall record the salt capacity of the trucks.</em></strong></p>
+<hr/></div>
+<p class="noindent">At first glance, this requirement appears to have nothing to do with the goal of the product, which is to efficiently schedule trucks to treat roads with de-icing material. But look at the rationale for this requirement:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note14"></a><strong><em>Rationale: Different trucks have different capacities. The scheduling of trucks depends on their capacity to treat the number of road sections predicted to have ice formation.</em></strong></p>
+<hr/></div>
+<p class="noindent">Now that the reason for the requirement is apparent, the gatekeeper would be correct to allow this requirement to pass: It contributes to the goals of the project.</p>
+<p class="indent">Many of the non-functional requirements also make an indirect contribution to the project&#8217;s goals. In contrast, irrelevant requirements indicate a need to talk to the source of the requirement&#8212;an &#8220;irrelevant&#8221; requirement might indicate that a stakeholder has misunderstood the project purpose, or it might signal that a new business area is opening.</p>
+<p class="indent">When considering relevancy, pay particular attention to the following sections of your requirements specification:</p>
+<p class="indenthangingB">&#8226; Users (<a href="part0024.xhtml#app01lev1sec8">Section 2</a>): Who are you building the product for, and is it a product suitable for these users?</p>
+<p class="indenthangingB">&#8226; Requirements Constraints (<a href="part0024.xhtml#app01lev1sec9">Section 3</a>): Is the product relevant within the constraints? Have all the constraints been observed by the requirements?</p>
+<p class="indenthangingB">&#8226; Relevant Facts (<a href="part0024.xhtml#app01lev1sec11">Section 5</a>): Have the requirements failed to account for any external factors?</p>
+<p class="indenthangingB">&#8226; Assumptions (<a href="part0024.xhtml#app01lev1sec11">Section 5</a>): Are the requirements consistent with any assumptions you are making about the project?</p>
+<h3 id="ch13lev1sec5"><a id="page_311"></a>Testing Completeness</h3>
+<p class="noindent">In <a href="part0022.xhtml#ch16">Chapter 16</a>, Communicating the Requirements, we discuss how to use the requirements shell (we also refer to the shell as a &#8220;snow card&#8221;) as an easier way to formulate a complete requirement. We use these cards for training purposes and low-tech requirements gathering. You can see an example in <a href="part0019.xhtml#ch13fig04">Figure 13.4</a>.</p>
+<div class="image"><a id="ch13fig04"></a><img src="../Images/image00598.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 13.4. An example of a complete atomic requirement using the Volere snow card. All of the attributes are present, and the analyst has marked the requirement as having no known conflicts with other requirements. This requirement passes the completeness tests.</p>
+<p class="indent">Think of the snow card as a compartmentalized container for an atomic requirement, with each compartment being an attribute of the requirement. Here we use the snow card to test the completeness of a requirement.</p>
+<h4 id="ch13lev2sec2">Are There Any Missing Attributes?</h4>
+<p class="noindent">The first test for completeness is to use the snow card as a checklist to ensure all relevant attributes have been supplied.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note15"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> <a href="part0022.xhtml#ch16">Chapter 16</a> discusses the process of writing the requirements in detail.</p>
+<hr/></div>
+<p class="indent">Sometimes, not all of the shell attributes are necessary. For example, sometimes the description makes it obvious why the requirement is important, and there is no point writing the rationale. Sometimes the description can be dropped, because a clear and readable fit criterion is provided. Sometimes there are no supporting materials.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note16"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> The snow card is packaged as part of the Volere Requirements Specification Template in <a href="part0024.xhtml#app01">Appendix A</a>.</p>
+<hr/></div>
+<p class="indent">Naturally, if one of the attributes is missing, then its omission should occur because it is not necessary rather than because it is too difficult or has been overlooked. If the attribute is missing because you are still investigating it (and perhaps waiting for an answer from someone), then include that information in the requirement to keep everyone informed and to forestall unnecessary questions:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note17"></a><a id="page_312"></a><strong><em>Supporting Material: Waiting for county engineer to supply details of road treatment volumes.</em></strong></p>
+<hr/></div>
+<p class="indent">The completeness test says that each requirement must have all relevant attributes. If they are not part of the requirement, their absence should be obvious or explained.</p>
+<h4 id="ch13lev2sec3">Meaningful to Stakeholders?</h4>
+<p class="noindent">Once you are satisfied that the requirement has all its needed attributes, you should ensure that the attributes add to the meaning and common understanding of the requirement. To do so, the requirement must be written as clearly as possible. And while we certainly admire conciseness, you must ensure that the requirement is written so that all needed information is included.</p>
+<p class="blockquotea"><em>&#8220;Everything should be made as simple as possible, but not one bit simpler.&#8221;</em></p>
+<p class="attributiona">&#8212;Albert Einstein</p>
+<p class="indent">Test each attribute of the requirement. Taking the point of view of the appropriate stakeholder, ask, &#8220;Is it possible to misunderstand this?&#8221; For instance, <a href="part0019.xhtml#ch13fig04">Figure 13.4</a> includes the following information:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note18"></a><strong><em>Supporting Material: Specification of Rosa Weather Station</em></strong></p>
+<hr/></div>
+<p class="noindent">We ask, &#8220;Is it possible to confuse this? Is there more than one specification of the Rosa Weather Station? Is there any doubt about where to find this specification?&#8221; The answers to these questions help us to be more precise about exactly what we mean. The resultant entry reads:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note19"></a><strong><em>Supporting Material: Specification of DRS511 Rosa Weather Station, release 1.1, published January 22, 2010.</em></strong></p>
+<hr/></div>
+<h3 id="ch13lev1sec6">Testing the Fit Criterion</h3>
+<p class="noindent">Requirements can be ambiguous; in fact, any English-language (or any other language) statement is probably ambiguous in some way, as well as vulnerable to being subjectively understood. This is obviously not the way that we should write requirements. To overcome this ambiguity, we add a fit criterion to measure the requirement and make it accurate and testable.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note20"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> See <a href="part0018.xhtml#ch12">Chapter 12</a> for a full explanation of how to write fit criteria.</p>
+<hr/></div>
+<p class="indent">The task of the gatekeeper is to ensure that the fit criterion is a reasonable measurement of the requirement&#8212;one that allows the product to be tested against the requirement.</p>
+<p class="indent">The first question to ask is, &#8220;Does the requirement have a correctly defined fit criterion?&#8221; If not, it is probably not well enough understood. The next <a id="page_313"></a>question for the fit criterion is, &#8220;Can it be used as input when designing acceptance tests?&#8221; You should also consider whether a cost-effective (within the project&#8217;s constraints) way of testing a solution to this requirement exists.</p>
+<p class="indent">The fit criterion must also meet the purpose of the project. We have discussed how the requirement must conform to the project purpose, so it makes sense that the measurement of the requirement must likewise conform to this purpose.</p>
+<p class="indent">While the fit criterion uses numbers to express the requirement, the numbers themselves must not be subjective, but rather must be based on evidence. For example:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note21"></a><strong><em>Description: The product shall be easy to learn.</em></strong></p>
+<p class="notepara"><strong><em>Fit Criterion: A user shall be able to learn to process a claim within 30 minutes of starting to use the product for the first time.</em></strong></p>
+<hr/></div>
+<p class="indent">The question to ask about this fit criterion is, &#8220;Where did the 30 minutes come from?&#8221; Is it simply the whim of a stakeholder or the requirements analyst? Or is it based on evidence that a learning curve longer than 30 minutes means the users will become discouraged and give up? It is, of course, useful if the requirement writer has included a reference to the evidence in the Supporting Materials component of the requirement.</p>
+<p class="indent">A fit criterion can also be written using a predefined standard. For example, when the requirement specifies that the product is to conform to company branding, the fit criterion should cite the company&#8217;s branding standards and refer to the communications department for verification.</p>
+<p class="indent">Security requirements would probably also use a standard as the fit criterion&#8212;either an industry-specific security standard or the organization&#8217;s own internal security standards.</p>
+<p class="indent">Where a standard is used, the gatekeeper should check that the standard is appropriate for the requirement, and that it is accessible enough for the developers to deliver a product that complies with it.</p>
+<p class="indent">Whether the criterion uses numbers or cites a standard depends entirely on the type of requirement. Performance and usability requirements normally use numbers, whereas look and feel, security, and cultural requirements mostly use standards.</p>
+<p class="indent">In any event, the lack of an appropriate fit criterion is sufficient to consign the requirement to the &#8220;rejected&#8221; bin.</p>
+<h3 id="ch13lev1sec7">Consistent Terminology</h3>
+<p class="noindent">When a poet writes a poem, he intends that it should inspire rich and diverse visions in anyone who reads it. The requirements analyst has the opposite <a id="page_314"></a>intention: He would like each requirement to be understood in precisely the same way by every person who reads it. Requirements specifications are not poetry&#8212;they are not even novels where the reader uses his imagination to see the story being told. Requirements must have only one interpretation; otherwise, there is a high risk of building a product that satisfies the wrong interpretation of the requirement.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note22"></a><strong><em>Does the specification contain a definition of the meaning of every essential subject-matter term within the specification?</em></strong></p>
+<hr/></div>
+<p class="indent">To specify a requirement such that it has only one meaning, you need, in addition to a fit criterion, to define the terms, and the meanings of those terms, within the context of the specification. <a href="part0024.xhtml#app01lev1sec10">Section 4</a> of the Volere Requirements Specification Template is called Naming Conventions and Terminology. This section acts as a glossary of the words specific to this project and provides a starting point for understanding the language.</p>
+<p class="indent">Eventually, each of the terms used in the atomic requirements is formally defined in <a href="part0024.xhtml#app01lev1sec13">Section 7</a>, which comprises the data dictionary. The terms are given a non-ambiguous definition that is agreed to by the stakeholders, and these terms are then used to write the requirements.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note23"></a><strong><em>Is every reference to a defined term consistent with its definition?</em></strong></p>
+<hr/></div>
+<p class="indent">The next act of consistency is to test that each requirement uses terms in a manner consistent with their defined meanings. As an example of inconsistency, a requirements specification we once audited used the term &#8220;viewer&#8221; in many parts of the specification. Our audit identified six different meanings for the term, depending on where it was used. Had the requirements using this term been allowed to continue on their ambiguous way, the end product would have included some serious problems.</p>
+<p class="indent">Without an authority&#8212;in this case, a data dictionary&#8212;to define the meaning of terms used in requirements, developers and stakeholders will assume different meanings, and different stakeholders will naturally have different meanings, and the project will descend into Babel.<sup><a id="ch13fn01a" href="part0038.xhtml#ch13fn01">1</a></sup></p>
+<p class="indent">One last word about inconsistency: You should expect it, and you should eliminate it with the Quality Gateway.</p>
+<h3 id="ch13lev1sec8">Viable within Constraints?</h3>
+<p class="noindent">Viable requirements are those for which it is possible to develop and implement a solution in a cost-effective manner, and when implemented, the solution will be operationally successful. In addition, the solution must be able to be implemented within the constraints for both the design of the product and the budget of the project.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note24"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> Constraints are described in <a href="part0024.xhtml#app01lev1sec9">Section 3</a> of the Volere Requirements Specification Template in <a href="part0024.xhtml#app01">Appendix A</a>.</p>
+<hr/></div>
+<p class="indent">The Quality Gateway rejected the following requirement because it is not viable: It could not be operationally successful.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note25"></a><strong><em>Truck drivers shall receive weather forecasts and schedule their own de-icing.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_315"></a>Truck drivers do not have the necessary information at hand to predict the time a road will freeze&#8212;they do not know which roads have been treated and which are in a dangerous condition. Coordinating a number of trucks treating multiple roads stretching over the whole of a county is a matter for centralized control.</p>
+<p class="indent">The users for a product might not always be sophisticated computer users. For example, it is probably not viable to pay pensions to the very elderly using cutting-edge, high-tech mechanisms. You would have to wait for today&#8217;s teenagers to retire before that approach would be viable&#8212;and, of course, by that time today&#8217;s high-tech mechanisms would be replaced by tomorrow&#8217;s high-tech devices.</p>
+<p class="indent">You might also consider whether the organization is mature enough to cope with a requirement. There is little point in specifying a product for users who need to have engineering degrees to use it when you are employing minimum-wage manual laborers.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note26"></a><strong><em>Do you have the technological skills to build the requirement?</em></strong></p>
+<hr/></div>
+<p class="indent">Do you have the technological skills to build the requirement? It is an easy matter to write a requirement, but it is sometimes a different, more difficult task to construct a working solution for it. There is little point in specifying a product that is beyond your development capabilities. This test is a matter of assessing&#8212;unfortunately, there can be no measurement here&#8212;whether the requirement is achievable given the technical capabilities of the development team.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note27"></a><strong><em>Do you have the time and the money to build the requirement?</em></strong></p>
+<hr/></div>
+<p class="indent">Do you have the time and the money to build the requirement? This test asks you to estimate the cost of (or seek advice on) meeting the requirement, and to assess it as a share of the total budget. (The budget should be shown as a constraint in <a href="part0024.xhtml#app01lev1sec9">Section 3</a> of the requirements specification.) If the cost of constructing a requirement exceeds its budget, then the customer value attached to the requirement indicates how you should proceed: High-value requirements are negotiated, while low-value requirements are discarded.</p>
+<p class="indent">Is the requirement acceptable to the stakeholders? If a requirement is very unpopular with a large section of the stakeholders, then history tells us that it is futile to include it in the product. Stakeholders have been known to sabotage the development or operation of products because they disagree with part of it. Users have been known to ignore and not use products because not all of the functionality was as they thought it should be.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note28"></a><strong><em>Is the requirement acceptable to all stakeholders?</em></strong></p>
+<hr/></div>
+<p class="indent">Do any other constraints make the requirement nonviable? Do any of the partner applications or the expected work environment contradict the requirement? Do any solution constraints&#8212;constraints on the way that a solution must be designed&#8212;make the requirement difficult or impossible to achieve?</p>
+<h3 id="ch13lev1sec9"><a id="page_316"></a>Requirement or Solution?</h3>
+<p class="noindent">The description of a requirement is unfortunately, often stated in terms of a solution. We all unconsciously talk about requirements in terms of how we think they should be solved, based on our personal experience of the world. The result is a statement that focuses on one possible solution&#8212;not necessarily the most appropriate one&#8212;and usually hides the real requirement.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note29"></a><strong><em>The more abstract the requirement, the less likely it is to be a solution.</em></strong></p>
+<hr/></div>
+<p class="indent">Examine the requirement: Does it contain any element of technology? Is it written in a way that describes a type of procedure? Consider this potential solution:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note30"></a><strong><em>The product shall use JavaScript for the interface.</em></strong></p>
+<hr/></div>
+<p class="noindent">You cannot tell if it is the <em>best</em> solution. In any event, it is not a real requirement and must be sent back to the originator for clarification.</p>
+<p class="indent">Sometimes we unconsciously state solutions. For example, this is a solution:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note31"></a><strong><em>The product shall have a clock on the menu bar.</em></strong></p>
+<hr/></div>
+<p class="noindent">Both &#8220;clock&#8221; and &#8220;menu bar&#8221; are parts of a solution. We suggest that the real requirement is this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch13note32"></a><strong><em>The product shall make the user aware of the current time.</em></strong></p>
+<hr/></div>
+<p class="noindent">This might seem pedantic, but there could well be a better way of implementing the requirement. When you write the requirement in an abstract manner, other solutions become possible. There are ways other than a clock to make people aware of the time&#8212;the astrolabe (look it up) is one (albeit not necessarily a better one). Likewise, there are ways other than JavaScript to build usable interfaces.</p>
+<p class="indent">Examine the requirements for technological content. You must reject any that are a solution and not the requirement, unless that solution is actually a constraint.</p>
+<h3 id="ch13lev1sec10">Requirement Value</h3>
+<p class="noindent">The customer satisfaction and customer dissatisfaction ratings attached to a requirement indicate the value the customer places on a requirement. The satisfaction rating measures (from 1 to 5) how happy the customer will be if you successfully deliver an implementation of the requirement, and the dissatisfaction rating measures (from 1 to 5) how unhappy the customer will be if you do not successfully deliver this requirement.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note33"></a><strong><em>The customer satisfaction/dissatisfaction ratings indicate the value that the customer places on a requirement.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_317"></a>The test for the Quality Gateway is whether the requirement carries an appropriate rating of the value that the customer assigns to the requirement.</p>
+<h3 id="ch13lev1sec11">Gold Plating</h3>
+<p class="noindent">The term &#8220;gold plating&#8221; comes from the domain of bathroom taps&#8212;some wealthy people and some rock stars like to have gold-plated taps. The water does not flow out of gold-plated taps any better than it does from chrome-plated ones, and the water is exactly the same water. The difference is that the gold-plated tap costs more and might, to some eyes, look a little better. This term has been taken up by the software industry to mean unnecessary features or requirements that contribute more to the cost of a product than they do to its functionality or usefulness.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note34"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> See <a href="part0022.xhtml#ch16">Chapter 16</a>, Communicating the Requirements, for a discussion of customer satisfaction and customer dissatisfaction, and <a href="part0023.xhtml#ch17">Chapter 17</a>, Requirements Completeness, for a discussion of how to use the customer satisfaction and dissatisfaction ratings to prioritize requirements.</p>
+<hr/></div>
+<p class="indent">Let&#8217;s look at an example. Suppose a requirement for the IceBreaker product states that it shall play a piece of classical music when an engineer logs on. Our knowledge of the IceBreaker product leads us to suspect that this is a gold-plated requirement. It does not contribute to the goals of the product (to make roads safe from ice).</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note35"></a><strong><em>Does it matter if this requirement is not included?</em></strong></p>
+<hr/></div>
+<p class="indent">The gatekeeper must judge this requirement to be gold plating. It is there because it might be &#8220;nice to have,&#8221; but no one would really mind if the requirement were omitted from the product. The first test of gold plating is, &#8220;Does it matter if the requirement is not included?&#8221; If no one can truly justify its inclusion, then it may be considered gold plating.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note36"></a><strong><em>A low dissatisfaction rating indicates a requirement that is probably gold plating.</em></strong></p>
+<hr/></div>
+<p class="indent">The second, and perhaps more reliable, test is to look at the customer satisfaction/dissatisfaction ratings attached to the requirement. A low dissatisfaction rating indicates the requirement is probably gold plating. After all, when the customer says that it does not matter if this requirement is not included, then he is signaling that the requirement does not make a vital contribution to the product.</p>
+<p class="indent">We hasten to add that there is a difference between unnecessary gold plating and cool features that either sell the product to the consumer or make it far more acceptable to the user. Some of these features could be considered to be gold plating, but before you delete them, ask whether they add to the appeal of the product or merely add to the cost.</p>
+<p class="indent">The point is that you should know whether a requirement is gold plating. If so, and you decide to include it, then it should be a conscious choice.</p>
+<h3 id="ch13lev1sec12">Requirements Creep</h3>
+<p class="noindent">Requirements creep refers to the process in which new requirements enter the specification after the requirements are considered complete. Creep can have a serious impact on the project budget&#8212;some commentators put the <a id="page_318"></a>average creep figure at approximately 30 percent of the total cost of meeting all requirements. This is far too much.</p>
+<p class="indent">The Quality Gateway has a part to play in controlling creep. We noted earlier that you can use the flows on the context model as a determinant of whether a requirement is in or out of scope. Also, you should ensure that each requirement carries valid customer satisfaction/dissatisfaction ratings. These ratings tell you the value that your customers assign to the requirement. If it is high, then creeping requirements might be tolerated (with a concomitant adjustment to the budget).</p>
+<p class="indent">The rationale attached to the requirement must also make sense, as often creeping requirements have a rationale that indicates the requirement is out of scope.</p>
+<p class="indent">A little earlier in this chapter we mentioned the relevancy of requirements, and noted how the requirement must be relevant both to the product purpose and within the scope of the work. If requirements are creeping outside the scope or are not relevant to the product purpose, then we suggest you have serious cause for concern. Is the scope correct? Are the goals for the product correct and realistic? We suggest you look long and hard at the root cause of your <a href="part0028.xhtml#gloss01_47">requirements creep</a>. Perhaps the scope was set incorrectly in the first place, or perhaps the scope should be changed (in consultation with the business stakeholders and a suitable revision of the budget).</p>
+<p class="indent">The effect of requirements creep is shown in <a href="part0019.xhtml#ch13fig05">Figure 13.5</a>, where the graph depicts the cost of delivering functionality. Look at what happens when the size of the product creeps up by 35 percent: The effort needed expands by even more than that percentage&#8212;and yet this is the part of the product that somebody expected to get for free. When the requirements grow beyond what was originally anticipated, the budget must grow in tandem. But how often do you hear, &#8220;Just one more little thing&#8212;it won&#8217;t affect the budget&#8221;?</p>
+<div class="image"><a id="ch13fig05"></a><img src="../Images/image00599.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 13.5. When you know the rate of productivity at your organization, it is a fairly simple exercise to convert the size of the product into the amount of effort or cost using a graph such as the one shown here. The ratio of cost to size is not a straight line: Cost increases disproportionally as size increases and more effort is needed in terms of integration work. When the requirements creep occurs, the amount of effort needed also increases, and it is this disproportionate increase that causes many projects to fall behind schedule or fail completely.</p>
+<p class="indent">Requirements creep has a bad reputation, mostly because of the disruption to the schedules and the bloated costs of product delivery associated with this phenomenon. Without wanting to defend requirements creep, we do think it prudent to look at some of the causes of creep and to discuss how we can approach this problem.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note37"></a><strong><em>Most creep occurs because the requirements were never gathered properly in the first place.</em></strong></p>
+<hr/></div>
+<p class="indent">First, most creep occurs because the requirements were never gathered properly in the first place. If the requirements are incomplete, then as the product develops, more and more omissions must of necessity be discovered. The users, aware that product delivery is now imminent, ask for more and more &#8220;new&#8221; functions. But are they really new? We suggest they are requirements that were really part of the product all along. They were just not, until now, part of the requirements specification.</p>
+<p class="indent">Similarly, if the users and the clients are not given the opportunity to participate fully in the requirements process, then the specification will <a id="page_319"></a>undoubtedly be incomplete. Almost certainly the requirements will creep as delivery approaches and the users begin asking for functionality they know they need.</p>
+<p class="indent">We have also observed creep that arose because the original budget was set unrealistically low (often for political reasons). When the incredibly noticeable creep set in, it was not so much a matter of the requirements creeping, but of the product bringing itself up to its correct functionality.</p>
+<p class="indent">Requirements also change. Quite often they change for the very good reason that the business has changed, or because new technological advances have made change desirable. These kinds of changes are often seen as requirements creep. In truth, if changes that cause new requirements happen after the official &#8220;end&#8221; of the requirements process&#8212;and they could not have been anticipated&#8212;then this type of requirements creep could not have been avoided.</p>
+<p class="indent">The role of the Quality Gateway in this situation is to make project management aware that requirements creep is happening and, if possible, to help determine the cause of this creep.</p>
+<h3 id="ch13lev1sec13">Implementing the Quality Gateway</h3>
+<p class="noindent">We have described the Quality Gateway as a process for testing requirements. Now you have to decide how you will implement it in your organization.</p>
+<p class="indent">The first decision focuses on who is involved in the Quality Gateway. Is it one person? If so, who? Should it be a small group? If so, will that group be made up of testers or requirements analysts? Does the group include the <a id="page_320"></a>project leader? Is the client represented? The answers to these questions are as varied as the organizations that have implemented Quality Gateways.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note38"></a><strong><em>We suggest you start your Quality Gateway with two people&#8212;perhaps the lead requirements analyst and a tester. This gateway is meant to be a fast, easy test of requirements, not a laborious process involving half of the development team.</em></strong></p>
+<hr/></div>
+<p class="indent">We suggest you start your Quality Gateway with two people&#8212;perhaps the lead requirements analyst and a tester. Keep in mind that this gateway is meant to be a fast, easy test of requirements, not a laborious process involving half of the development team. We have clients who implement their Quality Gateway electronically&#8212;the requirements analysts e-mail requirements as they write them to the gatekeepers, who then add the accepted ones to the specification. They report this strategy is both convenient and effective.</p>
+<p class="indent">Clients who use requirements tools typically assign an attribute to the requirement that indicates whether it has been tested and approved by the gatekeepers. The gatekeepers are, naturally enough, the only people to have write permission for this attribute.</p>
+<p class="indent">The degree of formality also brings up many questions: How formal does the Quality Gateway need to be? Should you issue inspection reports? Should you hold prearranged Quality Gateway inspection meetings? And so on.</p>
+<p class="indent">Most of the time we advise clients to keep their Quality Gateway procedures as informal as will allow for the satisfactory checking of their requirements. Some organizations deal with complex, technical subject matter; their Quality Gateways are, of necessity, formal and rigorous. Some clients deal with more accessible subject matter, where all the participants in the requirements-gathering process are well versed in the business; their Quality Gateways are so informal that they happen almost without anybody noticing.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note39"></a><strong><em>The use of automated tools can help to reduce the amount of human intervention in the Quality Gateway process.</em></strong></p>
+<hr/></div>
+<p class="indent">The use of automated tools can help to reduce the amount of human intervention in the Quality Gateway process. Some requirements-gathering tools can do the preliminary mechanical checking ensuring that all the attributes are present, use the correct terminology, are correctly identified, and so on.</p>
+<p class="indent">Existing procedures may also play a part in your Quality Gateway. If people already have the job of inspecting work, then they are likely to be involved in your Quality Gateway. If inspection procedures exist, then they should be adapted for requirements rather than trying to implement a whole new process.</p>
+<h4 id="ch13lev2sec4">Alternative Quality Gateways</h4>
+<p class="noindent">We have discussed the Quality Gateway as a process whereby appointed gatekeepers test the requirements before they become part of the requirements specification. We have said that this endeavor should be a permanent, but informal process. Of course, there are other ways of testing the quality of your requirements.</p>
+<p class="indent">Requirements analysts can test each other&#8217;s requirements, for example. This informal &#8220;buddy pairing&#8221; approach works well when the analysts are able to approach their work in an ego-free manner. The partners check each other&#8217;s output and trap errors early in the process. This strategy works best when the &#8220;buddies&#8221; have learned to be objective about each other&#8217;s work.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch13note40"></a><a id="page_321"></a><strong><em>In &#8220;buddy pairing,&#8221; requirements analysts test each other&#8217;s requirements.</em></strong></p>
+<hr/></div>
+<p class="indent">At other times, the process is far more formal and rigorous. One elephant project we worked on implemented the Quality Gateway as a four-stage process. With this approach, in the first stage, each individual developer has a checklist and uses it to informally review and improve requirements throughout the development process.</p>
+<p class="indent">The second stage is a peer review, in which another member of the team formally reviews each written requirement. We found it very effective for the peer reviewer to be someone from the test team. Rather than examine the entire specification, these reviews concentrate on all the requirements related to a particular use case. The results of the review are recorded for the requirement as part of its history.</p>
+<p class="indent">The third stage is a team review that includes customers and users. Problem requirements that have not passed the Quality Gateway tests are presented by one person, and are discussed and possibly resolved by the team members.</p>
+<p class="indent">The fourth, and final, stage is a management review that is mostly concerned with looking at a summary of the Quality Gateway successes and failures. The results of this review are used to manage and fine-tune the requirements project.</p>
+<div class="notea"><hr/>
+<p class="notepara"><a id="ch13note41"></a><span class="middle"><img src="../Images/image00491.jpeg" alt="Image"/></span> See <a href="part0008.xhtml#ch02">Chapter 2</a>, The Requirements Process, and <a href="part0023.xhtml#ch17">Chapter 17</a>, Requirements Correctness and Completeness, for more on tailoring your requirements-development process.</p>
+<hr/></div>
+<p class="indent">Whatever your situation, you should think of the Quality Gateway both as a means of testing the requirements before they become part of the specification, and as a way of improving the quality of your requirements process.</p>
+<h3 id="ch13lev1sec14">Summary</h3>
+<p class="noindent">The Quality Gateway tests the potential requirements, and assesses whether they meet the following criteria:</p>
+<p class="indenthangingB">&#8226; Completeness</p>
+<p class="indenthangingB">&#8226; Traceability</p>
+<p class="indenthangingB">&#8226; Consistency</p>
+<p class="indenthangingB">&#8226; Relevancy</p>
+<p class="indenthangingB">&#8226; Correctness</p>
+<p class="indenthangingB">&#8226; Ambiguity</p>
+<p class="indenthangingB">&#8226; Viability</p>
+<p class="indenthangingB">&#8226; Being solution-bound</p>
+<p class="indenthangingB"><a id="page_322"></a>&#8226; Gold plating</p>
+<p class="indenthangingB">&#8226; Creep</p>
+<p class="indent">The requirements are tested <em>during</em> the requirements activity. By preventing incorrect requirements from slipping into the specification, the Quality Gateway reduces the cost of development&#8212;eliminating errors early is the fastest and cheapest way of developing products.</p>
+<p class="indent">Testing the requirements has a beneficial effect on the writers of those requirements. When an analyst knows his requirements will be subjected to certain tests, then naturally he writes them so they will pass the tests. This greater attention to correctness, in turn, leads to better requirements practices as well as more effective use of analytical time when fewer errors are generated.</p>
+<p class="indent">The way you implement the Quality Gateway should reflect the particular needs and characteristics of your organization. In any event, be sure to implement your Quality Gateway so that all requirements, with no exceptions, pass through it before they can become part of the specification.</p>
+</body></html>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+<title>D. Volere Requirements Knowledge Model</title>
+<link rel="stylesheet" type="text/css" href="../Styles/style0001.css"/>
+<link rel="stylesheet" type="application/vnd.adobe-page-template+xml" href="page-template.xpgt"/>
+</head><body>
+<h2 id="app04"><a id="page_495"></a>D. Volere Requirements Knowledge Model</h2>
+<p class="noindent">The Volere Requirements Knowledge Model (<a href="part0027.xhtml#app04fig01">Figure D.1</a>) provides a language for the knowledge that you discover and accumulate during your requirements activities. We present it as a guide to the information you need to discover, and as a tool for communication between the various stakeholders on your project. The model can also serve as your specification for which requirements knowledge you plan to discover and trace. Your own process must define who gathers which information, to what degree of detail, and how it will be packaged and reviewed.</p>
+<div class="image"><a id="app04fig01"></a><img src="../Images/image00657.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure D.1. The knowledge model identifies the classes of knowledge concerned with requirements and the associations between them.</p>
+<p class="indent">If you are not familiar with this notation:</p>
+<p class="indenthangingB">&#8226; A rectangle represents a <em>class</em> of knowledge. The name of the class is written in the rectangle.</p>
+<p class="indenthangingB">&#8226; A line represents an <em>association</em> between two or more classes.</p>
+<p class="indenthangingB">&#8226; <em>Multiplicity</em> is shown by 1 and *. This means if you have only one of a class, there are * (many) of the class at the other end of the association.</p>
+<h3 id="app04lev1sec1">Definitions of Requirements Knowledge Classes and Associations</h3>
+<p class="noindent">The purpose of the knowledge model is to provide you with a common of language for communicating and managing requirements. Use the model as a starting point and then, if you need to, add other classes and associations to reflect the way that you need to manage your requirements knowledge.</p>
+<p class="indent">It is, of course, necessary for everyone using the knowledge model to have the same understanding of what the names of the classes mean. This means you need a dictionary to support the model. The following is a definition of the classes of knowledge and their associations; the classes are listed before the associations.</p>
+<h4 id="app04lev2sec1"><a id="page_496"></a>Knowledge Classes</h4>
+<h5 id="app04lev3sec1">Knowledge class: Atomic Requirement</h5>
+<h6 id="app04lev4sec1">Purpose</h6>
+<p class="indent2">A Requirement specifies a business need; it has a number of attributes.</p>
+<h6 id="app04lev4sec2">Attributes</h6>
+<p class="indent2">Requirement Number</p>
+<p class="indent2">Requirement Description</p>
+<p class="indent2"><a id="page_497"></a>Requirement Rationale</p>
+<p class="indent2">Requirement Type</p>
+<p class="indent2">Requirement Fit Criterion</p>
+<p class="indent2">Requirement Source</p>
+<p class="indent2">Customer Satisfaction</p>
+<p class="indent2">Customer Dissatisfaction</p>
+<p class="indent2">Conflicting Requirements</p>
+<p class="indent2">Dependent Requirements</p>
+<p class="indent2">Supporting Material</p>
+<p class="indent2">Version Number</p>
+<h6 id="app04lev4sec3">Considerations</h6>
+<p class="noindent">Also see the subtypes of requirements&#8212;namely, Constraint, Functional Requirement, Non-functional Requirement, Technological Requirement.</p>
+<h6 id="app04lev4sec4">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec15">Sections 9</a> though <a href="part0024.xhtml#app01lev1sec24">17</a> of the Volere Requirements Specification Template. There are various automated tools available; these allow team access to the requirements.</p>
+<h5 id="app04lev3sec2">Knowledge class: Business Event</h5>
+<h6 id="app04lev4sec5">Purpose</h6>
+<p class="noindent">A Business Event is some happening outside the work scope that is, in effect, a demand for some service provided by the work. Examples: a motorist passes an electronic tollbooth, a customer orders a book, a doctor asks for the scan of a patient, a pilot lowers the landing gear.</p>
+<p class="indent">Business events can also happen because of the passage of time. Examples: if a customer&#8217;s bill is not paid in 30 days, then it is time for the work to send a reminder; it is two months before an insurance policy is due to expire.</p>
+<h6 id="app04lev4sec6">Attributes</h6>
+<p class="indent2">Business Event Name</p>
+<p class="indent2">Business Event Adjacent Systems/Actors</p>
+<p class="indent2">Business Event Summary</p>
+<h6 id="app04lev4sec7"><a id="page_498"></a>Considerations</h6>
+<p class="noindent">It is important to recognize the business event. Its nature, the circumstances that exist at the time the event happens, and the activity of the adjacent system at the time of the business event are all important indicators of the appropriate response.</p>
+<h6 id="app04lev4sec8">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec12">Section 6</a> of the Volere Requirements Specification Template. A list of the business events and their associated input and output flows will suffice. It is practical to give each business event a unique identifier.</p>
+<h5 id="app04lev3sec3">Knowledge class: Business Use Case</h5>
+<h6 id="app04lev4sec9">Purpose</h6>
+<p class="noindent">A Business Use Case (BUC) is the processing done in response to a business event. Example: a policyholder decides to make a claim is a business event. The business use case is all the processing done by the work to approve or deny the claim. Also see Product Use Case.</p>
+<h6 id="app04lev4sec10">Attributes</h6>
+<p class="indent2">Business Use Case Name</p>
+<p class="indent2">Business Use Case Description</p>
+<p class="indent2">Business Use Case Input</p>
+<p class="indent2">Business Use Case Outputs</p>
+<p class="indent2">Business Use Case Rationale</p>
+<p class="indent2">Business Use Case Priority</p>
+<p class="indent2">Normal Case Scenario</p>
+<p class="indent2">Exception Case Scenarios</p>
+<p class="indent2">Preconditions</p>
+<p class="indent2">Post or exit conditions</p>
+<h6 id="app04lev4sec11">Considerations</h6>
+<p class="noindent">Business use cases are self-contained portions of the work, and can be studied independently. For this reason they are an important unit that project leaders can use to structure the analytical work.</p>
+<h6 id="app04lev4sec12">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec12">Section 6</a> of the Volere Requirements Specification Template. BUCs can be represented using any combination of business process models, sequence diagrams, activity diagrams, scenarios, or any other representation that is <a id="page_499"></a>acceptable to the people involved&#8212;providing the BUC is within the boundaries declared for the Business Event.</p>
+<h5 id="app04lev3sec4">Knowledge class: Constraint</h5>
+<h6 id="app04lev4sec13">Purpose</h6>
+<p class="noindent">A Constraint is a type of requirement. It is a limit placed on the design of the product, or on the project itself, such as budget or time restrictions.</p>
+<h6 id="app04lev4sec14">Considerations</h6>
+<p class="noindent">We treat constraints as a type of requirement that must be met. However, we highlight them, as it is important that you and your management are aware of them.</p>
+<h6 id="app04lev4sec15">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec9">Section 3</a> of the Volere Requirements Specification Template. Design constraints should be recorded in the same way as the other requirements. See the Knowledge class <strong><a href="part0028.xhtml#gloss01_45">Requirement</a></strong> for the attributes.</p>
+<h5 id="app04lev3sec5">Knowledge class: Fact/Assumption</h5>
+<h6 id="app04lev4sec16">Purpose</h6>
+<p class="noindent">An Assumption states an expectation on which decisions about the project are based. For example, it might be an assumption that another project will be finished first, or that a particular law will not be changed, or that a particular supplier will reach a specified level of performance. If an assumption turns out not to be true, there might be far-reaching and unknown effects on the project.</p>
+<p class="indent">A Fact is some knowledge that is relevant to the project and affects its requirements and design. A Fact can also state some specific exclusion from the product and the reason for that exclusion.</p>
+<p class="indent">Fact/Assumption is a global class and could have an Association with any of the other classes in your knowledge model.</p>
+<h6 id="app04lev4sec17">Attributes</h6>
+<p class="indent2">Description of the Assumption/Fact</p>
+<p class="indent2">Reference to people and documents for more details</p>
+<h6 id="app04lev4sec18">Considerations</h6>
+<p class="noindent">Assumptions indicate a risk. For this reason they should be highlighted and all affected parties made aware of the assumption. You could consider <a id="page_500"></a>installing a mechanism to resolve all assumptions before implementation starts.</p>
+<h6 id="app04lev4sec19">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec11">Section 5</a> of the Volere Requirements Specification Template; these can be written in free text. They should be regularly circulated to management and the project team.</p>
+<h5 id="app04lev3sec6">Knowledge class: Functional Requirement</h5>
+<h6 id="app04lev4sec20">Purpose</h6>
+<p class="noindent">A Functional Requirement is something that the product must do. Examples: calculate the fare, analyze the chemical composition, record the change of name, find the new route. Functional requirements are concerned with creating, updating, referencing, and deleting the essential subject matter within the context of the study.</p>
+<h6 id="app04lev4sec21">Attributes</h6>
+<p class="noindent">This is a subtype of <strong>Atomic Requirement</strong> and inherits its attributes.</p>
+<h6 id="app04lev4sec22">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec15">Section 9</a> of the Volere Requirements Specification Template. See the Knowledge class <strong>Atomic Requirement</strong> for the attributes.</p>
+<h5 id="app04lev3sec7">Knowledge class: Implementation Unit</h5>
+<h6 id="app04lev4sec23">Purpose</h6>
+<p class="noindent">The unit for packaging your implementation.</p>
+<h6 id="app04lev4sec24">Attributes</h6>
+<p class="noindent">Implementation Unit Name</p>
+<h6 id="app04lev4sec25">Considerations</h6>
+<p class="noindent">This could be what your customers refer to as a &#8220;feature&#8221;; if your product is a consumer item, then it might be called a &#8220;function.&#8221; The choice of implementation unit is driven by a combination of your implementation technology and your implementation process. When you tailor this part of the knowledge model, you might find that you replace your implementation unit with several classes. The important issue is that you can unambiguously trace your implementation unit back to the relevant requirements.</p>
+<h5 id="app04lev3sec8"><a id="page_501"></a>Knowledge class: Naming Conventions &#38; Data Dictionary</h5>
+<h6 id="app04lev4sec26">Purpose</h6>
+<p class="noindent">A dictionary that defines the meaning of terms used within the requirements. This dictionary will be expanded throughout the project to include terms that are related to the implementation. This global class could have an association with any of the other classes in your knowledge model. Consistent use of the same terminology&#8212;as defined in the dictionary&#8212;helps to minimize misunderstandings.</p>
+<h6 id="app04lev4sec27">Attributes</h6>
+<p class="indent2">Name of the Term</p>
+<p class="indent2">Definition of the Term</p>
+<h6 id="app04lev4sec28">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec10">Section 4</a> of the Volere Requirements Specification Template; this should be in the form of a <strong>glossary</strong>. Along with the work context and the product context, it provides a good introduction for new team members.</p>
+<p class="indent"><a href="part0024.xhtml#app01lev1sec13">Section 7</a> of the Volere Requirements Specification Template; there is a formal <strong>dictionary</strong> that defines all of the data in the inputs, outputs, and attributes within the scope of the work and the scope of the product. The dictionary provides a mechanism for connecting business terminology and implementation terminology.</p>
+<h5 id="app04lev3sec9">Knowledge class: Non-functional Requirement</h5>
+<h6 id="app04lev4sec29">Purpose</h6>
+<p class="noindent">A Non-functional Requirement is a quality that the product must have. Examples: fast, attractive, secure, customizable, maintainable, portable. Non-functional requirements types are Look and Feel, Usability, Performance and Safety, Operational Environment, Maintainability and Portability, Security, Cultural and Political, and Legal.</p>
+<h6 id="app04lev4sec30">Attributes</h6>
+<p class="noindent">This is a subtype of <strong>Atomic Requirement</strong> and inherits its attributes.</p>
+<h6 id="app04lev4sec31">Considerations</h6>
+<p class="noindent">The non-functional properties are important if the user or buyer is to accept the product.</p>
+<h6 id="app04lev4sec32"><a id="page_502"></a>Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec17">Sections 10</a> though <a href="part0024.xhtml#app01lev1sec24">17</a> of the Volere Requirements Specification Template. It is vital that you give all non-functional requirements the correct fit criteria.</p>
+<h5 id="app04lev3sec10">Knowledge class: Product Scope</h5>
+<h6 id="app04lev4sec33">Purpose</h6>
+<p class="noindent">The product scope identifies the boundaries of the product that will be built. The scope is a summary of the boundaries of all the product use cases.</p>
+<h6 id="app04lev4sec34">Attributes</h6>
+<p class="indent2">User Names</p>
+<p class="indent2">User Roles</p>
+<p class="indent2">Other Adjacent Systems</p>
+<p class="indent2">Interface descriptions</p>
+<h6 id="app04lev4sec35">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec14">Section 8</a> of the Volere Requirements Specification Template. This should preferably be a diagram, either a use case diagram or a product scope model supported by a product use case summary table. Some interface descriptions might be supported by prototypes or simulations.</p>
+<h5 id="app04lev3sec11">Knowledge class: Product Use Case</h5>
+<h6 id="app04lev4sec36">Purpose</h6>
+<p class="noindent">A Product Use Case (PUC) is a functional grouping of requirements that will be implemented by the product. It is that part of the business use case that you decide to build as a product.</p>
+<h6 id="app04lev4sec37">Attributes</h6>
+<p class="indent2">Product Use Case Name</p>
+<p class="indent2">Product Use Case Identifier</p>
+<p class="indent2">Product Use Case Description</p>
+<p class="indent2">Product Use Case Users</p>
+<p class="indent2">Product Use Case Inputs</p>
+<p class="indent2">Product Use Case Outputs</p>
+<p class="indent2">Product Use Case Stories</p>
+<p class="indent2">Product Use Case Scenarios</p>
+<p class="indent2">Product Use Case Fit Criterion</p>
+<p class="indent2"><a id="page_503"></a>Product Use Case Owner</p>
+<p class="indent2">Product Use Case Benefit</p>
+<p class="indent2">Product Use Case Priority</p>
+<h6 id="app04lev4sec38">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec14">Section 8</a> of the Volere Requirements Specification Template. The product use cases are a good mechanism for communication within the extended project team. They might take the form of models, user stories, scenarios, or anything else that suits the people involved. Whatever the type of representation, the details of the PUC should be within the boundaries declared by the PUC inputs and outputs.</p>
+<h5 id="app04lev3sec12">Knowledge class: Project Goal</h5>
+<h6 id="app04lev4sec39">Purpose</h6>
+<p class="noindent">To understand why the company is making an investment in doing this project. There might be several project goals.</p>
+<h6 id="app04lev4sec40">Attributes</h6>
+<p class="indent2">Project Goal Description</p>
+<p class="indent2">Business Advantage</p>
+<p class="indent2">Measure of Success</p>
+<h6 id="app04lev4sec41">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec7">Section 1</a> of the Volere Requirements Specification Template. This is the basis for making decisions about scope, relevance, and priority; it is the guiding light for the project. Ideally, this goal should be defined as part of the project initiation. All project goals should be unambiguously defined and agreed to by stakeholders before putting effort into discovering detailed requirements.</p>
+<h5 id="app04lev3sec13">Knowledge class: Stakeholder</h5>
+<h6 id="app04lev4sec42">Purpose</h6>
+<p class="noindent">Identifies all the people, roles, and organizations that have an interest in the project. This population includes the project team, direct users of the product, other indirect beneficiaries of the product, specialists with technical skills needed to build the product, external organizations with rules or laws pertaining to the product, external organizations with specialist knowledge about the product&#8217;s domain, opponents of the product, and producers of competitive products.</p>
+<h6 id="app04lev4sec43"><a id="page_504"></a>Attributes</h6>
+<p class="indent2">Stakeholder Role</p>
+<p class="indent2">Stakeholder Name</p>
+<p class="indent2">Types of Knowledge</p>
+<p class="indent2">Necessary Participation</p>
+<p class="indent2">Appropriate Trawling Techniques</p>
+<p class="indent2">Contact information (e.g., e-mail address)</p>
+<h6 id="app04lev4sec44">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec8">Section 2</a> of the Volere Requirements Specification Template. Use the stakeholder map and stakeholder analysis template to define the attributes for each stakeholder.</p>
+<h5 id="app04lev3sec14">Knowledge class: System Architecture Component</h5>
+<h6 id="app04lev4sec45">Purpose</h6>
+<p class="noindent">A piece of technology, software, hardware, or abstract container that influences, facilitates, or places constraints on the design.</p>
+<h5 id="app04lev3sec15">Knowledge class: Technological Requirement</h5>
+<h6 id="app04lev4sec46">Purpose</h6>
+<p class="noindent">A Technological Requirement exists because of the technology chosen for the implementation. These requirements are there to serve the purposes of the technology, and are not originated by the business.</p>
+<h6 id="app04lev4sec47">Attributes</h6>
+<p class="noindent">This is a subtype of <strong>Atomic Requirement</strong> and inherits its attributes.</p>
+<h6 id="app04lev4sec48">Considerations</h6>
+<p class="noindent">The technological requirements should be considered only when you know the technological environment. They can be recorded alongside the business requirements, but it must be clear which is which.</p>
+<h5 id="app04lev3sec16">Knowledge class: Test</h5>
+<h6 id="app04lev4sec49">Purpose</h6>
+<p class="noindent">The design for Test is the result of a tester reviewing a requirement&#8217;s fit criterion (precise measure) and designing a cost-effective test to prove whether a solution meets the fit criterion.</p>
+<h6 id="app04lev4sec50"><a id="page_505"></a>Considerations</h6>
+<p class="noindent">You might consider having your testing people write the test cases as the requirements are being written. Also consider that the requirement&#8217;s fit criterion is the basis of the test case.</p>
+<h5 id="app04lev3sec17">Knowledge class: Work Scope</h5>
+<h6 id="app04lev4sec51">Purpose</h6>
+<p class="noindent">Defines the boundary of the investigation necessary to discover, invent, understand, and identify the requirements for the product.</p>
+<h6 id="app04lev4sec52">Attributes</h6>
+<p class="indent2">Adjacent Systems</p>
+<p class="indent2">Input Data Flows</p>
+<p class="indent2">Output Data Flows</p>
+<p class="indent2">Work Context Description</p>
+<h6 id="app04lev4sec53">Considerations</h6>
+<p class="noindent">The work scope should be recorded publicly, as our experience indicates that it is the most widely referenced document. A context model is an effective communication tool for defining the work context.</p>
+<h6 id="app04lev4sec54">Suggested Implementation</h6>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec13">Section 7</a> of the Volere Requirements Specification Template. This is best illustrated with a context model.</p>
+<h4 id="app04lev2sec2">Associations</h4>
+<h5 id="app04lev3sec18">Association: Business boundary</h5>
+<h6 id="app04lev4sec55">Purpose</h6>
+<p class="indent">To partition the work context according to the functional reality of the business.</p>
+<h6 id="app04lev4sec56">Multiplicity</h6>
+<p class="indent2">For each Business Event, there is one Work Context.</p>
+<p class="indent2">For each Work Context, there are potentially many Business Events.</p>
+<h5 id="app04lev3sec19"><a id="page_506"></a>Association: Business relevancy</h5>
+<h6 id="app04lev4sec57">Purpose</h6>
+<p class="noindent">To ensure that there are relevant business connections between the scope of the investigation, the project purpose, and the stakeholders.</p>
+<h6 id="app04lev4sec58">Multiplicity</h6>
+<p class="noindent">The trinary Association is as follows:</p>
+<p class="indent2">For each instance of one Work Context and one Stakeholder, there are one or more Project Purposes.</p>
+<p class="indent2">For each instance of one Project Purpose and one Stakeholder, there is one Work Context.</p>
+<p class="indent2">For each instance of one Project Purpose and one Work Context, there are potentially many Stakeholders.</p>
+<h5 id="app04lev3sec20">Association: Business responding</h5>
+<h6 id="app04lev4sec59">Purpose</h6>
+<p class="noindent">To reveal which business use cases are used to respond to the business event.</p>
+<h6 id="app04lev4sec60">Multiplicity</h6>
+<p class="indent2">For each Business Event, there is usually one, but could be more than one, Business Use Case.</p>
+<p class="indent2">For each Business Use Case, there can be only one triggering Business Event.</p>
+<h5 id="app04lev3sec21">Association: Business tracing</h5>
+<h6 id="app04lev4sec61">Purpose</h6>
+<p class="noindent">To keep track of which requirements are generated by which business use cases. Note that this is a many-to-many association because a given requirement might exist in more than one business use case.</p>
+<h6 id="app04lev4sec62">Multiplicity</h6>
+<p class="indent2">For each Business Use Case, there are potentially many Atomic Requirements.</p>
+<p class="indent2">For each Atomic Requirement, there are potentially many Business Use Cases.</p>
+<h5 id="app04lev3sec22"><a id="page_507"></a>Association: Implementing</h5>
+<h6 id="app04lev4sec63">Purpose</h6>
+<p class="noindent">To keep track of which product use cases are implemented in which implementation units.</p>
+<h6 id="app04lev4sec64">Multiplicity</h6>
+<p class="indent2">For each Product Use Case, there are potentially many Implementation Units.</p>
+<p class="indent2">For each Implementation Unit, there are potentially many Product Use Cases.</p>
+<h5 id="app04lev3sec23">Association: Owning</h5>
+<h6 id="app04lev4sec65">Purpose</h6>
+<p class="noindent">To keep track of which stakeholders are the originators of which requirements. The idea of &#8220;ownership&#8221; is to identify a person who takes the responsibility for helping to get answers to questions about the requirement.</p>
+<h6 id="app04lev4sec66">Multiplicity</h6>
+<p class="indent2">For each Requirement, there is one Stakeholder.</p>
+<p class="indent2">For each Stakeholder, there are potentially many Requirements.</p>
+<h5 id="app04lev3sec24">Association: Product partitioning</h5>
+<h6 id="app04lev4sec67">Purpose</h6>
+<p class="noindent">All the product use cases together form the complete scope of the product. The product scope is partitioned into a number of product use cases.</p>
+<h6 id="app04lev4sec68">Multiplicity</h6>
+<p class="indent2">For each Product Use Case, there is one Product Scope.</p>
+<p class="indent2">For each Product Scope, there are potentially many Product Use Cases.</p>
+<h5 id="app04lev3sec25">Association: Product tracing</h5>
+<h6 id="app04lev4sec69">Purpose</h6>
+<p class="noindent">To keep track of which requirements are contained in which product use cases for the purpose of traceability and dealing with change.</p>
+<h6 id="app04lev4sec70"><a id="page_508"></a>Multiplicity</h6>
+<p class="indent2">For each Requirement, there are potentially many Product Use Cases.</p>
+<p class="indent2">For each Product Use Case, there are potentially many Atomic Requirements.</p>
+<h5 id="app04lev3sec26">Association: Supporting</h5>
+<h6 id="app04lev4sec71">Purpose</h6>
+<p class="noindent">To keep track of which systems architecture components support which implementation units for the purpose of tracking tests and assessing impact of change.</p>
+<h6 id="app04lev4sec72">Multiplicity</h6>
+<p class="indent2">For each System Architecture Component, there are potentially many Implementation Units.</p>
+<p class="indent2">For each Implementation Unit, there are potentially many System Architecture Components.</p>
+<h5 id="app04lev3sec27">Association: Testing</h5>
+<h6 id="app04lev4sec73">Purpose</h6>
+<p class="noindent">To keep track of which atomic requirements or PUC-related groups of atomic requirements are covered by which tests.</p>
+<h6 id="app04lev4sec74">Multiplicity</h6>
+<p class="indent2">For each Test, there are potentially many Atomic Requirements.</p>
+<h3 id="app04lev1sec2">Knowledge Model Annotated with Template Section Numbers</h3>
+<p class="noindent">The Volere Requirements Knowledge Model is a formal structure for identifying and relating classes of requirements knowledge. In the view of it presented in <a href="part0027.xhtml#app04fig02">Figure D.2</a>, the numbers on the classes provide cross-references to the relevant sections of the Volere Requirements Specification Template.</p>
+<div class="image"><a id="page_509"></a><a id="app04fig02"></a><img src="../Images/image00658.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure D.2. The Volere Requirements Knowledge Model with cross-references to the relevant sections of the Volere Requirements Specification Template</p>
+</body></html>

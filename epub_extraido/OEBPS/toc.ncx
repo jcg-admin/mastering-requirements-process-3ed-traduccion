@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta content="4122583032" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>Mastering the Requirements Process: Getting Requirements Right, Third Edition</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>Title Page</text>
+    </navLabel>
+    <content src="Text/part0000.xhtml"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>Copyright Page</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>Dedication Page</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>Contents</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>Preface to the Third Edition</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>Foreword to the First Edition</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>Acknowledgments</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>1. Some Fundamental Truths</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>2. The Requirements Process</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>3. Scoping the Business Problem</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>4. Business Use Cases</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>5. Investigating the Work</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>6. Scenarios</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>7. Understanding the Real Problem</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>8. Starting the Solution</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>9. Strategies for Today&#8217;s Business Analyst</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>10. Functional Requirements</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>11. Non-functional Requirements</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>12. Fit Criteria and Rationale</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>13. The Quality Gateway</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>14. Requirements and Iterative Development</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>15. Reusing Requirements</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml"/>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>16. Communicating the Requirements</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml"/>
+    </navPoint>
+    <navPoint id="np_24" playOrder="24">
+    <navLabel>
+    <text>17. Requirements Completeness</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml"/>
+    </navPoint>
+    <navPoint id="np_25" playOrder="25">
+    <navLabel>
+    <text>A. Volere Requirements Specification Template</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml"/>
+    </navPoint>
+    <navPoint id="np_26" playOrder="26">
+    <navLabel>
+    <text>B. Stakeholder Management Templates</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml"/>
+    </navPoint>
+    <navPoint id="np_27" playOrder="27">
+    <navLabel>
+    <text>C. Function Point Counting: A Simplified Introduction</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml"/>
+    </navPoint>
+    <navPoint id="np_28" playOrder="28">
+    <navLabel>
+    <text>D. Volere Requirements Knowledge Model</text>
+    </navLabel>
+    <content src="Text/part0027.xhtml"/>
+    </navPoint>
+    <navPoint id="np_29" playOrder="29">
+    <navLabel>
+    <text>Glossary</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml"/>
+    </navPoint>
+    <navPoint id="np_30" playOrder="30">
+    <navLabel>
+    <text>Bibliography</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml"/>
+    </navPoint>
+    <navPoint id="np_31" playOrder="31">
+    <navLabel>
+    <text>Index</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml"/>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>Volere: Requirements Resources</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml"/>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>Footnotes</text>
+    </navLabel>
+    <content src="Text/part0038.xhtml"/>
+      <navPoint id="np_34" playOrder="34">
+      <navLabel>
+      <text>Chapter 2</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote01"/>
+      </navPoint>
+      <navPoint id="np_35" playOrder="35">
+      <navLabel>
+      <text>Chapter 3</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote02"/>
+      </navPoint>
+      <navPoint id="np_36" playOrder="36">
+      <navLabel>
+      <text>Chapter 5</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote03"/>
+      </navPoint>
+      <navPoint id="np_37" playOrder="37">
+      <navLabel>
+      <text>Chapter 7</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote04"/>
+      </navPoint>
+      <navPoint id="np_38" playOrder="38">
+      <navLabel>
+      <text>Chapter 8</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote05"/>
+      </navPoint>
+      <navPoint id="np_39" playOrder="39">
+      <navLabel>
+      <text>Chapter 11</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote06"/>
+      </navPoint>
+      <navPoint id="np_40" playOrder="40">
+      <navLabel>
+      <text>Chapter 12</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote07"/>
+      </navPoint>
+      <navPoint id="np_41" playOrder="41">
+      <navLabel>
+      <text>Chapter 13</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#footnote08"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

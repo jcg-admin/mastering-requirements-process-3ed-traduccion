@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+<title>6. Scenarios</title>
+<link rel="stylesheet" type="text/css" href="../Styles/style0001.css"/>
+<link rel="stylesheet" type="application/vnd.adobe-page-template+xml" href="page-template.xpgt"/>
+</head><body>
+<h2 id="ch06"><a id="page_129"></a>6. Scenarios</h2>
+<p class="blockquote"><em>in which we look at scenarios, and how the business analyst uses them to communicate with the stakeholders</em></p>
+<p class="noindent">At this stage of the requirements process, you have identified the business events, and thereby the business use cases (BUCs) that respond to the events. Here we look at using scenarios to model and record the BUCs. We use scenarios a lot, and find them to be very effective, largely because of their ready acceptance by nontechnical stakeholders.</p>
+<h3 id="ch06lev1sec1">Formality Guide</h3>
+<p class="noindent">Scenarios are useful in most situations&#8212;anyone can understand them, and they fit into every development style.</p>
+<p class="indent">Rabbit projects can use scenarios as a trawling technique. The requirements analysts and the appropriate stakeholders come together to build a scenario for the business use cases. It is usually faster to discover the required functionality by working with scenarios than by coding prototypes. Rabbit scenarios usually overlook non-functional requirements, and capture them later by writing separate non-functional story cards.</p>
+<div class="image1"><img src="../Images/image00499.jpeg" alt="Image"/></div>
+<p class="indent">Horse projects <em>might</em> consider scenarios as an alternative to writing atomic functional requirements. When they have been developed enough, they can serve to inform the developers of the functional needs of the product. However, this approach does not work all the time. If you have complex products, or if you need the functional requirements documented for contractual purposes, for example, you should use scenarios to discover the requirements&#8212;but do not use them as your final specification.</p>
+<div class="image1"><a id="page_130"></a><img src="../Images/image00500.jpeg" alt="Image"/></div>
+<p class="indent">Elephant projects make use of scenarios as a discovery tool. The meetings with the stakeholders are occasions for reviewing the desired way of working for each of the business use cases. When the scenario is complete&#8212;that is, when the exceptions and alternatives have been discovered and/or decided&#8212;it is used as the basis for writing the functional requirements. Elephant projects should keep their scenarios as part of the documentation; usually the developers want to see them when they start programming.</p>
+<div class="image1"><img src="../Images/image00501.jpeg" alt="Image"/></div>
+<h3 id="ch06lev1sec2">Scenarios</h3>
+<p class="noindent">A <em>scenario,</em> to give it its proper meaning, is an outline of a plot, or a postulated sequence of steps. In requirements work, we use this term to mean the plot of a section of the work we are studying. The use of &#8220;plot&#8221; is intended to imply that you break the work into a series of steps or scenes, and by explaining these steps, you explain the work.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note01"></a><strong><em>The scenario tells the story of a business use case.</em></strong></p>
+<hr/></div>
+<p class="indent">In <a href="part0010.xhtml#ch04">Chapter 4</a>, we discussed how to partition the functionality of the work using business events; each chunk of the work we called a business use case. Now we look at using scenarios as a way of exploring and defining the functionality of the business use case. Consider the following scenario:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note02"></a><strong><em>1. The moviegoer asks for movies based on her previously recorded preferences.</em></strong></p>
+<p class="indenthangingN"><strong><em>2. The moviegoer filters the movies based on the time of screening and the location of the cinema.</em></strong></p>
+<p class="indenthangingN"><strong><em>3. If requested, reviews of the shortlisted movies are provided.</em></strong></p>
+<p class="indenthangingN"><strong><em>4. The moviegoer selects a movie.</em></strong></p>
+<p class="indenthangingN"><strong><em>5. The moviegoer elects to buy the ticket online.</em></strong></p>
+<p class="indenthangingN"><strong><em>6. Ticket details and a quick response code are sent to the moviegoer&#8217;s mobile phone.</em></strong></p>
+<p class="indenthangingN"><strong><em>7. The moviegoer elects to send e-mails to selected friends with details of the movie and an invitation to join her at the movies.</em></strong></p>
+<p class="indenthangingN"><strong><em>8. The moviegoer checks parking availability, and public transport options, for the cinema.</em></strong></p>
+<p class="indenthangingN"><strong><em>9. The moviegoer sets an alarm to remind her when it is time to leave for the movies.</em></strong></p>
+<hr/></div>
+<p class="indent">A business analyst would use a scenario like this to elicit, and then describe, a business use case to its interested stakeholders. The BUC is a discrete amount of functionality; it happens in its own time frame, and can be considered separately from other parts of the work&#8217;s functionality.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch06note03"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">For information on many other ways to use scenarios, see Alexander, Ian, and Neil Maiden. <em>Scenarios, Stories, Use Cases Through the Systems Development Life-Cycle.</em> John Wiley &#38; Sons, 2004.</p>
+<hr/></div>
+<p class="indent"><a id="page_131"></a>The scenario is a neutral medium, and one that is both simple and understandable to all stakeholders. But you don&#8217;t have to show it to all the stakeholders. When you are exploring a business use case, we suggest that you identify and invite only the interested stakeholders&#8212;those people with knowledge or expertise in the part of the work that you are modeling with your scenario.</p>
+<p class="indent">You model a scenario and use it to reach agreement on what the work has to do. Once such agreement is achieved, you and the stakeholders decide how much of that work will be done by the product. You then produce one or more scenarios to define the actor&#8217;s (user&#8217;s) interaction with the product. This latter scenario is a product use case scenario&#8212;but we will put these scenarios aside for the moment and consider them more fully in <a href="part0014.xhtml#ch08">Chapter 8</a>, Starting the Solution. For the moment, let&#8217;s concentrate on the work.</p>
+<p class="blockquotea"><em>&#8220;A formal language for talking about work organizes concepts that help people learn to see work.&#8221;</em></p>
+<p class="attributiona">&#8212;Beyer and Holtzblatt, <em>Contextual Design</em></p>
+<p class="indent">We suggest that you write your scenario by breaking the functionality of the business use case down into a series of steps; each step being some meaningful and recognizable activity that forms part of the BUC. Ideally, you should aim for between three and ten steps. There is nothing carved in stone about this range, and nothing untoward will happen to you if you use more steps than ten. However, if you end up with 126 steps, either you have a gigantic business use case (impossible for normal commercial work) or you are writing your scenario with an unnecessarily meticulous level of granularity. The aim is to keep the scenario simple enough to be readily understandable, and three to ten steps usually achieves this goal.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note04"></a><strong><em>Write your scenarios using between three and ten steps.</em></strong></p>
+<hr/></div>
+<p class="indent">Although a formalized template for a scenario exists (and is provided later in this chapter), your first draft can be simple and informal. As an example, let&#8217;s leave our IceBreaker case study for the moment and look at something that you are most likely familiar with: the business use case for checking a passenger onto an international flight (see <a href="part0012.xhtml#ch06fig01">Figure 6.1</a>). Here&#8217;s Sherri, one of the check-in agents describing the check-in process. Keep in mind that she is describing the current way of working&#8212;the How-Now view of the work&#8212;which you are using to start your investigation:</p>
+<p class="indent1">&#8220;I call the next customer in line. When he gets to my desk, I ask for a ticket. If the passenger is using an e-ticket, I need the booking record locator. Most of the passengers are not organized enough to have it written down, so I ask them their name and the flight they are on. Most people don&#8217;t know the flight number, so I usually ask for their destination. They must know that!</p>
+<p class="indent1">&#8220;I make sure I have the right passenger and the right flight. It would be pretty embarrassing to give away someone else&#8217;s seat or to send a passenger to the wrong destination. Anyway, somehow I locate the passenger&#8217;s flight record in the computer. If he has not already given it to me, I ask for the passenger&#8217;s passport. I check that the picture looks like the passenger and that the passport is still valid.</p>
+<p class="indent1"><a id="page_132"></a>&#8220;If there is no frequent-flyer [FF] number showing against the booking, I ask the passenger if he belongs to our mileage scheme. Either he hands me the plastic card with the FF number, or I ask him and if he wishes to join I give him the sign-up form. We can put temporary FF numbers against the flight record so the passenger is credited for that trip.</p>
+<p class="indent1">&#8220;If the computer has not already assigned a seat, I find one. This usually means I ask if the passenger prefers a window or an aisle seat, or, if the plane is already almost full, I tell him what I have available. Of course, if the computer has assigned a seat, I always ask if it is okay. One way or another we settle on a seat and I confirm it with the computer system. I can print the boarding pass at this stage, but I usually do the bags first.</p>
+<p class="indent1">&#8220;I ask how many bags the passenger is checking and, at the same time, verify that he is not exceeding the carry-on limit. Some people are unbelievable with what they want to carry into a fairly space-restricted aircraft cabin. I ask the security questions about the bags and get the passenger&#8217;s responses. I print out the bag tags and securely attach them to the bags, and then I send the bags on their way down the conveyor belt.</p>
+<p class="indent1">&#8220;Next I print the boarding pass. This means that I have everything done as far as the computer is concerned. But there is one more thing to do: I have to make sure that everything agrees with the passenger&#8217;s understanding. I read out from the boarding pass where he is going, what time the flight is, and what time it will board, and if a gate has been assigned, I tell him that, too. I also read out how many bags have been checked and confirm that their destination matches the passenger&#8217;s destination. I hand over the documents, and wish the passenger a good flight.&#8221;</p>
+<div class="image"><a id="ch06fig01"></a><img src="../Images/image00544.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 6.1. An airline check-in for an international flight. As we go through the scenario for this case, see if it matches your experience of checking in for a flight.</p>
+<p class="indent">Now sketch out the scenario. Break the story down to the steps that you consider to be the best ones to capture the normal path through the story. <a id="page_133"></a>There are no hard-and-fast rules about how you accomplish this&#8212;just write whatever seems logical to you. After all, you are the person who is going to use the scenario; it might as well fit with your view of the work. Later you will adjust it with your subsequent activities, but for the moment let us suppose that this is your first draft:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note05"></a><strong><em>1. Get the passenger&#8217;s ticket or record locator.</em></strong></p>
+<p class="indenthangingN"><strong><em>2. Check that this is the right passenger, flight, and destination.</em></strong></p>
+<p class="indenthangingN"><strong><em>3. Check that the passport is valid and belongs to the passenger.</em></strong></p>
+<p class="indenthangingN"><strong><em>4. Record the frequent-flyer number.</em></strong></p>
+<p class="indenthangingN"><strong><em>5. Find a seat.</em></strong></p>
+<p class="indenthangingN"><strong><em>6. Ask security questions.</em></strong></p>
+<p class="indenthangingN"><strong><em>7. Check the baggage onto the flight.</em></strong></p>
+<p class="indenthangingN"><strong><em>8. Print and hand over the boarding pass and bag tags.</em></strong></p>
+<p class="indenthangingN"><strong><em>9. &#8220;Have a nice flight.&#8221;</em></strong></p>
+<hr/></div>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note06"></a><strong><em>Stakeholders are invited to participate and revise the scenario until it represents a consensus view of what the work should be.</em></strong></p>
+<hr/></div>
+<p class="indent">Confirm this scenario with the interested stakeholders. It is in plain English&#8212;that is intentional&#8212;so all stakeholders can be invited to participate and revise this scenario until it represents a consensus view of what the work should be. Once a consensus is reached on the work, start to formalize the scenario. Along the way, you will learn more about the work.</p>
+<p class="indent">The first part of the formalized scenario identifies it and gives it a meaningful name.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch06note07"></a><em><strong>Business Use Case Name: Check passenger onto flight.</strong></em></p>
+<hr/></div>
+<p class="indent">Next, you add the start-up mechanism, or trigger, for the business use case. It usually consists of some data or request (often both) arriving from outside your work area. There are also time-triggered business use cases, in which case you state the time condition (an hour or a date is reached, an amount of time has passed since another business use case, and so on) that initiates the use case.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch06note08"></a><em><strong>Trigger: Passenger&#8217;s ticket, record locator, or identity and flight.</strong></em></p>
+<hr/></div>
+<p class="indent">As you model the work with your scenario, you should always be asking whether you can improve on the work. For example, instead of making the passenger wait to get to the desk, could you start before the passenger gets that far? For example, could he check in at home, or on the way to the <a id="page_134"></a>airport, or while standing in line? All of these options are technologically possible and probably offer a business advantage. For the moment, we leave this question as an open issue.</p>
+<p class="indent">Now you add any preconditions that must exist when the business use case is triggered. Preconditions indicate the state of the work at initiation. Usually this means certain other business events must have occurred before this business use case makes any sense.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch06note09"></a><em><strong>Preconditions: The passenger must have a reservation.</strong></em></p>
+<hr/></div>
+<p class="noindent">The check-in desk is not the place to be if you do not already have a reservation. While it may seem like good service to allow passengers to make a reservation at the check-in desk, the amount of time needed for this transaction would no doubt annoy the other passengers standing in line.</p>
+<p class="indent">You might consider adding the interested stakeholders to the scenario. These people have an interest in the outcome of the business use case&#8212;they will be affected by the manner in which the work is done and which data is produced by it.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch06note10"></a><em><strong>Interested Stakeholders: Check-in agent, marketing, baggage handling, reservations, flight manifest system, workflow, security, destination country&#8217;s immigration.</strong></em></p>
+<hr/></div>
+<p class="noindent">There are probably more stakeholders, but this list is adequate to show that you are not only concerned with the immediate problem, but also recognize that whatever you do here has ramifications on a wider scale.</p>
+<p class="indent">Active stakeholders are the people or systems that do the work of the business use case. Usually, one active stakeholder triggers the business use case, and then one or more others participate in the work.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch06note11"></a><em><strong>Active Stakeholders: Passenger (trigger), check-in agent.</strong></em></p>
+<hr/></div>
+<p class="indent">The passenger triggers the business use case by arriving at the check-in desk; he is also the recipient of the business use case&#8217;s output. The passenger interacts with the agent to carry out the work of the business use case. Although the agent manipulates any automated product being used, that action should be thought of as simply the current implementation; it has no binding significance. The essential business is triggered by the passenger, who, in some future incarnation, might be more closely involved. Self-check-in springs to mind here, but we should not leap to the first solution that comes along. The point of the requirements investigation is to fully understand the work before choosing a solution, and there are plenty of <a id="page_135"></a>other possibilities&#8212;checking in by telephone while on the way to the airport, checking in at the club lounge, and using the record locator sent to the passenger&#8217;s mobile phone by the airline, to name just a few. But let&#8217;s not get ahead of ourselves.</p>
+<h3 id="ch06lev1sec3">The Essence of the Business</h3>
+<p class="noindent">The scenario, as we now have it, represents the current incarnation of the work. If you think back to the Brown Cow Model from <a href="part0011.xhtml#ch05">Chapter 5</a>, this scenario belongs to the first quadrant of the model&#8212;the How-Now view of the work.</p>
+<p class="indent">To move above the line and look at the What-Now and Future-What views, you must consider the essence of the problem. To do so, go back over the scenario and eliminate any technological bias, while simultaneously asking the question, &#8220;What does the business really need to do?&#8221;</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note12"></a><strong><em>The essence is not a better solution to the problem&#8212;it is the real problem.</em></strong></p>
+<hr/></div>
+<p class="indent">The essence is not a better solution to the problem&#8212;it is the real problem. You find the real business problem when you eliminate all the technological camouflage that normally makes up a description of some work. There will be more on essence in the next chapter.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note13"></a><strong><em>Assume for the normal case that everything works perfectly.</em></strong></p>
+<hr/></div>
+<p class="indent">Also, for the moment, consider only the normal case scenario. The normal case (sometimes called the happy case) is when everything works perfectly. Of course, everything does not always work perfectly, so later you go back over the same scenario and explore the exceptions and alternatives.</p>
+<p class="indent">Let&#8217;s revisit the check-in scenario, and this time change the language to be technologically neutral.</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note14"></a><strong><em>1. Get the passenger&#8217;s ticket, record locator, or identity and flight number.</em></strong></p>
+<hr/></div>
+<p class="noindent">The ticket and the record locator are both constraints on the work. The ticket comes from outside the work&#8212;the passenger has been carrying it up to this point. The record locator is a constraint imposed by the current computer system. In this case it is a real constraint, not because a computer system uses it (the computer system belongs to the airline and, therefore, can be changed), but rather because it is used by travel agents and other bodies outside the scope of the organization. For this reason, we accept that it cannot be changed. However, the ticket and the record locator are merely means to an end&#8212;the real work to be done is to find the passenger&#8217;s reservation. Let&#8217;s rewrite step 1 to reflect this understanding:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note15"></a><strong><em>1. Locate the passenger&#8217;s reservation.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_136"></a>This is the essence of the first step. Stating it in the essential manner, without the technological artifacts, allows us to think of better ways of implementing it. If you want to rush ahead, you can see that there are several possibilities for the future product. Perhaps passengers could swipe a machine-readable passport, use a credit card, or use any of several other ways to identify themselves.</p>
+<p class="indent">For now, put those ideas for future technology aside, and consider that the essence of the problem is to connect the passenger with his reservation.</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note16"></a><strong><em>2. Check that this is the right passenger, flight, and destination.</em></strong></p>
+<hr/></div>
+<p class="noindent">This step focuses on ensuring that the passenger is who he says he is, and that the reservation matches his expectations for the flight. Let&#8217;s rewrite step 2 accordingly:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note17"></a><strong><em>2. Ensure the passenger is correctly identified and connected to the right reservation.</em></strong></p>
+<hr/></div>
+<p class="indent">Next the scenario checks the passport.</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note18"></a><strong><em>3. Check that the passport is valid and belongs to the passenger.</em></strong></p>
+<hr/></div>
+<p class="indent">The passport step is slightly more complex and warrants a few words of explanation. We suggest enhancing this step:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note19"></a><strong><em>3. Check that the passport is valid and belongs to the passenger.</em></strong></p>
+<p class="indenthangingNN"><strong><em>3.1 The passport must be current.</em></strong></p>
+<p class="indenthangingNN"><strong><em>3.2 The passport must not expire before the end of the complete trip.</em></strong></p>
+<p class="indenthangingNN"><strong><em>3.3 The passport must be valid for travel to the destination country.</em></strong></p>
+<p class="indenthangingNN"><strong><em>3.4 Visas (where needed) must be current.</em></strong></p>
+<p class="indenthangingNN"><strong><em>3.5 There must be no &#8220;refused entry&#8221; stamps from the destination country.</em></strong></p>
+<hr/></div>
+<p class="noindent">Alternatively, you might simply leave this step as it was and refer to notes to complete the business rules for step 3.</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note20"></a><strong><em>3. Check that the passport is valid and belongs to the passenger.</em></strong></p>
+<p class="notepara"><strong><em>See procedure guidelines EU-175.</em></strong></p>
+<hr/></div>
+<p class="noindent"><a id="page_137"></a>This is the essence of the problem. There is an unyielding constraint that the passenger has a passport&#8212;this is international travel we are dealing with. The airline&#8217;s management needs to enforce the rules on passports because the airline is responsible for returning the passenger if he is refused entry to the destination country. All in all, this seems like a sensible constraint, so we keep it as part of the essence.</p>
+<p class="indent">The same technique of scrubbing away the technology and getting to the essence is employed for later steps in the scenario. Keep working through it until you and your interested stakeholders agree that it is an accurate, but not yet detailed, portrayal of the work. When you are finished, it would look something like this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="ch06note21"></a><strong><em>Business Event: Passenger decides to check in.</em></strong></p>
+<p class="notepara"><strong><em>Business Use Case Name: Check passenger onto flight.</em></strong></p>
+<p class="notepara"><strong><em>Trigger: Passenger&#8217;s ticket, record locator, or identity and flight.</em></strong></p>
+<p class="notepara"><strong><em>Preconditions: The passenger must have a reservation and a passport.</em></strong></p>
+<p class="notepara"><strong><em>Interested Stakeholders: Check-in agent, marketing, baggage handling, reservations, flight manifest system, workflow, security, destination country&#8217;s immigration.</em></strong></p>
+<p class="notepara"><strong><em>Active Stakeholders: Passenger (trigger), check-in agent.</em></strong></p>
+<p class="indenthangingN"><strong><em>1. Locate the passenger&#8217;s reservation.</em></strong></p>
+<p class="indenthangingN"><strong><em>2. Ensure the passenger is correctly identified and connected to the right reservation.</em></strong></p>
+<p class="indenthangingN"><strong><em>3. Check that the passport is valid and belongs to the passenger.</em></strong></p>
+<p class="indent1"><strong><em>See procedure guidelines EU-175.</em></strong></p>
+<p class="indenthangingN"><strong><em>4. Attach the passenger&#8217;s frequent-flyer number to the reservation.</em></strong></p>
+<p class="indenthangingN"><strong><em>5. Allocate a seat.</em></strong></p>
+<p class="indenthangingN"><strong><em>6. Get the correct responses to the security questions.</em></strong></p>
+<p class="indenthangingN"><strong><em>7. Check the baggage onto the flight.</em></strong></p>
+<p class="indenthangingN"><strong><em>8. Print and convey to the passenger the boarding pass and bag tags.</em></strong></p>
+<p class="indenthangingN"><strong><em>9. Wish the passenger a pleasant flight.</em></strong></p>
+<p class="notepara"><strong><em>Outcome: The passenger is recorded as checked onto the flight, the bags are assigned to the flight, a seat is allocated, and the passenger is in possession of a boarding pass and bag claim stubs.</em></strong></p>
+<hr/></div>
+<p class="indent">We add an outcome to the scenario&#8212;that is, the desired situation at the successful conclusion of the business use case. Think of it as the stakeholder&#8217;s objectives at the time he triggered the business use case.</p>
+<h3 id="ch06lev1sec4"><a id="page_138"></a>Diagramming the Scenario</h3>
+<p class="noindent">Some requirements analysts&#8212;and some stakeholders&#8212;prefer to use a diagram to explain the functionality of a business use case. This preference is a matter of personal choice, and it depends largely on whether your audience responds more favorably to text or to diagrammatic scenarios. We leave it to you to experiment and decide which form of representation is right for you.</p>
+<p class="indent">Several diagrams can be used for scenarios. The UML (Unified Modeling Language) activity diagram is a popular choice. BPMN (Business Process Modeling Notation) also has its adherents, as do other styles of diagram. There is no best approach&#8212;just pick one that you like, or that your organization already uses. <a href="part0012.xhtml#ch06fig02">Figure 6.2</a> shows the airline check-in example as a UML activity diagram.</p>
+<div class="image"><a id="ch06fig02"></a><img src="../Images/image00545.jpeg" alt="Image"/></div>
+<p class="fig-caption">Figure 6.2. An activity diagram showing the passenger checking in for a flight. This is the equivalent of the scenario shown previously.</p>
+<p class="indent">In <a href="part0012.xhtml#ch06fig02">Figure 6.2</a>, note the &#8220;swim lanes&#8221;&#8212;that is, the dotted lines that divide the work between the participants. Swim lanes are optional, and they are both good and bad: good because they provide a clear explanation of who is <a id="page_139"></a>doing what; bad because they tread the dangerous path of inviting readers to believe that they define the way the work must be implemented in the future. Be aware that diagrams like <a href="part0012.xhtml#ch06fig02">Figure 6.2</a> are used as explanations. Only after the systems architects and designers have done their work can the swim lanes be taken to mean a specification&#8212;more on that in the next chapter.</p>
+<p class="indent">The activity diagram shows a certain amount of parallel processing. For example, there is no reason why the <em>Attach frequent-flyer number</em> and <em>Allocate seat</em> activities cannot be performed at the same time. The text scenario does not show this possibility. However, if you want to point out the parallel nature of these two activities, you could amend the scenario as follows:</p>
+<div class="note1"><hr/>
+<p class="indent1"><a id="ch06note22"></a><strong><em>The following two things can be done in any order or in parallel:</em></strong></p>
+<p class="indenthangingN"><strong><em>4. Attach the frequent-flyer number to the reservation.</em></strong></p>
+<p class="indenthangingN"><strong><em>5. Allocate a seat.</em></strong></p>
+<hr/></div>
+<p class="indent">The activity diagram also shows other control aspects. For example, the diamond at the bottom of the model in <a href="part0012.xhtml#ch06fig02">Figure 6.2</a> is called a <em>merge.</em> This symbol means that all processing must reach this point before proceeding. In the case of the airline check-in, the entire process cannot end until both the bag tags and the boarding pass have been printed. Diamonds are also used to denote decisions, just as they are in traditional flowcharts. We tend to leave them out where the conditions are obvious or can be shown by attaching <em>guard conditions</em> (the words in brackets at the exit of an activity). When using activity diagrams during requirements, simplicity is more useful than correct and complete use of the notation.</p>
+<p class="indent">The book you are reading does not attempt to be a treatise on UML modeling. The reason for including this discussion is so that you can look at the model and the text scenario in a side-by-side fashion, and decide how you can use either models or text to represent scenarios. For more on UML and BPMN, we refer you to the books mentioned in the &#8220;Reading&#8221; notes and the bibliography.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch06note23"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Allweyer, Thomas. <em>BPMN 2.0.</em> Herstellung und Verlag: Books on Demand GmbH, 2010.</p>
+<p class="notepara">Miles, Russ, and Kim Hamilton. <em>Learning UML 2.0.</em> O&#8217;Reilly Media, 2006.</p>
+<hr/></div>
+<h3 id="ch06lev1sec5">Alternatives</h3>
+<p class="noindent">Alternatives arise when you wish the user to have a choice of possible actions. These choices are intentional, as they are wanted and defined by the business. They usually exist to make the work of the business use case more attractive and convenient to the participants. When you buy books or music online, for example, you can decide whether to place your selected goods in a shopping cart awaiting check-out, or have them sent directly to you when you click &#8220;buy.&#8221; These deliberate choices offered by the vendor are alternatives.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note24"></a><strong><em>Alternatives arise when you offer an intentional choice of user actions.</em></strong></p>
+<hr/></div>
+<p class="indent"><a id="page_140"></a>The work reacts differently depending on which alternative is selected. Consider step 4 of our example case, to which we have added an alternative:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note25"></a><strong><em>4. Attach the frequent-flyer number to the reservation.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>A4.1 Allow the FF number to be changed to that of a partner airline.</em></strong></p>
+<hr/></div>
+<p class="indent">You find alternatives by examining each step of the normal case. Look for instances where the step may be carried out differently, or the active stakeholder (you might call this person an actor) can be given a choice. These choices are sometimes interesting from the point of view of improving the work or providing a better service.</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note26"></a><strong><em>4. Attach the frequent-flyer number to the reservation.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>A4.1 Allow the FF number to be changed to that of a partner airline.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>A4.2 Allow the FF number to be changed to that of a family member,</em></strong></p>
+<p class="indenthangingN1a"><strong><em>A4.3 Allow the mileage of the flight to be donated to a charity of the passenger&#8217;s choice.</em></strong></p>
+<hr/></div>
+<h3 id="ch06lev1sec6">Exceptions</h3>
+<p class="noindent">Exceptions are unwanted but inevitable deviations from the normal case. They are unwanted in the sense that the owner of the work would rather that they did not happen. Nevertheless, we know that they will happen from time to time, so we have to cater for them. For example, a passenger might not know the locator number, an online customer might forget his password, or a passenger could arrive at the airport having forgotten his passport.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note27"></a><strong><em>Exceptions are unwanted but inevitable deviations from the normal case.</em></strong></p>
+<hr/></div>
+<p class="indent">We must pause here to urge you to delay looking for exceptions until you are satisfied with the normal case scenario. It is far too easy for stakeholders to get carried away with exceptions, and your review session with them can be quickly derailed by needlessly chasing exceptions that are not guaranteed ever to happen. It is only when you have the normal case that you can methodically work through it by looking for the exceptions and deciding what you will do about them.</p>
+<p class="indent">The goal of the exception scenario is to show how the work safely handles the exception. In other words, which steps must be taken to rejoin the path of the normal case? You can write a separate scenario to show the exceptions, but in most cases it is more convenient to add the exception steps to your normal scenario.</p>
+<p class="indent"><a id="page_141"></a>Consider step 5 as an example:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note28"></a><strong><em>5. Find a seat.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>E5.1 The passenger&#8217;s choice of seat is not available.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>E5.1 Record a request for a seat change by the gate agent.</em></strong></p>
+<hr/></div>
+<p class="indent">You find the exceptions by examining each step of the normal case and asking questions such as these:</p>
+<p class="indenthangingB">&#8226; What happens if this step cannot be completed, or does not go to completion, or comes up with a wrong or unacceptable result?</p>
+<p class="indenthangingB">&#8226; What can go wrong at this step?</p>
+<p class="indenthangingB">&#8226; What could happen to prevent the work from reaching this step?</p>
+<p class="indenthangingB">&#8226; Could any external entity disrupt or prevent this step, or this business use case?</p>
+<p class="indenthangingB">&#8226; Could any technology used to implement this step fail or become unavailable?</p>
+<p class="indenthangingB">&#8226; Could the end user fail to understand what is required of him, or misunderstand the information presented by the product?</p>
+<p class="indenthangingB">&#8226; Could the end user take the wrong action&#8212;intentionally or unintentionally&#8212;or fail to respond?</p>
+<p class="indent">There are many questions you can ask, each of which seeks to find a different potential error. We suggest that you make a checklist of the questions pertinent to your particular situation, adding to it each time a new project discovers new questions.</p>
+<p class="indent">We have also seen some successful attempts to use automation to help with this task. Our colleague Neil Maiden at City University in London is having success using the university&#8217;s ART-SCENE scenario presenter. This tool works with the normal case scenario to automatically generate a list of potential exceptions. It also uses rich-media scenarios where additional information in the form of photographs, movies, sound, and so on is integrated into the scenario.</p>
+<p class="indent">We know from experience that the exceptions have the potential to necessitate a great amount of remedial rework if they are not found at requirements time, so look carefully for things that could go wrong. You can ignore the scenario in which the work is struck by a meteor, but almost anything else is possible.</p>
+<div class="note2"><hr/>
+<p class="title"><a id="ch06note29"></a><span class="middle"><img src="../Images/image00484.jpeg" alt="Image"/></span> Reading</p>
+<p class="notepara">Details of ART-SCENE can be found at <a href="http://hcid.soi.city.ac.uk/research/Artsceneindex.html">http://hcid.soi.city.ac.uk/research/Artsceneindex.html</a>.</p>
+<hr/></div>
+<h3 id="ch06lev1sec7"><a id="page_142"></a>What if? Scenarios</h3>
+<p class="noindent">What if? scenarios allow you to explore possibilities and question the business rules. You ask, &#8220;What if we did this?&#8221; or &#8220;What if we didn&#8217;t do that?&#8221; It becomes easier to find the many possibilities if you think about the constraints. Ask what would happen if the constraint did not exist. As an example, suppose that while going over the scenarios for the flight check-in case, you asked, &#8220;What if we took away the constraint of the check-in desk?</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note30"></a><strong><em>What if? scenarios allow you to explore possibilities.</em></strong></p>
+<hr/></div>
+<p class="indent">This freedom gives rise to all sorts of possibilities. Suppose you wrote your what if? scenario like this:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note31"></a><strong><em>1. The passenger calls the airline while en route to the airport.</em></strong></p>
+<p class="indenthangingN"><strong><em>2. Ask the passenger if he wants to check in.</em></strong></p>
+<p class="indenthangingN"><strong><em>3. If yes, get the record locator from the passenger&#8217;s phone (this was sent at the time of the reservation).</em></strong></p>
+<p class="indenthangingN"><strong><em>4. Check the passenger onto the flight, and text the seat allocation and passcode (the passenger&#8217;s phone will be scanned at the gates to allow the passenger to move through the airport).</em></strong></p>
+<p class="indenthangingN"><strong><em>5. Text bag checks (these will activate the automated bag tag printers at curbside).</em></strong></p>
+<p class="indenthangingN"><strong><em>6. Wish the passenger a pleasant flight.</em></strong></p>
+<hr/></div>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note32"></a><strong><em>What if? scenarios are intended to stimulate creativity and guide your stakeholders to come up with more innovative products.</em></strong></p>
+<hr/></div>
+<p class="indent">What if? scenarios are intended to stimulate creativity and guide your stakeholders to come up with more innovative products. We shall revisit this topic in <a href="part0014.xhtml#ch08">Chapter 8</a>, Starting the Solution.</p>
+<h3 id="ch06lev1sec8">Misuse Cases and Negative Scenarios</h3>
+<p class="noindent">Misuse cases (you might like to think of them as &#8220;unhappy cases&#8221;) show negative or harmful possibilities, such as someone abusing the work or attempting to defraud it. Examples include users deliberately entering incorrect data, customers using stolen credit cards, and pranksters making fictitious calls or transactions, planting a virus or other malware, or engaging in any of the myriad other things that can be done to harm the work.</p>
+<p class="blockquotea"><em>&#8220;Maybe &#8216;abuse cases&#8217; will always sound jokey, but the idea of the Negative Scenario (e.g., Burglar impersonates householder, Alarm Call Center Operator colludes with Burglar, etc.) is important.&#8221;</em></p>
+<p class="attributiona">&#8212;Ian Alexander</p>
+<p class="indent">It may be helpful here to think in terms drawn from fiction writing and use the idea of the protagonist and the antagonist. The protagonist is the hero or main character of the story: the good guy, the user, the actor using the product following your normal use case scenario. Winnie the Pooh is the ideal protagonist&#8212;he is well intentioned and you want him to win out in the end. But like Pooh, your protagonist might be of very little brain and <a id="page_143"></a>make mistakes: forget his password, choose the wrong option, get honey on the keys, or any of the many unfortunate things a Pooh can do.</p>
+<p class="indent">Cast your protagonist as someone who is forgetful, slow, distracted, and not paying attention. (You are bound to know someone like that.) Go through the normal case scenario, and for each step, ask what can be done wrongly. It may be simpler to write a new scenario for each misuse, as the ramifications of a misstep may be complex enough to warrant their own separate story.</p>
+<div class="note"><hr/>
+<p class="notepara"><a id="ch06note33"></a><strong><em>Examine all of the steps for the normal case and ask if there is a possibility of someone opposing or misusing that action.</em></strong></p>
+<hr/></div>
+<p class="indent">So much for the protagonist. The antagonist is the person who opposes the work, seeks to harm it, or wants to defraud it. Hackers are the most commonly thought-of example of antagonists. Examine all of the steps for the normal case and ask if there is a possibility of someone opposing or misusing that action. In this case, the ramifications upon discovering an antagonist&#8217;s misuse may be to simply stop the business use case. For example:</p>
+<div class="note1"><hr/>
+<p class="indenthangingN"><a id="ch06note34"></a><strong><em>3. Check the passport is valid and belongs to the passenger.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>M3.1 The passenger produces a passport that is not his.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>M3.2 Call security.</em></strong></p>
+<p class="indenthangingN1a"><strong><em>M3.3 Freeze the reservation.</em></strong></p>
+<hr/></div>
+<p class="indent">Whether you annotate the normal case with the misuse steps or write a separate misuse scenario depends on the complexity of the situation and the comfort level of the stakeholders.</p>
+<p class="blockquotea"><em>&#8220;I don&#8217;t always try to identify the predator flows. I use the same flows as other actors but ask the question, What if a hacker got here? What other precautions need to be implemented? What is the risk to the corporation if they get here? Can the corporation live with the risk of occurrence? How much are you willing to pay to avoid the risk?&#8221;</em></p>
+<p class="attributiona">&#8212;Patricia Ferdinandi, <em>A Requirements Pattern: Succeeding in the Internet Economy,</em> Addison-Wesley, 200</p>
+<p class="indent">Some professions have always made use of what if? scenarios. For instance, chess players routinely think, &#8220;What would Black do if I moved my knight to e4?&#8221;, leading to the minimize&#8211;maximize algorithms for game-play. Our governments routinely generate what if? scenarios to plan policy: &#8220;What if the United States reestablished the gold standard?&#8221; &#8220;What if Switzerland elects a communist government?&#8221; &#8220;What if Canada closes the St. Lawrence Seaway?&#8221; While these examples are obviously fanciful, most governments generate thousands of likely and unlikely scenarios to explore their reactions to possible future events.</p>
+<p class="indent">When gathering requirements, try generating several what if? scenarios to experiment with the unforeseen. The intention is to turn the unforeseen into the foreseen: The more you know about eventualities before you build the product, the more robust and long-lasting it will be.</p>
+<h3 id="ch06lev1sec9">Scenario Template</h3>
+<p class="noindent">You may, of course, write your business use case scenarios in whatever form you and your stakeholders prefer. The template presented in this section is <a id="page_144"></a>one we have found useful on many assignments. We suggest it as a fairly good compromise between informality and an overly bureaucratic approach.</p>
+<p class="indent1"><strong>Business Event Name:</strong> The name of the business event to which the business use case responds.</p>
+<p class="indent1"><strong>Business Use Case Name and Number:</strong> Give each business use case a unique identifier and a name that communicates the functionality&#8212;for example, Record Library Loan, Register New Student Enrollment, Make Benefit Payment, Produce Sales Report. Ideally, the name should be an active verb plus a specific direct object.</p>
+<p class="indent1"><strong>Trigger:</strong> The data or request for a service that arrives from an external source and triggers a response from the work. The trigger may be the arrival of data from one of the adjacent systems&#8212;that is, from outside the work area that you are studying. Alternatively, the trigger may be the arrival of the temporal condition that causes the use case to become activated&#8212;for example, the end of the month.</p>
+<p class="indent1"><strong>Preconditions:</strong> Sometimes certain conditions must exist before the use case is valid. For example, a customer has to be registered before he can access his frequent-flyer statement. Note that another business use case usually takes care of the precondition. In the preceding example, the customer would have registered using the Register Passenger business use case.</p>
+<p class="indent1"><strong>Interested Stakeholders:</strong> The people, organizations, and/or representatives of computer systems that have knowledge necessary to specify this use case or that have an interest in this use case.</p>
+<p class="indent1"><strong>Active Stakeholders:</strong> The people, organizations, and/or computer systems that are doing the work of this use case. Don&#8217;t think about users just yet; instead, think of the real people who are involved in the work of the business use case.</p>
+<p class="indent1"><strong>Normal Case Steps:</strong> The steps that this use case goes through to complete the desired course of its work. Write these steps as clear, natural-language statements that are understandable to business people related to the project. There are usually between three and ten steps.</p>
+<p class="indent1">Step 1 . . .</p>
+<p class="indent1">Step 2 . . .</p>
+<p class="indent1">Step 3 . . .</p>
+<p class="indent1"><em>Note that a business use case can make use of the services or functionality of another business use case as part of its own processing. However, be careful not to start programming at this stage.</em></p>
+<p class="indent1"><a id="page_145"></a><strong>Alternatives:</strong> Alternatives are acceptable variations on the normal case of processing. For example, gold cardholders may be given an invitation to visit the lounge when they check in. Tell the story in the same way:</p>
+<p class="indent1">Alternative step 1 . . .</p>
+<p class="indent1">Alternative step 2 . . .</p>
+<p class="indent1">Alternative step 3 . . .</p>
+<p class="indent1">If the alternative action is simple, you can make it part of the normal case:</p>
+<p class="indent1">Step 4. Attach the frequent-flyer number to the reservation.</p>
+<p class="indent1">Alternative 4.1 Issue a lounge invitation if the passenger holds a gold card.</p>
+<p class="indent1"><strong>Exceptions:</strong> These cases are unwanted but inevitable variations. For example, a customer may have insufficient funds for a withdrawal at an ATM. In this case, the procedure has to offer a lower amount, or offer a loan, or do whatever the stakeholders decide is appropriate. Tag each exception to the appropriate step:</p>
+<p class="indent1">Exception 2.1 . . .</p>
+<p class="indent1">Exception 2.2 . . .</p>
+<p class="indent1">Exception 2.3 . . .</p>
+<p class="indent1"><strong>Outcome:</strong> The desired situation at the end of this use case. You might call this the &#8220;post condition.&#8221; Think of it as the stakeholder&#8217;s objective at the time when he triggers the use case. For example, the money has been dispensed and taken from the ATM, the customer&#8217;s account has been debited, and the card has been extracted from the ATM.</p>
+<h3 id="ch06lev1sec10">Summary</h3>
+<p class="noindent">A scenario is a natural language tool for telling a story. We have discussed how to write this story; its intention is to help you and your stakeholders come to a coherent understanding of the functionality of a business use case. Writing the BUC scenario tests whether sufficient study has been done or the business analyst needs to ask more questions and investigate further.</p>
+<p class="indent">Once the BUC scenario is agreed&#8212;that is, you and your stakeholders have come to a consensus that it accurately represents the desired state of the work&#8212;it forms the basis for writing the requirements. We shall explore this progression, including the use of scenarios for product use cases, over the next few chapters.</p>
+</body></html>

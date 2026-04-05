@@ -1,9 +1,8 @@
-# AZW3 y epub originales (binarios grandes)
+# AZW3 y epub original (binarios grandes)
 epub_original/
 
-# Imágenes extraídas del epub
-epub_extraido/images/
-epub_extraido/Images/
+# Imágenes del epub (187 jpeg)
+epub_extraido/OEBPS/Images/
 
 # Python cache
 __pycache__/

@@ -1,0 +1,1294 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+<title>A. Volere Requirements Specification Template</title>
+<link rel="stylesheet" type="text/css" href="../Styles/style0001.css"/>
+<link rel="stylesheet" type="application/vnd.adobe-page-template+xml" href="page-template.xpgt"/>
+</head><body>
+<h2 id="app01"><a id="page_393"></a>A. Volere Requirements Specification Template</h2>
+<p class="blockquote"><em>a guide for writing a rigorous and complete requirements specification</em></p>
+<h3 id="app01lev1sec1">Contents</h3>
+<h4 id="app01lev2sec1">Project Drivers</h4>
+<p class="indenthangingN"><strong>1.</strong> The Purpose of the Project</p>
+<p class="indenthangingN"><strong>2.</strong> The Stakeholders</p>
+<h4 id="app01lev2sec2">Project Constraints</h4>
+<p class="indenthangingN"><strong>3.</strong> Mandated Constraints</p>
+<p class="indenthangingN"><strong>4.</strong> Naming Conventions and Terminology</p>
+<p class="indenthangingN"><strong>5.</strong> Relevant Facts and Assumptions</p>
+<h4 id="app01lev2sec3">Functional Requirements</h4>
+<p class="indenthangingN"><strong>6.</strong> The Scope of the Work</p>
+<p class="indenthangingN"><strong>7.</strong> Business Data Model and Data Dictionary</p>
+<p class="indenthangingN"><strong>8.</strong> The Scope of the Product</p>
+<p class="indenthangingN"><strong>9.</strong> Functional Requirements</p>
+<h4 id="app01lev2sec4">Non-functional Requirements</h4>
+<p class="indenthangingN1"><strong>10.</strong> Look and Feel Requirements</p>
+<p class="indenthangingN1"><strong>11.</strong> Usability and Humanity Requirements</p>
+<p class="indenthangingN1"><strong>12.</strong> Performance Requirements</p>
+<p class="indenthangingN1"><strong>13.</strong> Operational and Environmental Requirements</p>
+<p class="indenthangingN1"><a id="page_394"></a><strong>14.</strong> Maintainability and Support Requirements</p>
+<p class="indenthangingN1"><strong>15.</strong> Security Requirements</p>
+<p class="indenthangingN1"><strong>16.</strong> Cultural Requirements</p>
+<p class="indenthangingN1"><strong>17.</strong> Legal Requirements</p>
+<h4 id="app01lev2sec5">Project Issues</h4>
+<p class="indenthangingN1"><strong>18.</strong> Open Issues</p>
+<p class="indenthangingN1"><strong>19.</strong> Off-the-Shelf Solutions</p>
+<p class="indenthangingN1"><strong>20.</strong> New Problems</p>
+<p class="indenthangingN1"><strong>21.</strong> Tasks</p>
+<p class="indenthangingN1"><strong>22.</strong> Migration to the New Product</p>
+<p class="indenthangingN1"><strong>23.</strong> Risks</p>
+<p class="indenthangingN1"><strong>24.</strong> Costs</p>
+<p class="indenthangingN1"><strong>25.</strong> User Documentation and Training</p>
+<p class="indenthangingN1"><strong>26.</strong> Waiting Room</p>
+<p class="indenthangingN1"><strong>27.</strong> Ideas for Solutions</p>
+<h3 id="app01lev1sec2">Use of This Template</h3>
+<p class="noindent">The Volere Requirements Specification Template is intended for use as a basis for your requirements specifications. It provides sections for each of the requirements types appropriate to today&#8217;s software systems. You may download the template from the Volere site and adapt it to your requirements-gathering process and requirements tool. The template can be used with Yonix, Requisite, DOORS, Caliber RM, IRqA, and other popular tools (see <a href="http://www.volere.co.uk/tools.htm">www.volere.co.uk/tools.htm</a>).</p>
+<p class="indent">The template may not be sold or used for commercial gain or purposes other than as a basis for a requirements specification without prior written permission. It may be modified or copied and used for your requirements work, provided you include the following copyright notice in any document that uses any part of this template:</p>
+<p class="indent1">We acknowledge that this document uses material from the Volere Requirements Specification Template, copyright &#169; 1995&#8211;2012 the Atlantic Systems Guild Limited.</p>
+<h3 id="app01lev1sec3">Volere</h3>
+<p class="noindent">Volere is the result of many years of practice, consulting, and research in requirements engineering and business analysis. We have packaged our <a id="page_395"></a>experience in the form of a generic requirements process, requirements training, requirements consultancy, requirements audits, a variety of downloadable guides and articles, a requirements knowledge model, and this requirements template. We also provide requirements specification-writing services.</p>
+<p class="indent">The first edition of the <a href="part0028.xhtml#gloss01_71">Volere</a> Requirements Specification Template was released in 1995. Since then, thousands of organizations have saved themselves effort by using this template as the basis for discovering, organizing, and communicating their requirements.</p>
+<p class="indent">The Volere website (<a href="http://www.volere.co.uk">www.volere.co.uk</a>) contains articles about the Volere techniques, experiences of Volere users and case studies, requirements tools, and other information useful to requirements practitioners. It also has subsequent updates to this template.</p>
+<p class="indent"><em>Public seminars</em> on Volere are run on a regular basis in Europe, the United States, Australia, and New Zealand. For a schedule of courses, please refer to <a href="http://www.volere.co.uk">www.volere.co.uk</a>.</p>
+<h3 id="app01lev1sec4">Requirements Types</h3>
+<p class="noindent">For ease of use, we have found it convenient to think of requirements as belonging to a type. This perspective is helpful for two reasons: as an aid to finding the requirements and to be able to group the requirements that are relevant to a specific expert specialty.</p>
+<p class="indent"><em>Functional requirements</em> are the fundamental or essential subject matter of the product. They describe what the product has to do or which processing actions it must take.</p>
+<p class="indent"><em>Non-functional requirements</em> are the properties that the functions must have, such as performance and usability. Do not be deterred by the unfortunate name for this kind of requirements&#8212;they are as important as the functional requirements for the product&#8217;s success.</p>
+<p class="indent"><em>Project constraints</em> are restrictions on the product due to the budget or the time available to build the product.</p>
+<p class="indent"><em>Design constraints</em> impose restrictions on how the product must be designed. For example, it might have to be implemented in the hand-held device being given to major customers, or it might have to use the existing servers and desktop computers, or any other hardware, software, or business practice.</p>
+<p class="indent"><em>Project drivers</em> are the business-related forces. For example, the purpose of the project is a project driver, as are all of the stakeholders&#8212;each for different reasons.</p>
+<p class="indent"><em>Project issues</em> define the conditions under which the project will be carried out. Our reason for including them as part of the requirements is to present a <a id="page_396"></a>coherent picture of all factors that contribute to the success or failure of the project and to illustrate how managers can use requirements as input when managing a project.</p>
+<h3 id="app01lev1sec5">Testing Requirements</h3>
+<p class="noindent">The Volere philosophy is to start testing requirements as soon as you start writing them. You make a requirement testable by adding its <em>fit criterion</em>. This fit criterion measures the requirement, making it possible to determine whether a given solution fits the requirement. If a fit criterion cannot be found for a requirement, then the requirement is either ambiguous or poorly understood. All requirements can be measured, and all should carry a fit criterion.</p>
+<h3 id="app01lev1sec6">Atomic Requirements Shell</h3>
+<p class="noindent">The requirements shell is a guide to writing each atomic requirement. The components of the shell (also called a &#8220;snow card&#8221;) are identified here. You might decide to add more attributes to provide traceability necessary for your environment&#8212;for example, products that implement this requirement, the version of the software that implements this requirement, or departments that are interested in this requirement. Others are possible, though you should be restrained in including them: Do not capriciously add attributes unless they really help you; every attribute you add needs to be maintained.</p>
+<p class="indent">This requirements shell can, and should, be automated. When you download the template, you will also find an Excel spreadsheet implementation of the snow card.</p>
+<p class="indent">Here, we discuss and provide examples for each section of the Volere Requirements Specification Template. For each section, the Content, Motivation, Considerations, Examples, and Form provide the template user with some guidance for writing each type of requirement.</p>
+<div class="image"><a id="page_397"></a><img src="../Images/image00631.jpeg" alt="Image"/></div>
+<h3 id="app01lev1sec7">1. The Purpose of the Project</h3>
+<p class="noindent">The first section of the template deals with the fundamental reason your client asked you to build a new product. That is, it describes the business problem the client faces and explains how the product is intended to solve the problem.</p>
+<h4 id="app01lev2sec6">1a. The User Business or Background of the Project Effort</h4>
+<h5 id="app01lev3sec1">Content</h5>
+<p class="noindent">This part of the specification consists of a short description of the business being done, its context, and the situation that triggered the development effort. It should also describe the work that the user intends to do with the delivered product.</p>
+<h5 id="app01lev3sec2">Motivation</h5>
+<p class="noindent">Without this statement, the project lacks justification and direction.</p>
+<h5 id="app01lev3sec3"><a id="page_398"></a>Considerations</h5>
+<p class="noindent">You should consider whether the business problem is serious, and whether and why it needs to be solved.</p>
+<p class="indent">Perhaps there are no serious problems, just a significant business opportunity your client wishes to exploit. In this case, describe the opportunity.</p>
+<p class="indent">Alternatively, the project may seek to explore or investigate possibilities. In this case, the project deliverable, instead of a new product, would be a document proving that the requirements for a product can (or cannot) be satisfied.</p>
+<h5 id="app01lev3sec4">Form</h5>
+<p class="noindent">A short text description is often sufficient to provide an understanding of the project. You can choose to support the description with some combination of a current situation model, business process models, samples of current documents, photographs and videos of the current situation, website addresses, and organization charts.</p>
+<h4 id="app01lev2sec7">1b. Goals of the Project</h4>
+<h5 id="app01lev3sec5">Content</h5>
+<p class="noindent">This part of the specification describes what we want the product to do and which advantage it will bring to the overall goals of the work. Do not be too wordy in this section&#8212;a brief explanation of the project&#8217;s goals is usually more valuable than a long, rambling treatise. A short, sharp goal will be clearer to the stakeholders and improve the chances of reaching a consensus for the goal.</p>
+<h5 id="app01lev3sec6">Motivation</h5>
+<p class="noindent">There is a danger that this purpose may get lost along the way. As the development effort heats up, and as the customer and developers discover more about what is possible, the system could potentially wander away from the original goals as it undergoes construction. This is a bad thing unless there is some deliberate act by the client to change the goals. It may be necessary to appoint a person to act as custodian of the goals, but it is probably sufficient to make the goals public and periodically remind the developers of them. <em>It should be mandatory to acknowledge the goals at every review session.</em></p>
+<h5 id="app01lev3sec7">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note01"></a><strong><em>We want to give immediate and complete response to customers who order our goods online.</em></strong></p>
+<p class="notepara"><strong><em>To reduce road accidents by accurately forecasting and scheduling the de-icing of roads.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec8"><a id="page_399"></a>Measurement</h5>
+<p class="noindent">Any reasonable goal must be measurable. This is necessary if you are ever to test whether you have succeeded with the project. The measurement must quantify the <em>advantage</em> gained by the business through doing the project. If the project is worthwhile, there must be some solid business reason for doing it. Suppose the goal of the project is this:</p>
+<p class="indent1">We want to give immediate and complete response to customers who order our goods online.</p>
+<p class="indent">You must ask which advantage meeting this goal brings to the organization. If an immediate response will result in more satisfied customers, then the measurement must quantify that satisfaction. For example, you could measure the increase in repeat business (on the basis that a happy customer comes back for more), the increase in customer approval ratings from surveys, the increase in revenue from returning customers, and so on.</p>
+<p class="indent">Ask which type of goal is involved:</p>
+<p class="indenthangingB">&#8226; <em>Service goal:</em> This is measured by quantifying what it does for the customer.</p>
+<p class="indenthangingB">&#8226; <em>Revenue goal:</em> Quantify how much revenue or revenue growth occurs over which period of time. Alternatively, a revenue goal could be quantified by market share.</p>
+<p class="indenthangingB">&#8226; <em>Legal goal:</em> This is not a quantification, but rather a way of knowing that the product conforms to a piece of legislation (this could be the law of the land or it might be a standard of your industry or organization).</p>
+<p class="indent">It is crucial to the rest of the development effort that the goal is firmly established, is reasonable, and is measured. It is usually the latter that makes the former possible.</p>
+<h5 id="app01lev3sec9">Form</h5>
+<p class="noindent">You can use the Purpose, Advantage, Measurement (PAM) technique to structure your goal:</p>
+<p class="indenthangingB">&#8226; <em>Purpose:</em> One sentence that explains the organization&#8217;s reason for investing in the project</p>
+<p class="indenthangingB">&#8226; <em>Advantage:</em> One sentence that describes the benefit that the organization will realize if the project is successful</p>
+<p class="indenthangingB">&#8226; <em>Measurement:</em> One sentence or a graph or diagram that quantifies the benefit the new product is to deliver</p>
+<p class="indent">Another form for your goals might be to use some kind of goal model. For example, the Extended Enterprise Modeling Language (EEML) includes a <a id="page_400"></a>goal modeling technique. If your organization is using enterprise modeling then this provides a connection between the enterprise&#8217;s strategic goals and the goal of an individual project.</p>
+<h3 id="app01lev1sec8">2. The Stakeholders</h3>
+<p class="noindent">This section describes the stakeholders&#8212;the people who have an interest in the product. It is worth your while to spend enough time to accurately determine and describe these people, as the penalty for not knowing who they are can be very high.</p>
+<h4 id="app01lev2sec8">2a. The Client</h4>
+<h5 id="app01lev3sec10">Content</h5>
+<p class="noindent">This item gives the name of the client (sometimes referred to as the sponsor). It is permissible to have several names, but having more than three negates the point.</p>
+<h5 id="app01lev3sec11">Motivation</h5>
+<p class="noindent">The client has the final say on acceptance of the product and, therefore, must be satisfied with the product as delivered. You can think of the client as the person who makes the investment in the product. Where the product is being developed for in-house consumption, the same person often fills the roles of the client and the customer. If you cannot find a name for your client, then perhaps you should not be building the product.</p>
+<h5 id="app01lev3sec12">Considerations</h5>
+<p class="noindent">Sometimes, when building a package or a product for external users, the client is the marketing department. In this case, a person from the marketing department must be named as the client.</p>
+<h5 id="app01lev3sec13">Form</h5>
+<p class="indenthangingB">&#8226; An annotated organization chart showing where the client fits within the organization</p>
+<p class="indenthangingB">&#8226; A list of the decisions for which the client will be responsible</p>
+<p class="indent">You can also include a chart showing the review checkpoints and itemizing what you will provide for the client as progress indicators for the project.</p>
+<h4 id="app01lev2sec9"><a id="page_401"></a>2b. The Customer</h4>
+<h5 id="app01lev3sec14">Content</h5>
+<p class="noindent">The customer is the person intended to buy the product. In the case of in-house development, the client and the customer are probably the same person. The customer might also be the manager who decides whether the people for whom he is responsible will adopt a new/changed product.</p>
+<p class="indent">In the case of development of a mass-market product, this section contains a description of the persona developed as the archetypical customer for the product (see <a href="part0024.xhtml#app01lev2sec12">Section 2e</a>).</p>
+<h5 id="app01lev3sec15">Motivation</h5>
+<p class="noindent">The customer is ultimately responsible for deciding whether to buy or recommend the use of the product. The correct requirements can be gathered only if you understand the customer and his aspirations when it comes to using your product.</p>
+<h5 id="app01lev3sec16">Form</h5>
+<p class="noindent">A list of the decisions for which the customer will be responsible.</p>
+<p class="indent">You can also include a chart showing the review checkpoints and itemizing what you will provide for the customer as progress indicators for the project. This might include a list of possible prototypes or simulations that you will provide for the customer during the progress of the project.</p>
+<h4 id="app01lev2sec10">2c. Other Stakeholders</h4>
+<h5 id="app01lev3sec17">Content</h5>
+<p class="noindent">The roles and (if possible) names of other people and organizations who are affected by the product, or whose input is needed to build the product. These stakeholders might work for your organization but might be external.</p>
+<p class="indent">Examples of stakeholders:</p>
+<p class="indenthangingB">&#8226; Client/sponsor (refer to <a href="part0024.xhtml#app01lev2sec8">Section 2a</a>)</p>
+<p class="indenthangingB">&#8226; Customer (refer to <a href="part0024.xhtml#app01lev2sec9">Section 2b</a>)</p>
+<p class="indenthangingB">&#8226; Subject-matter experts</p>
+<p class="indenthangingB">&#8226; Members of the public</p>
+<p class="indenthangingB">&#8226; Users of the current system</p>
+<p class="indenthangingB">&#8226; Marketing experts</p>
+<p class="indenthangingB">&#8226; Legal experts</p>
+<p class="indenthangingB">&#8226; Domain experts</p>
+<p class="indenthangingB"><a id="page_402"></a>&#8226; Usability experts</p>
+<p class="indenthangingB">&#8226; Representatives of external associations</p>
+<p class="indenthangingB">&#8226; Business analysts</p>
+<p class="indenthangingB">&#8226; Designers and developers</p>
+<p class="indenthangingB">&#8226; Testers</p>
+<p class="indenthangingB">&#8226; Systems engineers</p>
+<p class="indenthangingB">&#8226; Software engineers</p>
+<p class="indenthangingB">&#8226; Technology experts</p>
+<p class="indenthangingB">&#8226; System designers</p>
+<p class="noindent">For a complete checklist, download the stakeholder analysis template from <a href="http://www.volere.co.uk">www.volere.co.uk</a>.</p>
+<p class="indent">For each type of stakeholder, provide the following information:</p>
+<p class="indenthangingB">&#8226; Stakeholder identification (some combination of role/job title, person name, and organization name)</p>
+<p class="indenthangingB">&#8226; Knowledge that the project needs from that stakeholder</p>
+<p class="indenthangingB">&#8226; The degree of involvement necessary for that stakeholder/knowledge combination</p>
+<p class="indenthangingB">&#8226; The degree of influence for that stakeholder/knowledge combination</p>
+<p class="indenthangingB">&#8226; Agreement on how to address conflicts between stakeholders who have an interest in the same knowledge</p>
+<h5 id="app01lev3sec18">Motivation</h5>
+<p class="noindent">Failure to recognize stakeholders results in missing requirements.</p>
+<h5 id="app01lev3sec19">Form</h5>
+<p class="noindent">A stakeholder map supported by the name of the representative of each role, together with the knowledge to be supplied by that role. The following diagram is a generic stakeholder map that you can use as a checklist and replace the role names with the specific people/roles/organizations for your project.</p>
+<p class="indent">Another form you can use to identify the stakeholders is a stakeholder analysis spreadsheet. A sample can be downloaded from <a href="http://www.volere.co.uk">www.volere.co.uk</a>.</p>
+<p class="indent">An annotated organization chart is also a useful form for defining stakeholders.</p>
+<div class="image"><a id="page_403"></a><img src="../Images/image00632.jpeg" alt="Image"/></div>
+<h4 id="app01lev2sec11">2d. The Hands-on Users of the Product</h4>
+<h5 id="app01lev3sec20">Content</h5>
+<p class="noindent">A list of special types of stakeholders&#8212;the potential users of the product. For each category of user, provide the following information:</p>
+<p class="indenthangingB">&#8226; User name/category: Most likely the name of a user group, such as clerical users, schoolchildren, road engineers, or project managers.</p>
+<p class="indenthangingB">&#8226; User role: Summarizes the users&#8217; responsibilities.</p>
+<p class="indenthangingB">&#8226; Subject-matter experience: Summarizes the users&#8217; knowledge of the subject matter/business. Rate as novice, journeyman, or master.</p>
+<p class="indenthangingB">&#8226; Technological experience: Describes the users&#8217; experience with relevant technology. Rate as novice, journeyman, or master.</p>
+<p class="indenthangingB"><a id="page_404"></a>&#8226; Other user characteristics: Describe any characteristics of the users that have an effect on the requirements and eventual design of the product. For example:</p>
+<p class="indenthangingBP">Physical abilities/disabilities</p>
+<p class="indenthangingBP">Intellectual abilities/disabilities</p>
+<p class="indenthangingBP">Attitude toward job</p>
+<p class="indenthangingBP">Attitude toward technology</p>
+<p class="indenthangingBP">Physical location</p>
+<p class="indenthangingBP">Education</p>
+<p class="indenthangingBP">Linguistic skills</p>
+<p class="indenthangingBP">Age group</p>
+<p class="indenthangingBP">Gender</p>
+<p class="indenthangingBP">Ethnic group(s)</p>
+<h5 id="app01lev3sec21">Motivation</h5>
+<p class="noindent">Users are human beings who interact with the product in some way. Use the characteristics of the users to define the usability requirements for the product. Users are also known as <em>actors</em>.</p>
+<h5 id="app01lev3sec22">Examples</h5>
+<p class="noindent">Users can come from wide variety of (sometimes unexpected) sources. Consider the possibility of your users being clerical staff, shop workers, managers, highly trained operators, the general public, casual users, passersby, illiterate people, tradesmen, students, test engineers, foreigners, children, lawyers, remote users, people using the system over the telephone or an Internet connection, emergency workers, and so on.</p>
+<h5 id="app01lev3sec23">Form</h5>
+<p class="noindent">A simple list or a spreadsheet containing the user characteristics for each user role + user name/representative.</p>
+<h4 id="app01lev2sec12">2e. Personas</h4>
+<h5 id="app01lev3sec24">Content</h5>
+<p class="noindent">A story about an invented person that includes the persona&#8217;s name, age, job, family, hobbies, residence, favorite food, favorite music, likes, dislikes, holiday destinations, attitude toward technology, attitude toward money, or any other characteristic that could influence the way that the persona thinks <a id="page_405"></a>about the product. It helps if you include a photograph (download one from the Internet) to represent the imagined person.</p>
+<h5 id="app01lev3sec25">Motivation</h5>
+<p class="noindent">By having one or more (limit it to three) personas, you can make the requirements specific to the people whom you are trying to satisfy. This is a particularly effective technique if you are specifying the requirements for a consumer product or a product that will be used by members of the public.</p>
+<h5 id="app01lev3sec26">Form</h5>
+<p class="noindent">A profile containing the life story of the persona, including a photograph of the person. The profile can take the form of a document that you use to introduce project participants to the persona. You can also put the profile onto a large-format (A3) card that you display at meetings to remind participants about whose requirements you are trying to discover. Another idea is to build a storyboard of the persona&#8217;s life. In addition, you can make a website for the persona and keep him or her alive by adding more about the persona&#8217;s everyday life. All of these forms of capturing and communicating the persona are intended to help people think of the persona as a real user with specific&#8212;rather than general&#8212;real requirements.</p>
+<h4 id="app01lev2sec13">2f. Priorities Assigned to Users</h4>
+<h5 id="app01lev3sec27">Content</h5>
+<p class="noindent">Attach a priority to each category of user, which identifies the importance and precedence of the user. Prioritize the users as follows:</p>
+<p class="indenthangingB">&#8226; Key users: They are critical to the continued success of the product. Give greater importance to requirements generated by this category of user.</p>
+<p class="indenthangingB">&#8226; Secondary users: They will use the product, but their opinion of it has no effect on its long-term success. Where there is a conflict between secondary users&#8217; requirements and those of key users, the key users take precedence.</p>
+<p class="indenthangingB">&#8226; Unimportant users: This category of user is given the lowest priority. It includes infrequent, unauthorized, and unskilled users, as well as people who misuse the product.</p>
+<p class="noindent">The percentage of the potential customer base represented by each type of user is intended to help you determine the amount of consideration to be given to each category of user.</p>
+<h5 id="app01lev3sec28"><a id="page_406"></a>Motivation</h5>
+<p class="noindent">If some users are considered to be more important to the product or to the organization, then this preference should be stated because it should affect the way that you design the product. For instance, you need to know whether a large customer group has specifically asked for the product and that, if they do not get what they want, the results could be a significant loss of business.</p>
+<p class="indent">Some users may be listed as having no impact on the product. These users will make use of the product, but have no vested interest in it. In other words, these users will neither complain nor contribute. Any special requirements from these users will have a lower design priority.</p>
+<h5 id="app01lev3sec29">Form</h5>
+<p class="noindent">Include the user importance rating on your user characteristics spreadsheet (see <a href="part0024.xhtml#app01lev2sec11">Section 2d</a>) for the information of the core project team. Depending on the culture of your organization, you might need to treat this as sensitive information.</p>
+<h4 id="app01lev2sec14">2g. User Participation</h4>
+<h5 id="app01lev3sec30">Content</h5>
+<p class="noindent">Where appropriate, attach to the category of user a statement of the participation that you think will be necessary for those users to provide the requirements. Describe the contribution that you expect these users to provide&#8212;for example, business knowledge, interface prototyping, or usability requirements. If possible, assess the minimum amount of time that these users must spend for you to be able to determine the complete requirements.</p>
+<h5 id="app01lev3sec31">Motivation</h5>
+<p class="noindent">Many projects fail because of lack of user participation, and sometimes because the required degree of participation was not made clear. When people have to make a choice between getting their everyday work done and working on a new project, the everyday work usually takes priority. This requirement makes it clear, from the outset, that specified user resources must be allocated to the project.</p>
+<h5 id="app01lev3sec32">Form</h5>
+<p class="noindent">Include the estimated user participation time, together with the type of knowledge you expect that user to provide, on your user characteristics spreadsheet (see <a href="part0024.xhtml#app01lev2sec11">Section 2d</a>).</p>
+<h4 id="app01lev2sec15"><a id="page_407"></a>2h. Maintenance Users and Service Technicians</h4>
+<h5 id="app01lev3sec33">Content</h5>
+<p class="noindent">Maintenance users are a special type of hands-on users who have requirements that are specific to maintaining and changing the product.</p>
+<h5 id="app01lev3sec34">Motivation</h5>
+<p class="noindent">Many of these requirements will be discovered by considering the various types of maintenance requirements detailed in <a href="part0024.xhtml#app01lev1sec21">Section 14</a>. However, if we define the characteristics of the people who maintain the product, it will help to trigger requirements that might otherwise be missed.</p>
+<h5 id="app01lev3sec35">Form</h5>
+<p class="noindent">Include the maintenance users on your user characteristics spreadsheet (see <a href="part0024.xhtml#app01lev2sec11">Section 2d</a>).</p>
+<h3 id="app01lev1sec9">3. Mandated Constraints</h3>
+<p class="noindent">This section describes constraints on the eventual design of the product.</p>
+<p class="indent">Constraints are global&#8212;they are factors that apply to the entire product. The product must be built within the stated constraints. Often you know about the constraints, or they are mandated before the project gets underway. They are probably determined by management and are worth considering carefully&#8212;they restrict what you can do and, therefore, shape the product. Constraints, like other types of requirements, have a description, rationale, and fit criterion, and generally are written in the same format as functional and non-functional requirements.</p>
+<h4 id="app01lev2sec16">3a. Solution Constraints</h4>
+<h5 id="app01lev3sec36">Content</h5>
+<p class="noindent">The content specifies constraints on the way that the problem must be solved. Describe the mandated technology or solution. Include any appropriate version numbers. You should also explain the reason for using the technology.</p>
+<h5 id="app01lev3sec37">Motivation</h5>
+<p class="noindent">Your goal is to identify constraints that guide the final product. Your client, customer, or user may have design preferences, or perhaps only certain solutions may be acceptable. If these constraints are not met, your solution is not acceptable.</p>
+<h5 id="app01lev3sec38"><a id="page_408"></a>Examples</h5>
+<p class="noindent">Constraints are written using the same form as other atomic requirements (refer to the requirements snow card/shell for the attributes). It is important for each constraint to have a rationale and a fit criterion, as these elements help to expose false constraints (i.e., solutions masquerading as constraints). Also, you will usually find that a constraint affects the entire product rather than one or more product use cases.</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note02"></a><strong><em>Description: The product shall use the current two-way radio system to communicate with the drivers in their trucks.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: The client will not pay for a new radio system, nor are any other means of communication available to the drivers.</em></strong></p>
+<p class="notepara"><strong><em>Fit Criterion: All signals generated by the product shall be audible and understandable by all drivers via their two-way radio system.</em></strong></p>
+<hr/></div>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note03"></a><strong><em>Description: The product shall operate using Windows XP.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: The client uses XP and does not wish to change to a later version.</em></strong></p>
+<p class="notepara"><strong><em>Fit Criterion: The product shall be approved as XP-compliant by the MS testing group.</em></strong></p>
+<hr/></div>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note04"></a><strong><em>Description: The product shall be a hand-held device.</em></strong></p>
+<p class="notepara"><strong><em>Rationale: The product is to be marketed to hikers and mountain climbers.</em></strong></p>
+<p class="notepara"><strong><em>Fit Criterion: The product shall weigh no more than 300 grams, it shall be no more than 15 &#215; 10 &#215; 2 centimeters, and there shall be no external power source.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec39">Considerations</h5>
+<p class="noindent">We want to define the boundaries within which we can solve the problem. Be careful when doing so, however, because anyone who has experience with or exposure to a piece of technology tends to see requirements in terms of that technology. This tendency leads people to impose solution constraints for the wrong reason, making it very easy for false constraints to creep into a specification. The solution constraints should be only those limits that are absolutely non-negotiable. In other words, no matter how you solve this problem, you must use this particular technology; any other solution would be unacceptable.</p>
+<h5 id="app01lev3sec40">Form</h5>
+<p class="noindent">Include the constraint requirements as a specific type of atomic requirement in your requirements spreadsheet or database. For attributes of an <a id="page_409"></a>atomic requirement, see the atomic requirements shell example at the beginning of this template. Also refer to the article on atomic requirements at <a href="http://www.volere.co.uk">www.volere.co.uk</a>.</p>
+<p class="indent">Another form for constraints can be diagrams of the systems architecture for the new/changed product (see <a href="part0024.xhtml#app01lev2sec17">Sections 3b</a> and <a href="part0024.xhtml#app01lev2sec18">3c</a>).</p>
+<h4 id="app01lev2sec17">3b. Implementation Environment of the Current System</h4>
+<h5 id="app01lev3sec41">Content</h5>
+<p class="noindent">This section describes the technological and physical environment in which the product is to be installed. It includes automated, mechanical, organizational, and other devices, along with the nonhuman adjacent systems.</p>
+<h5 id="app01lev3sec42">Motivation</h5>
+<p class="noindent">The goal is to describe the technological environment into which the product must fit. The environment places design constraints on the product. This part of the specification provides enough information about the environment for the designers to make the product successfully interact with its surrounding technology.</p>
+<p class="indent">The operational requirements are derived from this description.</p>
+<h5 id="app01lev3sec43">Examples</h5>
+<p class="noindent">Examples can be shown as a diagram, with some kind of icon to represent each separate device or person (processor). Add interfaces between the processors, and annotate them with their form and content.</p>
+<h5 id="app01lev3sec44">Considerations</h5>
+<p class="noindent">All component parts of the current system, regardless of their type, should be included in the description of the implementation environment.</p>
+<p class="indent">If the product is to affect, or be important to, the current organization, then include an organization chart.</p>
+<h5 id="app01lev3sec45">Form</h5>
+<p class="noindent">A diagram that represents each hardware and software component/subcomponent/device/building block that will be used to implement the product. The particular diagrams that you use will depend on your organization and your projects&#8217; ways of working. The important issue here is that the implementation environment is unambiguously understandable by the people who must make decisions about how the functional and non-functional requirements will be implemented. Types of UML diagrams commonly used include class, component, component structure, deployment, and package diagrams. Many other home-grown diagrams are possible as well.</p>
+<h4 id="app01lev2sec18"><a id="page_410"></a>3c. Partner or Collaborative Applications</h4>
+<h5 id="app01lev3sec46">Content</h5>
+<p class="noindent">This part of the specification describes applications that are not part of the product but with which the product will collaborate. They can be external applications, commercial packages, or preexisting in-house applications.</p>
+<h5 id="app01lev3sec47">Motivation</h5>
+<p class="noindent">The goal is to provide information about design constraints caused by using partner applications. By describing or modeling these partner applications, you discover and highlight potential problems of integration.</p>
+<h5 id="app01lev3sec48">Examples</h5>
+<p class="noindent">This section can be completed by including written descriptions, models, or references to other specifications. The descriptions must include a full specification of all interfaces that have an effect on the product.</p>
+<h5 id="app01lev3sec49">Considerations</h5>
+<p class="noindent">Examine the work context model to determine whether any of the adjacent systems should be treated as partner applications. It might also be necessary to examine some of the details of the work to discover relevant partner applications.</p>
+<h5 id="app01lev3sec50">Form</h5>
+<p class="noindent">A diagram or table that identifies all the interfaces between the product to be built and other adjacent systems. Bear in mind that the adjacent systems might be software, human, or hardware. Some adjacent systems are within your organization and hence potentially more easily understood and perhaps influenced. Other adjacent systems may reside outside your organization and might be difficult, if not impossible, to influence. A product scope diagram (see <a href="part0024.xhtml#app01lev2sec34">Section 8a</a> for an example) is often used to define interfaces with partner or collaborative applications.</p>
+<h4 id="app01lev2sec19">3d. Off-the-Shelf Software</h4>
+<h5 id="app01lev3sec51">Content</h5>
+<p class="noindent">This section describes commercial, open-source, or any other off-the-shelf (OTS) software that must be used to implement some of the requirements for the product. It could also apply to non-software OTS components such as hardware or any other commercial product that is intended to be part of the solution.</p>
+<h5 id="app01lev3sec52"><a id="page_411"></a>Motivation</h5>
+<p class="noindent">The goal is to identify and describe existing commercial, free, open-source, or other products to be incorporated into the eventual product. The characteristics, behavior, and interfaces of the package represent design constraints.</p>
+<h5 id="app01lev3sec53">Considerations</h5>
+<p class="noindent">When gathering requirements, you may discover requirements that conflict with the behavior and characteristics of the OTS software. Keep in mind that the use of OTS software was mandated before the full extent of the requirements became known. In light of your discoveries, you must consider whether the OTS product is a viable choice. If the use of the OTS software is not negotiable, then the conflicting requirements must be discarded.</p>
+<p class="indent">Note that your strategy for discovering requirements is affected by the decision to use OTS software. In this situation you investigate the work context in parallel with making comparisons with the capabilities of the OTS product. Depending on the comprehensibility of the OTS software, you might be able to discover the matches or mismatches without having to write each of the business requirements in atomic detail. The mismatches are the requirements that you will need to specify so that you can decide whether to satisfy them by either modifying the OTS software, satisfying the requirement in another way, or modifying the business requirements.</p>
+<p class="indent">Given the spate of lawsuits in the software arena, you should consider whether any legal implications might arise from your use of OTS. You can cover this issue in <a href="part0024.xhtml#app01lev1sec24">Section 17</a>, Legal Requirements.</p>
+<h5 id="app01lev3sec54">Form</h5>
+<p class="noindent">Models or written documentation that specifies the functional and non-functional requirements that can be implemented using this OTS software product. If the OTS product has a well-structured requirements specification and systems architecture model, then that model provides you with the basis for identifying which of your requirements can be satisfied by the product. If the product&#8217;s documentation is not traceable and well organized, then you will need to do more detailed work on your own requirements until you find a level at which you can map your requirements to the OTS product.</p>
+<p class="indent">Another form is one or more people who are experts in the OTS product and who can answer your questions so that you do not have to puzzle through cryptic or marketing-oriented documents.</p>
+<h4 id="app01lev2sec20"><a id="page_412"></a>3e. Anticipated Workplace Environment</h4>
+<h5 id="app01lev3sec55">Content</h5>
+<p class="noindent">This section describes the workplace in which the users are to work and use the product. It should describe any features of the workplace that could have an effect on the design of the product, and the social and cultural aspects of the workplace.</p>
+<h5 id="app01lev3sec56">Motivation</h5>
+<p class="noindent">To identify characteristics of the workplace so that the product is designed to compensate for any difficulties.</p>
+<h5 id="app01lev3sec57">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note05"></a><strong><em>The single office printer is a considerable distance from the user&#8217;s desk. This constraint suggests that printed output should be deemphasized.</em></strong></p>
+<p class="notepara"><strong><em>The workplace is noisy, so audible signals might not work.</em></strong></p>
+<p class="notepara"><strong><em>The workplace is outside, so the product must be weather resistant, have displays that are visible in sunlight, and allow for the effect of wind on any paper output.</em></strong></p>
+<p class="notepara"><strong><em>The product is to be used in a library; it must be extra-quiet.</em></strong></p>
+<p class="notepara"><strong><em>The product is a printer to be used by an environmentally conscious organization; it must work with recycled paper.</em></strong></p>
+<p class="notepara"><strong><em>The user will be standing up and working in positions where he must hold the product. This suggests a hand-held product, but only a careful study of the users&#8217; work and workplace will provide the necessary input to identifying the operational requirements.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec58">Considerations</h5>
+<p class="noindent">The physical work environment constrains the way that work is done. The product should overcome whatever difficulties exist; however, you might consider a redesign of the workplace as an alternative to having the product compensate for such challenges.</p>
+<h5 id="app01lev3sec59">Form</h5>
+<p class="indenthangingB">&#8226; A written description of the workplace</p>
+<p class="indenthangingB">&#8226; Rich pictures showing all the components in the workplace</p>
+<p class="indenthangingB">&#8226; Photographs of the workplace</p>
+<p class="indenthangingB">&#8226; Videos of the workplace</p>
+<h4 id="app01lev2sec21"><a id="page_413"></a>3f. Schedule Constraints</h4>
+<h5 id="app01lev3sec60">Content</h5>
+<p class="noindent">Any known deadlines, or windows of opportunity, should be stated here.</p>
+<h5 id="app01lev3sec61">Motivation</h5>
+<p class="noindent">The goal is to identify critical times and dates that have an effect on product requirements. If the deadline is short, then the requirements must be kept to whatever can be built within the time allowed.</p>
+<h5 id="app01lev3sec62">Examples</h5>
+<p class="indenthangingB">&#8226; To meet scheduled software releases.</p>
+<p class="indenthangingB">&#8226; Other parts of the business or other software products that are dependent on this product.</p>
+<p class="indenthangingB">&#8226; Windows of marketing opportunity.</p>
+<p class="indenthangingB">&#8226; Scheduled changes to the business that will use your product. For example, the organization may be starting up a new factory and your product is needed before production can commence.</p>
+<h5 id="app01lev3sec63">Considerations</h5>
+<p class="noindent">State deadline limitations by giving the date and describing why it is critical. Also, identify prior dates where parts of your product need to be available for testing.</p>
+<p class="indent">You should also ask questions about the implications of not meeting the deadline:</p>
+<p class="indenthangingB">&#8226; What happens if we don&#8217;t build the product by the end of the calendar year?</p>
+<p class="indenthangingB">&#8226; What is the financial impact of not having the product by the beginning of the Christmas buying season?</p>
+<p class="indenthangingB">&#8226; Which parts of the product are most critical for the Christmas buying season?</p>
+<h5 id="app01lev3sec64">Form</h5>
+<p class="noindent">A written statement giving the date of the deadline, the reason for the deadline, and the effect of not meeting the deadline.</p>
+<h4 id="app01lev2sec22"><a id="page_414"></a>3g. Budget Constraints</h4>
+<h5 id="app01lev3sec65">Content</h5>
+<p class="noindent">This section shows the budget for the project, expressed in money or available resources.</p>
+<h5 id="app01lev3sec66">Motivation</h5>
+<p class="noindent">The requirements must not exceed the budget. This limitation may constrain the number of requirements that can be included in the product.</p>
+<p class="indent">The intention of this question is to determine whether the product is really wanted.</p>
+<h5 id="app01lev3sec67">Considerations</h5>
+<p class="noindent">The intention is to restrict the wildest ambitions and to prevent the team from gathering requirements for an Airbus 380 when the budget can buy only a Cessna. Is it realistic to build a product within this budget? If the answer to this question is no, then either the client is not really committed to building the product or the client does not place enough value on the product. In either case, you should consider whether it is worthwhile continuing.</p>
+<h5 id="app01lev3sec68">Form</h5>
+<p class="noindent">A written statement giving the amount of the budget and the source of the funding.</p>
+<h4 id="app01lev2sec23">3h. Enterprise Constraints</h4>
+<h5 id="app01lev3sec69">Content</h5>
+<p class="noindent">This section contains requirements that are specific to the enterprise that is making the investment in your project.</p>
+<h5 id="app01lev3sec70">Motivation</h5>
+<p class="noindent">The goal is to understand requirements that sometimes appear irrelevant or irrational because they are not obviously relevant to the goals of the project.</p>
+<h5 id="app01lev3sec71">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note06"></a><strong><em>The product shall be installed using only American-made components.</em></strong></p>
+<p class="notepara"><strong><em>The product shall make all functionality available to the CEO.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec72"><a id="page_415"></a>Considerations</h5>
+<p class="noindent">Did you intend to develop the product on a Macintosh, when the office manager has laid down an edict that only Windows-based machines are permitted?</p>
+<p class="indent">Is a director also on the board of a company that manufactures products similar to the one that you intend to build?</p>
+<p class="indent">Whether you agree with these enterprise requirements has little bearing on the outcome. The reality is that the system has to comply with enterprise requirements even if you can find a better, more efficient, or more economical solution. A few probing questions here may save some heartache later.</p>
+<p class="indent">The enterprise requirements might be purely concerned with the politics inside your organization. In other situations, you may need to consider the politics inside your customers&#8217; organizations or the national politics of the country. Another way to think about the enterprise requirements is to view them as constraint requirements that have been defined by strategic decisions that are outside the obvious boundary of your project scope.</p>
+<h3 id="app01lev1sec10">4. Naming Conventions and Terminology</h3>
+<p class="noindent">It has been our experience that all projects have their own unique vocabulary usually containing a variety of acronyms and abbreviations. Failure to understand this project-specific nomenclature correctly inevitably leads to misunderstandings, hours of lost time, miscommunication between team members, and ultimately poor-quality specifications.</p>
+<h4 id="app01lev2sec24">4a. Definitions of All Terms, Including Acronyms, Used by Stakeholders Involved in the Project</h4>
+<h5 id="app01lev3sec73">Content</h5>
+<p class="noindent">A glossary containing the meanings of all names, acronyms, and abbreviations used by the stakeholders. Select names carefully to avoid giving a different, unintended meaning.</p>
+<p class="indent">If the work that you are studying already has a glossary of terms, then use it as your starting point. This glossary should be enlarged and refined as the analysis proceeds, but for the moment, it should introduce the terms that the stakeholders use and the meanings of those terms. This glossary reflects the terminology in current use within the work area. You might also get started by building on the standard names used within your industry.</p>
+<p class="indent">For each term, write a description. The appropriate stakeholders must agree on this description of the meaning of the term.</p>
+<p class="indent">We suggest that you add <em>all</em> acronyms and abbreviations. We often encounter situations where team members use acronyms, but admit they do not know the meanings of those acronyms. This section gives you a place to register your acronyms.</p>
+<h5 id="app01lev3sec74"><a id="page_416"></a>Motivation</h5>
+<p class="noindent">Names are very important. They invoke meanings that, if carefully defined, can save hours of explanations. Giving due attention to names early in the project helps to highlight misunderstandings.</p>
+<p class="indent">As the detailed work progresses, the glossary provides input to the more precisely specified business/work data model and data dictionary (see <a href="part0024.xhtml#app01lev1sec13">Section 7</a> of the template). As the analysis data dictionary evolves, many of the definitions from the glossary are expanded in the dictionary by adding their data composition.</p>
+<h5 id="app01lev3sec75">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note07"></a><strong><em>Truck: A vehicle used for spreading de-icing material on roads. &#8220;Truck&#8221; is not used to refer to goods-carrying vehicles.</em></strong></p>
+<p class="notepara"><strong><em>BIS: Business Intelligence Service. The department run by Steven Peters to supply business intelligence for the rest of the organization.</em></strong></p>
+<p class="notepara"><strong><em>Thermal Map: A region or other geographical area is surveyed to determine the temperature differences at various parts of the area. The resulting thermal map means the temperature at any part of the area can be determined by knowing the temperature at a reference point.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec76">Considerations</h5>
+<p class="noindent">Make use of existing references and existing data dictionaries. Obviously, it is best to avoid renaming existing items unless they are so ambiguous that they cause confusion.</p>
+<p class="indent">From the beginning of the project, emphasize the need to avoid homonyms and synonyms. Explain how they increase the cost of the project.</p>
+<h5 id="app01lev3sec77">Form</h5>
+<p class="noindent">An existing glossary of terms, a pointer to industry dictionaries, or a list of terms commonly used in the problem domain along with a sentence describing the meaning and purpose of each term.</p>
+<h3 id="app01lev1sec11">5. Relevant Facts and Assumptions</h3>
+<p class="noindent">Relevant facts are external factors that have an effect on the product but are not covered by other sections in the requirements template. They are not necessarily translated into requirements, although they could be. Relevant facts alert the developers to conditions and factors that have a bearing on the requirements.</p>
+<h4 id="app01lev2sec25"><a id="page_417"></a>5a. Relevant Facts</h4>
+<h5 id="app01lev3sec78">Content</h5>
+<p class="noindent">This section identifies factors that have an effect on the product, but are not mandated requirements constraints. Facts provide the reader of the specification with more background for understanding the business problem.</p>
+<h5 id="app01lev3sec79">Motivation</h5>
+<p class="noindent">Relevant facts provide background information to the specification readers, and might contribute to requirements. They will have an effect on the eventual design of the product.</p>
+<h5 id="app01lev3sec80">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note08"></a><strong><em>One ton of de-icing material will treat three miles of single-lane roadway.</em></strong></p>
+<p class="notepara"><strong><em>The existing application is 10,000 lines of C code.</em></strong></p>
+<hr/></div>
+<h4 id="app01lev2sec26">5b. Business Rules</h4>
+<h5 id="app01lev3sec81">Content</h5>
+<p class="noindent">These business rules might have an impact on the work/business/domain that is the source of the requirements. Relevant business rules will be the trigger for requirements.</p>
+<h5 id="app01lev3sec82">Motivation</h5>
+<p class="noindent">Business rules are mentioned at all stages of the requirements discovery process. It is often difficult to immediately ascertain whether a business rule is or is not relevant to the project that you are doing. This section provides a place to capture the business rules and, as understanding of the work increases, to revisit them and use them as triggers to discover relevant requirements.</p>
+<h5 id="app01lev3sec83">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note09"></a><strong><em>The maximum length of a truck driver&#8217;s shift is 8 hours.</em></strong></p>
+<p class="notepara"><strong><em>The engineers maintain the weather stations once a week.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec84">Form</h5>
+<p class="noindent">A written statement describing the business rule, the reason for the rule, the authority for the rule.</p>
+<p class="indent"><a id="page_418"></a>At the start of a new project, determine whether at least some relevant business rules have already been defined. If so, their existence sets you on the road to requirements reuse. When your project discovers a new or changed business rule, add it to the <em>business rule book</em> for your enterprise. The business rule book then becomes input to, and is updated by, every project.</p>
+<p class="indent">You might include business process models (many different forms exist) to illustrate how the business rule affects the organization.</p>
+<h4 id="app01lev2sec27">5c. Assumptions</h4>
+<h5 id="app01lev3sec85">Content</h5>
+<p class="noindent">This part of the specification lists the assumptions that the developers are making. These assumptions might be about the intended operational environment, but can be about anything that has an effect on the product. As part of managing expectations, assumptions also contain statements about what the product will <em>not</em> do.</p>
+<h5 id="app01lev3sec86">Motivation</h5>
+<p class="noindent">The intention is to make people declare the assumptions that they are making, as well as to make everyone on the project aware of assumptions that have already been made.</p>
+<h5 id="app01lev3sec87">Examples</h5>
+<p class="indenthangingB">&#8226; Assumptions about new laws or political decisions.</p>
+<p class="indenthangingB">&#8226; Assumptions about what your developers expect to be ready in time for them to use&#8212;for example, other parts of your products, the completion of other projects, software tools, or software components.</p>
+<p class="indenthangingB">&#8226; Assumptions about the technological environment in which the product will operate. These assumptions should highlight areas of expected compatibility.</p>
+<p class="indenthangingB">&#8226; The software components that will be available to the developers.</p>
+<p class="indenthangingB">&#8226; Other products being developed at the same time as this one.</p>
+<p class="indenthangingB">&#8226; The availability and capability of bought-in components.</p>
+<p class="indenthangingB">&#8226; Dependencies on computer systems or people external to this project</p>
+<p class="indenthangingB">&#8226; The requirements that will specifically <em>not</em> be carried out by the product.</p>
+<p class="indent">Some specific examples of assumptions from the IceBreaker project include the following:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note10"></a><a id="page_419"></a><strong><em>Roads that have been treated will not need treatment again for at least 2 hours.</em></strong></p>
+<p class="notepara"><strong><em>Road treatment stops at county boundaries.</em></strong></p>
+<p class="notepara"><strong><em>Road Engineering&#8217;s Apian system will be available for integration testing before November.</em></strong></p>
+<p class="notepara"><strong><em>The treatment trucks being built will be capable of operating at speeds up to 40 mph. They will have a material capacity of two tons.</em></strong></p>
+<p class="notepara"><strong><em>The Bureau&#8217;s forecasts will be transmitted according to Specification 1003-7 issued by its engineering department.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec88">Considerations</h5>
+<p class="noindent">We often make unconscious assumptions. It is necessary to talk to the members of the project team to discover any unconscious assumptions that they have made. Ask stakeholders (both technical and business related) questions such as these:</p>
+<p class="indenthangingB">&#8226; Which software tools are you expecting to be available?</p>
+<p class="indenthangingB">&#8226; Will there be any new software products?</p>
+<p class="indenthangingB">&#8226; Are you expecting to use a current product in a new way?</p>
+<p class="indenthangingB">&#8226; Are there any business changes you are assuming we will be able to deal with?</p>
+<p class="indent">It is important to state these assumptions upfront. You might also consider the likelihood that the assumption is correct and, where relevant, provide a list of alternatives if something that is assumed does not happen.</p>
+<p class="indent">The assumptions are intended to be transient. That is, they should all be cleared by the time the specification is released&#8212;the assumption should have become either a requirement or a constraint. For example, if the assumption relates to the capability of a product that is intended to be a partner product to yours, then the capability should have been proven satisfactory, and it becomes a constraint to use it. Conversely, if the bought-in product is not suitable, then it becomes a requirement for the project team to construct the needed capability.</p>
+<h5 id="app01lev3sec89">Form</h5>
+<p class="noindent">A written statement describing the assumption along with the effect on the project if the assumption is false. Depending on the complexity of the assumption, it might be necessary to include references to other documents or people.</p>
+<p class="indent">Understanding of assumptions can be explored and shared by using cause-and-effect diagrams such as Peter Senge&#8217;s dynamics models.</p>
+<h3 id="app01lev1sec12"><a id="page_420"></a>6. The Scope of the Work</h3>
+<p class="noindent">The scope of the work determines the boundaries of the business area to be studied and outlines how it fits into its environment. Once you understand the work and its constraints, you can establish the scope of the product (see <a href="part0024.xhtml#app01lev1sec14">Section 8</a> of the template).</p>
+<h4 id="app01lev2sec28">6a. The Current Situation</h4>
+<h5 id="app01lev3sec90">Content</h5>
+<p class="noindent">This part of the specification is an analysis of the existing business processes, including the manual and automated processes that might be replaced or changed by the new product. In terms of the Volere Brown Cow Model, you refer to this view as the &#8220;How-Now&#8221; view. Business analysts might already have performed this investigation as part of the business case analysis for the project. This is where it might be appropriate to build some business process models. The models include roles, individuals, departments, technology, and procedures. They illustrate the workflow and the dependencies between the components of the process.</p>
+<h5 id="app01lev3sec91">Motivation</h5>
+<p class="noindent">If your project intends to make changes to an existing manual or automated system, you need to understand the effect of the proposed changes. The study of the current situation provides the basis for understanding the effects of proposed changes and choosing the best alternatives. Business process modeling does not always lead to building software. Instead, some changes in procedures and the way roles are allocated might be the best way of making a necessary improvement.</p>
+<h5 id="app01lev3sec92">Form</h5>
+<p class="noindent">Many different notations are suitable for building business process models&#8212;for example, activity diagrams, business process diagrams, swim lane diagrams, and data flow diagrams.</p>
+<h4 id="app01lev2sec29">6b. The Context of the Work</h4>
+<h5 id="app01lev3sec93">Content</h5>
+<p class="noindent">The work context diagram identifies the boundaries of the work that you need to investigate to be able to build the product. Note that it includes more than the intended product. Unless you understand the work that the product will support, you have little chance of building a product that will fit cleanly into its environment.</p>
+<p class="indent"><a id="page_421"></a>The adjacent systems on the example context diagram (e.g., Weather Forecasting Service) indicate other subject-matter domains (i.e., systems, people, and organizations) that need to be understood. The interfaces between the adjacent systems and the work context indicate why we are interested in the adjacent system. In the case of Weather Forecasting Service, we are interested in the details of when, how, where, who, what, and why it produces the District Weather Forecasts information.</p>
+<h5 id="app01lev3sec94">Motivation</h5>
+<p class="noindent">The goal is to clearly define the boundary for the study of the work and hence the requirements effort. Without this definition, we have little chance of building a product that will fit seamlessly into its environment.</p>
+<div class="image"><img src="../Images/image00633.jpeg" alt="Image"/></div>
+<h5 id="app01lev3sec95"><a id="page_422"></a>Examples</h5>
+<p class="noindent">This work context model defines the connections between the part of the world that is under investigation and other people, organizations, hardware, and software (referred to as adjacent systems). The inputs and outputs represent the data and material that travel between the work and other parts of the world. The work context is the basis for partitioning the investigation and discovering the requirements.</p>
+<h5 id="app01lev3sec96">Considerations</h5>
+<p class="noindent">The names used on the context diagram should be consistent with the naming conventions (<a href="part0024.xhtml#app01lev1sec10">Section 4</a>) and should eventually be defined in the data dictionary (<a href="part0024.xhtml#app01lev1sec13">Section 7</a>). Without these definitions, the context model lacks the required rigor, and may be misunderstood. Relevant stakeholders must agree to the definitions of the interfaces shown on the context model.</p>
+<h5 id="app01lev3sec97">Form</h5>
+<p class="indenthangingB">&#8226; A diagram showing the inputs and outputs that flow between the work and the adjacent systems</p>
+<p class="noindent"><em>or</em></p>
+<p class="indenthangingB">&#8226; A table that identifies all the inputs and outputs that flow between the work and the adjacent systems</p>
+<p class="indent">The names of the inputs and outputs are eventually defined in the data dictionary (see <a href="part0024.xhtml#app01lev2sec33">Section 7b</a>).</p>
+<h4 id="app01lev2sec30">6c. Work Partitioning</h4>
+<h5 id="app01lev3sec98">Content</h5>
+<p class="noindent">This part of the specification lists all business events to which the work responds. Business events are happenings in the real world that affect the work. They may also occur because it is time for the work to do something&#8212;for example, produce weekly reports, remind nonpaying customers, check the status of a device, and so on. The response to each event is called a business use case (BUC); it represents a discrete functional partition of work.</p>
+<p class="indent">The event list includes the following elements:</p>
+<p class="indenthangingB">&#8226; Event name</p>
+<p class="indenthangingB">&#8226; Input or triggering data flow from adjacent systems (identical to the name on the context diagram)</p>
+<p class="indenthangingB">&#8226; Outputs to adjacent systems (identical to the names on the context diagram)</p>
+<p class="indenthangingB"><a id="page_423"></a>&#8226; Brief summary of the business use case (This is optional, but we have found it to be a very useful first step in defining the requirements for the business use case&#8212;you can think of it as a mini-scenario.)</p>
+<p class="indenthangingB">&#8226; Classes of business data relevant to this event (You won&#8217;t know this early in the study of the event; as you go into detail, you will start to understand the essential data and you can add it to the event list.)</p>
+<h5 id="app01lev3sec99">Motivation</h5>
+<p class="noindent">The goal is to identify logical chunks of the work that can be used as the basis for discovering detailed requirements. These business events also provide the subsystems that can be used as the basis for managing detailed analysis and design. Each business event has a business use case whose details can be studied independently. However, all BUCs connect to each other through the stored business data (see <a href="part0024.xhtml#app01lev1sec13">Section 7</a>).</p>
+<h5 id="app01lev3sec100">Example</h5>
+<div class="image"><img src="../Images/image00634.jpeg" alt="Image"/></div>
+<h5 id="app01lev3sec101"><a id="page_424"></a>Considerations</h5>
+<p class="noindent">Attempting to list the business events and create a one-sentence summary of each BUC is a way of testing the work context. This activity uncovers uncertainties and misunderstandings about the project and facilitates precise communications. When you perform an event analysis, it will usually prompt you to make some changes to your work context diagram.</p>
+<p class="indent">We suggest that you gather requirements for discrete sections of the work. Doing so requires you to partition the work, and we have found business events to be the most convenient, consistent, and natural way to break the work into manageable units and to be able to trace the details back to the scope of the work.</p>
+<h5 id="app01lev3sec102">Form</h5>
+<p class="noindent">Business event list/table containing the following information for each event: event number, event name, name of input, name of output(s), summary of the business event response. The names on the business event list must match the names on the work context model/table (see <a href="part0024.xhtml#app01lev2sec29">Section 6b</a>).</p>
+<h4 id="app01lev2sec31">6d. Specifying a Business Use Case</h4>
+<h5 id="app01lev3sec103">Content</h5>
+<p class="noindent">This part comprises a specification of the details of how a business use case (BUC) responds to a business event.</p>
+<h5 id="app01lev3sec104">Motivation</h5>
+<p class="noindent">The purpose is to understand the detailed business response that must be carried out when a business event takes place and to provide a basis for discovering the detailed requirements. The understanding of the BUC also provides a basis for discussing which parts of the BUC should be carried out by the product that will be built.</p>
+<h5 id="app01lev3sec105">Example</h5>
+<p class="noindent">In the sample specifications included with the download of this template, you will find examples of BUC scenarios.</p>
+<h5 id="app01lev3sec106"><a id="page_425"></a>Considerations</h5>
+<p class="noindent">Whatever approach you use to specify the details of a BUC, you should stay within the boundary of the input and output(s) for that business event. If you discover additional input or output data, then you need to change the input/output data both on the event list and on the work context diagram.</p>
+<h5 id="app01lev3sec107">Form</h5>
+<p class="noindent">A BUC can be specified using any combination of models that suits the analyst. The most commonly used approaches are activity diagrams, BUC scenarios, process flow diagrams, sequence diagrams, mind maps, and interview notes. The only caveat is that the inputs and outputs on your BUC must be precisely the same and hence traceable to the inputs and outputs on the corresponding business event.</p>
+<h3 id="app01lev1sec13">7. Business Data Model and Data Dictionary</h3>
+<h4 id="app01lev2sec32">7a. Data Model</h4>
+<h5 id="app01lev3sec108">Content</h5>
+<p class="noindent">This part consists of a specification of the essential subject matter, business objects, entities, and classes that are germane to the product. It might take the form of a first-cut class model, an entity relationship model, or any other kind of data model.</p>
+<h5 id="app01lev3sec109">Motivation</h5>
+<p class="noindent">The goal is to clarify the system&#8217;s subject matter, thereby triggering recognition of requirements not yet considered. To discover missing requirements, you can cross-check the data model and the events using a Create, Reference, Update, Delete (CRUD) table. The data model is a specification for all business data that is relevant to the scope of the work.</p>
+<h5 id="app01lev3sec110">Example</h5>
+<p class="noindent">This example is a model of the business system&#8217;s business subject matter using the Unified Modeling Language (UML) class model notation. It identifies all of the data that is created, referenced, updated, and deleted by processes within the scope of the work being studied. See <a href="part0024.xhtml#app01lev1sec12">Section 6</a> for more on the scope of the work.</p>
+<div class="image"><a id="page_426"></a><img src="../Images/image00635.jpeg" alt="Image"/></div>
+<p class="indent">In this model, each of the rectangles represents a class of business data. The attributes of that class are defined in the data dictionary. For example:</p>
+<p class="indent1">District = A geographical area defined by the council</p>
+<p class="indent1">District Name + District Size + District Coordinates</p>
+<p class="indent1">Similarly, each attribute is also defined in the dictionary:</p>
+<p class="indent1">District Name = The unique name used by the engineers to identify a district</p>
+<p class="indent">You can use any type of data or class model to capture this knowledge. The point is to capture the meaning of the business subject matter and the connections between the individual parts, and to show that you are consistent within your project. If you have an established company standard notation, use that, as it will help you to reuse knowledge between projects.</p>
+<p class="indent">For more examples of data models, look at the example specifications that are packaged with the download of this requirements template.</p>
+<h5 id="app01lev3sec111">Considerations</h5>
+<p class="noindent">Are there any data or object models for similar or overlapping systems that might serve as a useful starting point? Is there a domain model for the subject matter dealt with by this system?</p>
+<h5 id="app01lev3sec112">Form</h5>
+<p class="noindent">You can use many different types of data models to model the business data, although you are most likely to encounter the following models:</p>
+<p class="indenthangingB"><a id="page_427"></a>&#8226; UML class model</p>
+<p class="indenthangingB">&#8226; Entity relationship diagrams</p>
+<p class="indenthangingB">&#8226; A table showing the class name, associations between classes, and attributes for each class</p>
+<p class="indent">If your organization prefers a particular model, then you must use that one. Whichever type of model you use, note one important caveat: The data model that you build is a <em>business data model,</em> not a design for a database. Your model is concerned with identifying business classes by making a logical partitioning of all data within the work context and the necessary business relationships between those business classes. Your model is used as input to designing how the data will be implemented. The definitions of the attributes in each business class are found in the data dictionary (see <a href="part0024.xhtml#app01lev2sec33">Section 7b</a>).</p>
+<h4 id="app01lev2sec33">7b. Data Dictionary</h4>
+<p class="noindent">The glossary described earlier in <a href="part0024.xhtml#app01lev1sec10">Section 4</a> of the template serves as the starting point for establishing common understanding of terminology. As you begin to define the scope of the investigation, you define the data inputs and outputs in a formal data dictionary. The terms that you define in this dictionary, right down to elemental level, are the same terms that you use when defining detailed atomic requirements.</p>
+<h5 id="app01lev3sec113">Content</h5>
+<p class="noindent">The data dictionary specifies the content of the following items:</p>
+<p class="indenthangingB">&#8226; Classes in the data model</p>
+<p class="indenthangingB">&#8226; Attributes of the classes</p>
+<p class="indenthangingB">&#8226; Associations between the classes</p>
+<p class="indenthangingB">&#8226; Inputs and outputs for all models</p>
+<p class="indenthangingB">&#8226; Elements of data within the inputs and outputs</p>
+<p class="indent">When implementation decisions are made, the technical specifications for the interfaces should be added to the dictionary.</p>
+<h5 id="app01lev3sec114">Motivation</h5>
+<p class="noindent">The work context diagram provides an accurate definition of the scope of the work being studied, and the product scope diagram (see <a href="part0024.xhtml#app01lev2sec34">Sections 8a</a> and <a href="part0024.xhtml#app01lev2sec35">8b</a>) defines the boundary of the product to be built. These definitions can be completely accurate only if the information flows bordering the scope have their attributes defined.</p>
+<h5 id="app01lev3sec115"><a id="page_428"></a>Examples</h5>
+<p class="noindent">The following is a partial data dictionary for the road de-icing project we have been using as an example in this template. Note that this version of the dictionary is sorted alphabetically within the type.</p>
+<div class="image"><img src="../Images/image00636.jpeg" alt="Image"/></div>
+<div class="image"><img src="../Images/image00637.jpeg" alt="Image"/></div>
+<p class="indent"><a id="page_429"></a>When implementation decisions are eventually made, the format of the data is added to the dictionary by the designers/implementers.</p>
+<h5 id="app01lev3sec116">Considerations</h5>
+<p class="noindent">The dictionary provides a link between the requirements/business analysts and the designers/developers/implementers. The implementers add implementation details to the terms in the dictionary, defining how the data will be implemented. Moreover, they add terms that are present because of the chosen technology and that are independent of the business requirements.</p>
+<p class="indent">As you study the work, you will often discover that an entry that you have put in the Naming Conventions and Terminology (<a href="part0024.xhtml#app01lev1sec10">Section 4</a>) is actually a specific flow of data or an attribute data. When this happens you should transfer the entry to the data dictionary.</p>
+<h5 id="app01lev3sec117">Form</h5>
+<p class="noindent">The data dictionary may be maintained in a variety of forms, depending on the tools that you have at your disposal. The important issue is that you make it as easy as possible to cross-reference the use of terms in requirements, documents, and models with their definitions in the dictionary. Forms commonly used for maintaining the data dictionary include spreadsheets, databases, and automated requirements tools.</p>
+<h3 id="app01lev1sec14">8. The Scope of the Product</h3>
+<h4 id="app01lev2sec34">8a. Product Boundary</h4>
+<p class="noindent">A use case diagram identifies the boundaries between the users (actors) and the product. You arrive at the product boundary by inspecting each business use case (BUC) and determining, in conjunction with the appropriate stakeholders, which part of the business use case should be automated (or satisfied by some sort of product) and which part should be done by the user or some other product. This task must take into account the abilities of the users/actors (<a href="part0024.xhtml#app01lev1sec8">Section 2</a>), the constraints (<a href="part0024.xhtml#app01lev1sec9">Section 3</a>), the goals of the project (<a href="part0024.xhtml#app01lev1sec7">Section 1</a>), and your knowledge of both the work and the technology that can make the best contribution to the work.</p>
+<p class="indent">The example use case diagram shows the users/actors outside the product boundary (the rectangle). The product use cases (PUCs) are the ellipses inside the boundary. The numbers link each PUC back to the BUC from which it was derived (see <a href="part0024.xhtml#app01lev1sec13">Section 7</a>). The arrows denote usage. In this version of a PUC diagram, we put names on the arrows to make it more precise and traceable. Note that actors can be either automated or human.</p>
+<p class="indent">You derive the PUCs by deciding where the product boundary should be for each BUC. These decisions are based on your own and appropriate <a id="page_430"></a>stakeholders&#8217; knowledge of the work and the requirements constraints. Your internal design might, and probably will, mean that you will implement a PUC with several system use cases (SUCs).</p>
+<div class="image"><img src="../Images/image00638.jpeg" alt="Image"/></div>
+<p class="caption">The numbers on this PUC diagram correspond to the BUC numbers on the business event list (see <a href="part0024.xhtml#app01lev1sec13">Section 7</a>).</p>
+<h5 id="app01lev3sec118">Example</h5>
+<p class="noindent">You can see that the PUC diagram is an effective summary for a small number (fewer than 20 or so) of PUCs. If you have a larger number of PUCs, then a product scope diagram together with a PUC summary table (see <a href="part0024.xhtml#app01lev2sec35">Section 8b</a>) is a better approach.</p>
+<p class="indent">Following is an example of a product scope diagram for the Road De-icing project. The content of each interface on this type of diagram is defined in the data dictionary and can also be supported by a prototype or simulation of some kind. Some projects publish a separate document called the interface specification document. The content of that document would be the definitions of the interfaces on the product scope diagram, often supported by prototypes and models.</p>
+<div class="image"><a id="page_431"></a><img src="../Images/image00639.jpeg" alt="Image"/></div>
+<p class="caption">This product scope diagram summarizes the interfaces between the product and the actors/users.</p>
+<h5 id="app01lev3sec119">Form</h5>
+<p class="indenthangingB">&#8226; A product use case diagram</p>
+<p class="indenthangingB">&#8226; A product scope diagram supported by individual use case specification</p>
+<p class="indenthangingB">&#8226; Specifications and prototypes of the interfaces on the scope diagram</p>
+<h4 id="app01lev2sec35">8b. Product Use Case Table</h4>
+<p class="noindent">The product scope diagram is a useful summary of all interfaces between the product and other automated systems, organizations, and users. If there are a manageable number of PUCs&#8212;say, fewer than 20&#8212;then the PUC diagram is useful as a graphical way of summarizing the PUCs relevant to the product. In practice, we have found that a product use case table is more useful because it can handle larger numbers of PUCs and it precisely identifies the input and output data that defines the boundary of each PUC.</p>
+<div class="image"><a id="page_432"></a><img src="../Images/image00640.jpeg" alt="Image"/></div>
+<p class="caption">Product Use Case Summary Table</p>
+<h4 id="app01lev2sec36">8c. Individual Product Use Cases</h4>
+<p class="noindent">This part of the specification is where you define the details about the individual product use cases listed on your PUC table. You can include a scenario or model for each product use case on your list.</p>
+<h5 id="app01lev3sec120">Form</h5>
+<p class="indenthangingB">&#8226; A text scenario</p>
+<p class="indenthangingB">&#8226; A storyboard</p>
+<p class="indenthangingB">&#8226; A low-fidelity prototype</p>
+<p class="indenthangingB">&#8226; A high-fidelity prototype</p>
+<p class="indenthangingB">&#8226; A formal use case specification including exceptions and alternatives</p>
+<p class="indenthangingB">&#8226; A sequence diagram, activity diagram, data flow diagram, or any other type of model that is familiar to your project group</p>
+<h3 id="app01lev1sec15"><a id="page_433"></a>9. Functional and Data Requirements</h3>
+<h4 id="app01lev2sec37">9a. Functional Requirements</h4>
+<h5 id="app01lev3sec121">Content</h5>
+<p class="noindent">This section consists of a specification of each atomic functional requirement. As for all types of atomic requirements (functional, non-functional, constraint), you can use the requirements shell as a guide regarding which attributes should be specified. A full explanation of the atomic requirement and its attributes is included in this template&#8217;s introductory material.</p>
+<h5 id="app01lev3sec122">Motivation</h5>
+<p class="noindent">The intention is to specify the detailed functional requirements to be carried out by the product.</p>
+<h5 id="app01lev3sec123">Examples</h5>
+<div class="image"><img src="../Images/image00641.jpeg" alt="Image"/></div>
+<h5 id="app01lev3sec124"><a id="page_434"></a>Fit Criterion</h5>
+<p class="noindent">Each functional requirement should have a fit criterion or a test case. Whichever is used, it must be a benchmark that the tester uses to objectively determine whether the implemented product has met the requirement.</p>
+<h5 id="app01lev3sec125">Considerations</h5>
+<p class="noindent">If you have produced an event/use case list (see <a href="part0024.xhtml#app01lev2sec30">Sections 6c</a>, <a href="part0024.xhtml#app01lev2sec34">8a</a>, and <a href="part0024.xhtml#app01lev2sec35">8b</a>), then you can use it to help you trigger the functional requirements for each event/use case. If you have not produced such a list, give each functional requirement a unique number and, to help with traceability, partition these requirements into event/use case&#8211;related groups later in the development process.</p>
+<p class="indent">If you have not identified the product boundary and are not in a position to determine the product use cases (PUCs), you should write the functional and non-functional requirements for the business use cases (BUCs). This is an especially good strategy if you are writing business requirements and asking suppliers to tell you which of your business requirements can be satisfied by their product(s).</p>
+<h5 id="app01lev3sec126">Form</h5>
+<p class="noindent">The form that you use to capture and maintain your atomic requirements (functional, non-functional, and constraint) depends on the tools that you have available. Volere snow cards are often a useful aid to help you in discovering requirements but, due to the volume of requirements and the need to be able to make changes, some kind of automated form is the best way to manage and maintain your atomic requirements. Common forms for atomic requirements include the following:</p>
+<p class="indenthangingB">&#8226; A spreadsheet.</p>
+<p class="indenthangingB">&#8226; A database provided with whatever requirements tool(s) you have available. A wide variety of tools are available on the market; refer to <a href="http://www.volere.co.uk/tools">www.volere.co.uk/tools</a> for a list.</p>
+<p class="indenthangingB">&#8226; An intranet set up by you to maintain and make accessible the atomic requirements and their attributes.</p>
+<p class="indenthangingB">&#8226; A custom-built database.</p>
+<p class="indent">Whatever form you use to record and maintain your requirements, it is important to be consistent with your numbering and terminology so that you can check for completeness and respond to change.</p>
+<h3 id="app01lev1sec16"><a id="page_435"></a>Non-functional Requirements</h3>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec17">Sections 10</a>&#8211;<a href="part0024.xhtml#app01lev1sec24">17</a> describe the non-functional requirements. The form of these requirements is the same as for the functional requirements as described previously.</p>
+<h3 id="app01lev1sec17">10. Look and Feel Requirements</h3>
+<h4 id="app01lev2sec38">10a. Appearance Requirements</h4>
+<h5 id="app01lev3sec127">Content</h5>
+<p class="noindent">The section contains requirements relating to the spirit of the product. Your client may have made particular demands for the product, such as corporate branding, colors to be used, and so on. This section captures the requirements for the appearance. Do not attempt to design it until the appearance requirements are known.</p>
+<h5 id="app01lev3sec128">Motivation</h5>
+<p class="noindent">The intention is to ensure that the appearance of the product conforms to the organization&#8217;s expectations.</p>
+<h5 id="app01lev3sec129">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note11"></a><strong><em>The product shall be attractive to a teenage audience.</em></strong></p>
+<p class="notepara"><strong><em>The product shall comply with corporate branding standards.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec130">Fit Criterion</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note12"></a><strong><em>A sampling of representative teenagers shall, without prompting or enticement, start using the product within four minutes of their first encounter with it.</em></strong></p>
+<p class="notepara"><strong><em>The office of branding shall certify that the product complies with the current standards.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec131">Considerations</h5>
+<p class="noindent">Even if you are using prototypes, it is important to understand the requirements for the appearance. The prototype is used to help elicit requirements; it should not be envisioned as a substitute for the requirements.</p>
+<h4 id="app01lev2sec39"><a id="page_436"></a>10b. Style Requirements</h4>
+<h5 id="app01lev3sec132">Content</h5>
+<p class="noindent">This part identifies requirements that specify the mood, style, or feeling of the product, which influences the way a potential customer will see the product. Also, it specifies the stakeholders&#8217; intentions for the amount of interaction the user is to have with the product.</p>
+<p class="indent">In this section, you would also describe the appearance of the package, if this is to be a manufactured product. The package may have some requirements as to its size, style, and consistency with other packages put out by your organization. Keep in mind, if applicable, the European laws on packaging, which require that the package not be significantly larger than the product it encloses.</p>
+<p class="indent">The style requirements that you record here will guide the designers to create a product as envisioned by your client.</p>
+<h5 id="app01lev3sec133">Motivation</h5>
+<p class="noindent">Given the state of today&#8217;s market and people&#8217;s expectations, we cannot afford to build products that have the wrong style. Once the functional requirements are satisfied, it is often the appearance and style of products that determine whether they are successful. Your task in this section is to determine precisely how the product shall appear to its intended consumer.</p>
+<h5 id="app01lev3sec134">Example</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note13"></a><strong><em>The product shall appear authoritative.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec135">Fit Criterion</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note14"></a><strong><em>After their first encounter with the product, 70 percent of representative potential customers shall agree they feel they can trust the product.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec136">Considerations</h5>
+<p class="noindent">The look and feel requirements specify your client&#8217;s vision of the product&#8217;s appearance. The requirements may at first seem to be rather vague (e.g., &#8220;conservative and professional appearance&#8221;), but these will be quantified by their fit criteria. The fit criteria give you the opportunity to extract from your client precisely what is meant, and give the designer precise instructions on what he is to accomplish.</p>
+<h3 id="app01lev1sec18"><a id="page_437"></a>11. Usability and Humanity Requirements</h3>
+<p class="noindent">This section is concerned with requirements that make the product usable and ergonomically acceptable to its hands-on users.</p>
+<h4 id="app01lev2sec40">11a. Ease of Use Requirements</h4>
+<h5 id="app01lev3sec137">Content</h5>
+<p class="noindent">This section describes your client&#8217;s aspirations for how easy it is for the intended users of the product to operate it. The product&#8217;s usability is derived from the abilities of the expected users of the product and the complexity of its functionality.</p>
+<p class="indent">The usability requirements should cover properties such as these:</p>
+<p class="indenthangingB">&#8226; Efficiency of use: How quickly or accurately the user can use the product.</p>
+<p class="indenthangingB">&#8226; Ease of remembering: How much the casual user is expected to remember about using the product.</p>
+<p class="indenthangingB">&#8226; Error rates: For some products it is crucial that the user commits very few, or no, errors.</p>
+<p class="indenthangingB">&#8226; Overall satisfaction in using the product: This is especially important for commercial, interactive products that face a great deal of competition. Websites are a good example.</p>
+<p class="indenthangingB">&#8226; Feedback: How much feedback the user needs to feel confident that the product is actually accurately doing what the user expects. The necessary degree of feedback will be higher for some products (e.g., safety-critical products) than for others.</p>
+<h5 id="app01lev3sec138">Motivation</h5>
+<p class="noindent">The intention is to guide the product&#8217;s designers toward building a product that meets the expectations of its eventual users.</p>
+<h5 id="app01lev3sec139">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note15"></a><strong><em>The product shall be easy for 11-year-old children to use.</em></strong></p>
+<p class="notepara"><strong><em>The product shall help the user to avoid making mistakes.</em></strong></p>
+<p class="notepara"><strong><em>The product shall make the users want to use it.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be used by people with no training, and possibly no understanding of English.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec140"><a id="page_438"></a>Fit Criterion</h5>
+<p class="noindent">These examples may seem simplistic, but they do express the intention of the client. To completely specify what is meant by the requirement, you must add a measurement against which it can be tested&#8212;that is, a fit criterion. Here are the fit criteria for the preceding examples:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note16"></a><strong><em>Eighty percent of a test panel of 11-year-old children shall be able to successfully complete [list of tasks] within [specified time].</em></strong></p>
+<p class="notepara"><strong><em>One month&#8217;s use of the product shall result in a total error rate of less than 1 percent.</em></strong></p>
+<p class="notepara"><strong><em>Seventy-five percent of the intended users are regularly using the product after a three-week familiarization period.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec141">Considerations</h5>
+<p class="noindent">Refer to <a href="part0024.xhtml#app01lev1sec9">Section 3</a>, Users of the Product, to ensure that you have considered the usability requirements from the perspective of all the different types of users.</p>
+<p class="indent">It may be necessary to have special consulting sessions with your users and your client to determine whether any special usability considerations must be built into the product.</p>
+<p class="indent">You could also consider consulting a usability laboratory experienced in testing the usability of products that have a project situation (<a href="part0024.xhtml#app01lev1sec7">Sections 1</a>&#8211;<a href="part0024.xhtml#app01lev1sec13">7</a> of this template) similar to yours.</p>
+<h4 id="app01lev2sec41">11b. Personalization and Internationalization Requirements</h4>
+<h5 id="app01lev3sec142">Content</h5>
+<p class="noindent">This section describes the way in which the product can be altered or configured to take into account the user&#8217;s personal preferences or choice of language.</p>
+<p class="indent">The personalization requirements should cover issues such as the following:</p>
+<p class="indenthangingB">&#8226; Languages, spelling preferences, and language idioms</p>
+<p class="indenthangingB">&#8226; Currencies, including the symbols and decimal conventions</p>
+<p class="indenthangingB">&#8226; Personal configuration options</p>
+<h5 id="app01lev3sec143">Motivation</h5>
+<p class="noindent">The goal is to ensure that the product&#8217;s users do not have to struggle with, or meekly accept, the builder&#8217;s cultural conventions.</p>
+<h5 id="app01lev3sec144"><a id="page_439"></a>Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note17"></a><strong><em>The product shall retain the buyer&#8217;s buying preferences.</em></strong></p>
+<p class="notepara"><strong><em>The product shall allow the user to select a chosen language.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec145">Considerations</h5>
+<p class="noindent">Consider the country and culture of the potential customers and users of your product. Any out-of-country users will welcome the opportunity to convert the product&#8217;s display to their home spelling and expressions.</p>
+<p class="indent">By allowing users to customize the way in which they use the product, you give them the opportunity to work more closely with your organization as well as enjoy their own personal user experience.</p>
+<p class="indent">You might also consider the configurability of the product. Configurability allows different users to have different functional variations of the product.</p>
+<h4 id="app01lev2sec42">11c. Learning Requirements</h4>
+<h5 id="app01lev3sec146">Content</h5>
+<p class="noindent">These requirements specify how easy it should be to learn to use the product. The learning curve ranges from zero time for products intended for placement in the public domain (e.g., a parking meter or a website) to a considerable amount of time for complex, highly technical products. (We know of one product where it was necessary for graduate engineers to spend 18 months in a training program before being qualified to use the product.)</p>
+<h5 id="app01lev3sec147">Motivation</h5>
+<p class="noindent">The goal is to quantify the amount of time that your client feels is allowable before a user can successfully use the product. This requirement guides designers to understand how users will learn the product. For example, designers may build elaborate interactive help facilities into the product, or the product may be packaged with a tutorial. Alternatively, the product may have to be constructed so that all of its functionality is apparent upon first encountering it.</p>
+<h5 id="app01lev3sec148">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note18"></a><strong><em>The product shall be easy for an engineer to learn.</em></strong></p>
+<p class="notepara"><strong><em>A clerk shall be able to be productive within a short time.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be able to be used by members of the public who will receive no training before using it.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be used by engineers who will attend five weeks of training before using the product.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec149"><a id="page_440"></a>Fit Criterion</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note19"></a><strong><em>An engineer shall produce a [specified result] within [specified time] of beginning to use the product, without needing to use the manual.</em></strong></p>
+<p class="notepara"><strong><em>After receiving [number of hours] training, a clerk shall be able to produce [quantity of specified outputs] per [unit of time].</em></strong></p>
+<p class="notepara"><strong><em>[Agreed percentage] of a test panel shall successfully complete [specified task] within [specified time limit].</em></strong></p>
+<p class="notepara"><strong><em>The engineers shall achieve [agreed percentage] pass rate from the final examination of the training.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec150">Considerations</h5>
+<p class="noindent">Refer to <a href="part0024.xhtml#app01lev2sec11">Section 2d</a>, Hands-on Users of the Product, to ensure that you have considered the ease of learning requirements from the perspective of all the different types of users.</p>
+<h4 id="app01lev2sec43">11d. Understandability and Politeness Requirements</h4>
+<p class="noindent">This section is concerned with discovering requirements related to concepts and metaphors that are familiar to the intended end users.</p>
+<h5 id="app01lev3sec151">Content</h5>
+<p class="noindent">This section specifies the requirement for the product to be understood by its users. While &#8220;usability&#8221; refers to ease of use, efficiency, and similar characteristics, &#8220;understandability&#8221; determines whether the users instinctively know what the product will do for them and how it fits into their view of the world. You can think of understandability as the product being polite to its users and not expecting them to know or learn things that have nothing to do with their business problem. Another aspect of politeness is that the product should not expect the user to input any information to which the product already has access.</p>
+<h5 id="app01lev3sec152">Motivation</h5>
+<p class="noindent">The intention is to avoid forcing users to learn terms and concepts that are part of the product&#8217;s internal construction and are not relevant to the users&#8217; world. Another goal is to make the product more comprehensible and, therefore, more likely to be adopted by its intended users.</p>
+<h5 id="app01lev3sec153">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note20"></a><strong><em>The product shall use symbols and words that are naturally understandable by the user community.</em></strong></p>
+<p class="notepara"><strong><em>The product shall hide the details of its construction from the user.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec154"><a id="page_441"></a>Considerations</h5>
+<p class="noindent">Refer to <a href="part0024.xhtml#app01lev2sec11">Section 2d</a>, Hands-on Users of the Product, and consider the world from the point of view of each of the different types of users.</p>
+<h4 id="app01lev2sec44">11e. Accessibility Requirements</h4>
+<h5 id="app01lev3sec155">Content</h5>
+<p class="noindent">These requirements specify how easy it should be for people with common disabilities to access the product. These disabilities might be related to physical disability or visual, hearing, cognitive, or other abilities.</p>
+<h5 id="app01lev3sec156">Motivation</h5>
+<p class="noindent">In many countries it is required that some products be made available to the disabled. In any event, it is self-defeating to exclude this sizable community of potential customers.</p>
+<h5 id="app01lev3sec157">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note21"></a><strong><em>The product shall be usable by partially sighted users.</em></strong></p>
+<p class="notepara"><strong><em>The product shall conform to the Americans with Disabilities Act.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec158">Considerations</h5>
+<p class="noindent">Some users have disabilities other than the commonly described ones. In addition, some partial disabilities are fairly common. A simple, and not very consequential, example is that approximately 20 percent of males are red-green color-blind.</p>
+<h3 id="app01lev1sec19">12. Performance Requirements</h3>
+<h4 id="app01lev2sec45">12a. Speed and Latency Requirements</h4>
+<h5 id="app01lev3sec159">Content</h5>
+<p class="noindent">This section specifies the amount of time available for the product to complete specified tasks. Such requirements often refer to response times, but they can also refer to the product&#8217;s ability to operate at a speed suitable for the intended environment.</p>
+<h5 id="app01lev3sec160">Motivation</h5>
+<p class="noindent">Some products&#8212;usually real-time products&#8212;must be able to perform some of their functionality within a given time slot. Failure to do so may mean catastrophic failure (e.g., a ground-sensing radar in an airplane fails to detect <a id="page_442"></a>an upcoming mountain) or the product will not cope with the required volume of use (e.g., an automated ticket-selling machine).</p>
+<h5 id="app01lev3sec161">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note22"></a><strong><em>Any interface between a user and the automated system shall have a maximum response time of 2 seconds.</em></strong></p>
+<p class="notepara"><strong><em>The response shall be fast enough to avoid interrupting the user&#8217;s flow of thought.</em></strong></p>
+<p class="notepara"><strong><em>The product shall poll the sensor every 10 seconds.</em></strong></p>
+<p class="notepara"><strong><em>The product shall download the new status parameters within 5 minutes of a change.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec162">Fit Criterion</h5>
+<p class="noindent">Fit criteria are needed when the description of the requirement is not quantified. However, we find that most performance requirements are stated in quantified terms. The exception is the second requirement shown above, for which the suggested fit criterion is this:</p>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note23"></a><strong><em>The product shall respond in less than 1 second for 90 percent of the interrogations. No response shall take longer than 2.5 seconds.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec163">Considerations</h5>
+<p class="noindent">The importance of different types of speed requirements varies widely. If you are working on a missile guidance system, then speed is extremely important. By contrast, an inventory control report that is run once every six months has no need for a lightning-fast response time.</p>
+<p class="indent">Customize this section of the template to give examples of the speed requirements that are important within your environment.</p>
+<h4 id="app01lev2sec46">12b. Safety-Critical Requirements</h4>
+<h5 id="app01lev3sec164">Content</h5>
+<p class="noindent">This part of the specification quantifies the perceived risk of damage to people, property, and environment. Different countries have different standards, so the fit criteria must specify precisely which standards the product must meet.</p>
+<h5 id="app01lev3sec165">Motivation</h5>
+<p class="noindent">The intention is to understand and highlight the damage that could potentially occur when using the product within the expected operational environment.</p>
+<h5 id="app01lev3sec166"><a id="page_443"></a>Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note24"></a><strong><em>The product shall not emit noxious gases that damage people&#8217;s health.</em></strong></p>
+<p class="notepara"><strong><em>The heat exchanger shall be shielded from human contact.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec167">Fit Criterion</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note25"></a><strong><em>The product shall be certified to comply with the Health Department&#8217;s standard E110-98. It is to be certified by qualified testing engineers.</em></strong></p>
+<p class="notepara"><strong><em>No member of a test panel of [specified size] shall be able to touch the heat exchanger. The heat exchanger must also comply with safety standard [specify which one].</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec168">Considerations</h5>
+<p class="noindent">The example requirements given here apply to some, but not all, products. It is not possible to give examples of every variation of safety-critical requirements. To make the template work in your environment, you should customize it by adding examples that are specific to your industry and type of product.</p>
+<p class="indent">Also, be aware that different countries have different safety standards and laws relating to safety. If you plan to sell your product internationally, you must be aware of these laws. A colleague has suggested that for electrical products, if you follow the German standards, the largest number of countries will be supported.</p>
+<p class="indent">If you are building safety-critical systems, then the relevant safety-critical standards are already well specified. You will likely have safety experts on your staff; they are the best source of the relevant safety-critical requirements for your type of product. They will almost certainly have copious information that you can use in this part of the template.</p>
+<p class="indent">Consult your legal department. Members of this department will be aware of the kinds of lawsuits that have resulted from product safety failure. This is probably the best starting place for generating relevant safety requirements.</p>
+<h4 id="app01lev2sec47">12c. Precision or Accuracy Requirements</h4>
+<h5 id="app01lev3sec169">Content</h5>
+<p class="noindent">This section of the specification quantifies the desired accuracy of the results produced by the product.</p>
+<h5 id="app01lev3sec170">Motivation</h5>
+<p class="noindent">The goal is to set the client&#8217;s and users&#8217; expectations for the precision of the product.</p>
+<h5 id="app01lev3sec171"><a id="page_444"></a>Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note26"></a><strong><em>All monetary amounts shall be accurate to two decimal places.</em></strong></p>
+<p class="notepara"><strong><em>Accuracy of road temperature readings shall be within &#177;2&#176;C.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec172">Considerations</h5>
+<p class="noindent">If you have done any detailed work on definitions, then some precision requirements might be adequately defined by definitions in the dictionary in <a href="part0024.xhtml#app01lev1sec13">Section 7</a>.</p>
+<p class="indent">You might consider which units the product is intended to use. Readers will recall the spacecraft that crashed on Mars when coordinates were sent as metric data rather than as imperial data.</p>
+<p class="indent">The product might also need to keep accurate time, be synchronized with a time server, or work in UTC.</p>
+<p class="indent">Also, be aware that some currencies have no decimal places, such as the Japanese yen.</p>
+<h4 id="app01lev2sec48">12d. Reliability and Availability Requirements</h4>
+<h5 id="app01lev3sec173">Content</h5>
+<p class="noindent">This section quantifies the necessary reliability of the product. The reliability is usually expressed as the allowable time between failures, or the total allowable failure rate.</p>
+<p class="indent">This section also quantifies the expected availability of the product.</p>
+<h5 id="app01lev3sec174">Motivation</h5>
+<p class="noindent">It is critical for some products not to fail too often. This section allows you to explore the possibility of failure and to specify realistic levels of service. It also gives you the opportunity to set the client&#8217;s and users&#8217; expectations about the amount of time that the product will be available for use.</p>
+<h5 id="app01lev3sec175">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note27"></a><strong><em>The product shall be available for use 24 hours per day, 365 days per year.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be available for use between the hours of 8:00 a.m. and 5:30 p.m.</em></strong></p>
+<p class="notepara"><strong><em>The escalator shall run from 6 a.m. until 10 p.m. or until the last flight arrives.</em></strong></p>
+<p class="notepara"><strong><em>The product shall achieve 99 percent uptime.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec176"><a id="page_445"></a>Considerations</h5>
+<p class="noindent">Consider carefully whether the real requirement for your product is that it is available for use or that it does not fail at any time.</p>
+<p class="indent">Consider also the cost of reliability and availability, and determine whether the requirement is justified for your product on those bases.</p>
+<h4 id="app01lev2sec49">12e. Robustness or Fault-Tolerance Requirements</h4>
+<h5 id="app01lev3sec177">Content</h5>
+<p class="noindent">Robustness specifies the ability of the product to continue to function under abnormal circumstances.</p>
+<h5 id="app01lev3sec178">Motivation</h5>
+<p class="noindent">The goal is to ensure that the product is able to provide some or all of its services after or during some abnormal happening in its environment.</p>
+<h5 id="app01lev3sec179">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note28"></a><strong><em>The product shall continue to operate in local mode whenever it loses its link to the central server.</em></strong></p>
+<p class="notepara"><strong><em>The product shall provide 10 minutes of emergency operation should it become disconnected from the electricity source.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec180">Considerations</h5>
+<p class="noindent">Abnormal happenings can almost be considered normal. Today&#8217;s products are so large and complex that there is a good chance that at any given time, one component will not be functioning correctly. Robustness requirements are intended to prevent total failure of the product.</p>
+<p class="indent">You could also consider disaster recovery in this section. Such a plan describes the ability of the product to reestablish acceptable performance after faults or abnormal happenings.</p>
+<h4 id="app01lev2sec50">12f. Capacity Requirements</h4>
+<h5 id="app01lev3sec181">Content</h5>
+<p class="noindent">This section specifies the volumes of data that the product must be able to deal with and the amount of data stored by the product.</p>
+<h5 id="app01lev3sec182">Motivation</h5>
+<p class="noindent">The intention is to ensure that the product is capable of processing the expected volumes.</p>
+<h5 id="app01lev3sec183"><a id="page_446"></a>Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note29"></a><strong><em>The product shall cater to 300 simultaneous users within the period from 9:00 a.m. to 11:00 a.m. Maximum loading at other periods will be 150 simultaneous users.</em></strong></p>
+<p class="notepara"><strong><em>During a launch period, the product shall cater to a maximum of 20 people who are in the inner chamber.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec184">Fit Criterion</h5>
+<p class="noindent">In this case, the requirement description is quantified and, therefore, can be tested.</p>
+<h4 id="app01lev2sec51">12g. Scalability or Extensibility Requirements</h4>
+<h5 id="app01lev3sec185">Content</h5>
+<p class="noindent">This part specifies the expected increases in size that the product must be able to handle. As a business grows (or is expected to grow), software products must increase their capacities to cope with the new volumes.</p>
+<h5 id="app01lev3sec186">Motivation</h5>
+<p class="noindent">The intention is to ensure that the designers allow capacity for future growth.</p>
+<h5 id="app01lev3sec187">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note30"></a><strong><em>The product shall be capable of processing the existing 100,000 customers. This number is expected to grow to 500,000 customers within three years.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be able to process 50,000 transactions per hour within two years of its launch.</em></strong></p>
+<hr/></div>
+<h4 id="app01lev2sec52">12h. Longevity Requirements</h4>
+<h5 id="app01lev3sec188">Content</h5>
+<p class="noindent">This section specifies the expected lifetime of the product.</p>
+<h5 id="app01lev3sec189">Motivation</h5>
+<p class="noindent">The intention is to ensure that the product is built based on an understanding of the expected return on investment.</p>
+<h5 id="app01lev3sec190">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note31"></a><strong><em>The product shall be expected to operate within the defined maximum maintenance budget for a minimum of five years.</em></strong></p>
+<hr/></div>
+<h3 id="app01lev1sec20"><a id="page_447"></a>13. Operational and Environmental Requirements</h3>
+<h4 id="app01lev2sec53">13a. Expected Physical Environment</h4>
+<h5 id="app01lev3sec191">Content</h5>
+<p class="noindent">This section specifies the physical environment in which the product will operate.</p>
+<h5 id="app01lev3sec192">Motivation</h5>
+<p class="noindent">The intention is to highlight conditions that might need special requirements, preparations, or training. These requirements ensure that the product is fit to be used in its intended environment.</p>
+<h5 id="app01lev3sec193">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note32"></a><strong><em>The product shall be used by a worker, standing up, outside in cold, rainy conditions.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be used in noisy conditions with a lot of dust.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be able to fit in a pocket or purse.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be usable in dim light.</em></strong></p>
+<p class="notepara"><strong><em>The product shall not be louder than the existing noise level in the environment.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec194">Considerations</h5>
+<p class="noindent">Consider the work environment: Will the product operate in some unusual environment? Does this lead to special requirements? Also see <a href="part0024.xhtml#app01lev1sec18">Section 11</a>, Usability and Humanity Requirements.</p>
+<h4 id="app01lev2sec54">13b. Requirements for Interfacing with Adjacent Systems</h4>
+<h5 id="app01lev3sec195">Content</h5>
+<p class="noindent">This section describes the requirements to interface with partner applications and/or devices that the product needs to operate successfully.</p>
+<h5 id="app01lev3sec196">Motivation</h5>
+<p class="noindent">Requirements for the interfaces to other applications often remain undiscovered until implementation time. You can avoid a high degree of rework by discovering these requirements early.</p>
+<h5 id="app01lev3sec197"><a id="page_448"></a>Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note33"></a><strong><em>The products shall work on the last four releases of the five most popular browsers.</em></strong></p>
+<p class="notepara"><strong><em>The new version of the spreadsheet must be able to access data from the previous two versions.</em></strong></p>
+<p class="notepara"><strong><em>The product must interface with the applications that run on the remote weather stations.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec198">Fit Criterion</h5>
+<p class="noindent">For each inter-application interface, specify the following elements:</p>
+<p class="indenthangingB">&#8226; The data content</p>
+<p class="indenthangingB">&#8226; The physical material content</p>
+<p class="indenthangingB">&#8226; The medium that carries the interface</p>
+<p class="indenthangingB">&#8226; The frequency</p>
+<p class="indenthangingB">&#8226; The volume</p>
+<p class="indenthangingB">&#8226; The trigger</p>
+<p class="indenthangingB">&#8226; The standards/protocols that apply to the interface</p>
+<h4 id="app01lev2sec55">13c. Productization Requirements</h4>
+<h5 id="app01lev3sec199">Content</h5>
+<p class="noindent">This section specifies any requirements that are necessary to make the product into a distributable or saleable item. It is also appropriate to describe here the operations needed to install a software product successfully.</p>
+<h5 id="app01lev3sec200">Motivation</h5>
+<p class="noindent">The goal is to ensure that if work must be done to get the product out the door, then that work becomes part of the requirements. Also, this section is intended to quantify the client&#8217;s and users&#8217; expectations about the amount of time, money, and resources they will need to allocate to install the product.</p>
+<h5 id="app01lev3sec201">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note34"></a><strong><em>The product shall be downloadable.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be able to be installed by an untrained user without recourse to separately printed instructions.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be of a size such that it can fit on one DVD.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec202"><a id="page_449"></a>Considerations</h5>
+<p class="noindent">Some products have special needs to turn them into a saleable or usable product. You might consider that the product has to be protected such that only paid-up customers can access it.</p>
+<p class="indent">Ask questions of your marketing department to discover unstated assumptions that have been made about the specified environment and the customers&#8217; expectations of how long installation will take and how much it will cost.</p>
+<p class="indent">Most commercial products have needs in this area.</p>
+<h4 id="app01lev2sec56">13d. Release Requirements</h4>
+<h5 id="app01lev3sec203">Content</h5>
+<p class="noindent">This section specifies the intended release cycle for the product and the form that the release shall take.</p>
+<h5 id="app01lev3sec204">Motivation</h5>
+<p class="noindent">The goal is to make everyone aware of how often you intend to produce new releases of the product.</p>
+<h5 id="app01lev3sec205">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note35"></a><strong><em>The maintenance releases will be offered to end users once a year.</em></strong></p>
+<p class="notepara"><strong><em>Each release shall not cause previous features to fail.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec206">Fit Criterion</h5>
+<p class="noindent">The fit criterion describes the type of maintenance as well as the amount of effort budgeted for it.</p>
+<h5 id="app01lev3sec207">Considerations</h5>
+<p class="noindent">Do you have any existing contractual commitments or maintenance agreements that might be affected by the new product?</p>
+<h3 id="app01lev1sec21">14. Maintainability and Support Requirements</h3>
+<h4 id="app01lev2sec57">14a. Maintenance Requirements</h4>
+<h5 id="app01lev3sec208">Content</h5>
+<p class="noindent">This section quantifies the time necessary to make specified changes to the product.</p>
+<h5 id="app01lev3sec209"><a id="page_450"></a>Motivation</h5>
+<p class="noindent">The intention is to make everyone aware of the maintenance needs of the product.</p>
+<h5 id="app01lev3sec210">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note36"></a><strong><em>New BI reports must be available within one working week of the date when the requirements are agreed upon.</em></strong></p>
+<p class="notepara"><strong><em>A new weather station must be able to be added to the system overnight.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec211">Considerations</h5>
+<p class="noindent">Sometimes there may be special requirements for maintainability, such as that the product must be able to be maintained by its end users or by developers who are not the original developers. These requirements have an effect on the way that the product is developed. In addition, there may be requirements for documentation or training.</p>
+<p class="indent">You might also consider writing testability requirements in this section.</p>
+<h4 id="app01lev2sec58">14b. Supportability Requirements</h4>
+<h5 id="app01lev3sec212">Content</h5>
+<p class="noindent">This section specifies the level of support that the product requires. Support is often provided via a help desk. If people will provide support for the product, that service is considered part of the product: Are there any requirements for that support? You might also build support into the product itself, in which case this section is the place to write those requirements.</p>
+<h5 id="app01lev3sec213">Motivation</h5>
+<p class="noindent">The goal is to ensure that the support aspect of the product is adequately specified.</p>
+<h5 id="app01lev3sec214">Considerations</h5>
+<p class="noindent">Consider the anticipated level of support, and which forms it might take. For example, a constraint might state that there is to be no printed manual. Alternatively, the product might need to be entirely self-supporting.</p>
+<h4 id="app01lev2sec59">14c. Adaptability Requirements</h4>
+<h5 id="app01lev3sec215">Content</h5>
+<p class="noindent">Describe other platforms or environments to which the product must be ported.</p>
+<h5 id="app01lev3sec216"><a id="page_451"></a>Motivation</h5>
+<p class="noindent">The goal is to publicize the client&#8217;s and users&#8217; expectations about the platforms on which the product will be able to run.</p>
+<h5 id="app01lev3sec217">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note37"></a><strong><em>The product is expected to run on iOS and Android.</em></strong></p>
+<p class="notepara"><strong><em>The product might eventually be sold in the Japanese market.</em></strong></p>
+<p class="notepara"><strong><em>The product is designed to run in offices, but we intend to have a version running in restaurant kitchens.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec218">Fit Criterion</h5>
+<p class="indenthangingB">&#8226; Specification of system software on which the product must operate</p>
+<p class="indenthangingB">&#8226; Specification of future environments in which the product is expected to operate</p>
+<p class="indenthangingB">&#8226; Time allowed to make the transition</p>
+<h5 id="app01lev3sec219">Considerations</h5>
+<p class="noindent">Question your marketing department to discover unstated assumptions that have been made about the portability of the product.</p>
+<h3 id="app01lev1sec22">15. Security Requirements</h3>
+<h4 id="app01lev2sec60">15a. Access Requirements</h4>
+<h5 id="app01lev3sec220">Content</h5>
+<p class="noindent">This part of the specification indicates who is authorized to access the product (both functionality and data), under which circumstances that access is granted, and to which parts of the product access is allowed.</p>
+<h5 id="app01lev3sec221">Motivation</h5>
+<p class="noindent">The goal is to understand the expectations for confidentiality aspects of the system.</p>
+<h5 id="app01lev3sec222">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note38"></a><strong><em>Only direct managers can see the personnel records of their staff.</em></strong></p>
+<p class="notepara"><strong><em>Only holders of a current security clearance can enter the building.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec223"><a id="page_452"></a>Fit Criterion</h5>
+<p class="indenthangingB">&#8226; Security standards to be complied with</p>
+<p class="indenthangingB">&#8226; User roles and/or names of people who have clearance to access specified data</p>
+<p class="indenthangingB">&#8226; User roles and/or names of people who have clearance to add, change, delete specified data</p>
+<h5 id="app01lev3sec224">Considerations</h5>
+<p class="noindent">Is there any data that management considers to be sensitive? Is there any data that low-level users do not want management to have access to? Are there any processes that might cause damage or might be used for personal gain? Are there any people who should not have access to the system?</p>
+<p class="indent">Avoid stating how you would design a solution to the security requirements&#8212;for instance, don&#8217;t specify a password system. Your aim here is to identify the security requirement; the design will flow from this requirement.</p>
+<p class="indent">Consider asking for help. Computer security is a highly specialized field, and one in which improperly qualified people have no business meddling. If your product has need of more than average security, we advise you to make use of a security consultant. Such consultants are not cheap, but the unhappy results of inadequate security can be even more expensive.</p>
+<h4 id="app01lev2sec61">15b. Integrity Requirements</h4>
+<h5 id="app01lev3sec225">Content</h5>
+<p class="noindent">This part specifies the required integrity of databases and other files, and of the product itself.</p>
+<h5 id="app01lev3sec226">Motivation</h5>
+<p class="noindent">The goals are twofold: (1) to understand the expectations for the integrity of the product&#8217;s data and (2) to specify what the product will do to ensure its integrity in the case of an unwanted happening such as attack from the outside or unintentional misuse by an authorized user.</p>
+<h5 id="app01lev3sec227">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note39"></a><strong><em>The product shall prevent incorrect data from being introduced.</em></strong></p>
+<p class="notepara"><strong><em>The product shall protect itself from intentional abuse.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec228">Considerations</h5>
+<p class="noindent">Organizations are relying more and more on their stored data. If this data should become corrupt or incorrect&#8212;or disappear&#8212;then it could be a fatal <a id="page_453"></a>blow to the organization. For example, almost half of small businesses go bankrupt after a fire destroys their computer systems. Integrity requirements are aimed at preventing complete loss, as well as corruption, of data and processes.</p>
+<h4 id="app01lev2sec62">15c. Privacy Requirements</h4>
+<h5 id="app01lev3sec229">Content</h5>
+<p class="noindent">This section specifies what the product has to do to ensure the privacy of individuals about whom it stores information. The product must also ensure that all laws related to privacy of an individual&#8217;s data are observed.</p>
+<h5 id="app01lev3sec230">Motivation</h5>
+<p class="noindent">The intention is to ensure that the product complies with the law, and to protect the individual privacy of your customers. Few people today look kindly on organizations that do not respect and protect their privacy.</p>
+<h5 id="app01lev3sec231">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note40"></a><strong><em>The product shall make its users aware of its information practices before collecting data from them.</em></strong></p>
+<p class="notepara"><strong><em>The product shall notify customers of changes to its information policy.</em></strong></p>
+<p class="notepara"><strong><em>The product shall reveal private information only in compliance with the organization&#8217;s information policy.</em></strong></p>
+<p class="notepara"><strong><em>The product shall protect private information in accordance with the relevant privacy laws and the organization&#8217;s information policy.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec232">Considerations</h5>
+<p class="noindent">Privacy issues may well have legal implications, and you are advised to consult with your organization&#8217;s legal department about the requirements to be written in this section.</p>
+<p class="indent">Consider which notices you must issue to your customers before collecting their personal information. Also, do you have to do anything to keep customers aware that you hold their personal information?</p>
+<p class="indent">Customers must always be in a position to give or withhold consent when their private data is collected or stored. Similarly, customers should be able to view any private data and, where appropriate, correct or ask for correction of the data.</p>
+<p class="indent">Also consider the integrity and security of private data&#8212;for example, when you are storing credit card information.</p>
+<h4 id="app01lev2sec63"><a id="page_454"></a>15d. Audit Requirements</h4>
+<h5 id="app01lev3sec233">Content</h5>
+<p class="noindent">This content specifies what the product has to do (usually retain records) to permit the required audit checks.</p>
+<h5 id="app01lev3sec234">Motivation</h5>
+<p class="noindent">The goal is to build a system that complies with the appropriate audit rules.</p>
+<h5 id="app01lev3sec235">Considerations</h5>
+<p class="noindent">This section may have legal implications. You are advised to seek the approval of your organization&#8217;s auditors regarding what you write here.</p>
+<p class="indent">You should also consider whether the product should retain information on who has used it. The intention is to provide security such that a user may not later deny having used the product or participated in some form of transaction using the product.</p>
+<h4 id="app01lev2sec64">15e. Immunity Requirements</h4>
+<h5 id="app01lev3sec236">Content</h5>
+<p class="noindent">These requirements indicate what the product has to do to protect itself from infection by unauthorized or undesirable software programs, such as viruses, worms, malware, spyware, and any other undesirable interference.</p>
+<h5 id="app01lev3sec237">Motivation</h5>
+<p class="noindent">The intention is to build a product that is as secure as possible from malicious interference.</p>
+<h5 id="app01lev3sec238">Considerations</h5>
+<p class="noindent">Each day brings more malevolence from the unknown, outside world. People buying software, or any other kind of product, expect that it can protect itself from outside interference.</p>
+<h3 id="app01lev1sec23">16. Cultural Requirements</h3>
+<h4 id="app01lev2sec65">16a. Cultural Requirements</h4>
+<h5 id="app01lev3sec239">Content</h5>
+<p class="noindent">This section contains requirements that are specific to the sociological factors that affect the acceptability of the product. If you are developing a product for foreign markets, then these requirements are particularly relevant.</p>
+<h5 id="app01lev3sec240"><a id="page_455"></a>Motivation</h5>
+<p class="noindent">The goal is to bring out in the open requirements that are difficult to discover because they are outside the cultural experience of the developers.</p>
+<h5 id="app01lev3sec241">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note41"></a><strong><em>The product shall not be offensive to religious or ethnic groups.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be able to distinguish between French, Italian, and British road-numbering systems.</em></strong></p>
+<p class="notepara"><strong><em>The product shall keep a record of public holidays for all countries in the European Union and for all states in the United States.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec242">Considerations</h5>
+<p class="noindent">Question whether the product is intended for a culture other than the one with which you are familiar. Ask whether people in other countries or in other types of organizations will use the product. Do these people have different habits, holidays, superstitions, or cultural norms that do not apply to your own culture? Are there colors, icons, measurement units, or words that have different meanings in another cultural environment? If your reaction to a requirement is &#8220;That&#8217;s rather odd/unusual/weird,&#8221; then likely you have a cultural requirement.</p>
+<h3 id="app01lev1sec24">17. Legal Requirements</h3>
+<h4 id="app01lev2sec66">17a. Compliance Requirements</h4>
+<h5 id="app01lev3sec243">Content</h5>
+<p class="noindent">This section consists of a statement specifying the legal requirements for this system.</p>
+<h5 id="app01lev3sec244">Motivation</h5>
+<p class="noindent">The intention is to comply with the law so as to avoid later delays, lawsuits, and legal fees.</p>
+<h5 id="app01lev3sec245">Example</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note42"></a><strong><em>Personal information shall be implemented so as to comply with the Data Protection Act.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec246">Fit Criterion</h5>
+<p class="noindent">Obtain a lawyer&#8217;s opinion that the product does not break any laws.</p>
+<h5 id="app01lev3sec247"><a id="page_456"></a>Considerations</h5>
+<p class="noindent">Consider consulting lawyers to help identify the legal requirements.</p>
+<p class="indent">Are there any copyrights or other intellectual property that must be protected? Conversely, do any competitors have copyrights on which you might be in danger of infringing?</p>
+<p class="indent">Is it a requirement that developers have not seen competitors&#8217; code or even have worked for competitors?</p>
+<p class="indent">The Sarbanes-Oxley (SOX) Act, the Health Insurance Portability and Accountability Act (HIPAA), and the Gramm-Leach-Bliley Act may have implications for you. Check with your company lawyer.</p>
+<p class="indent">Might any pending legislation affect the development of this system?</p>
+<p class="indent">Are there any aspects of criminal law you should consider?</p>
+<p class="indent">Have you considered the tax laws that affect your product?</p>
+<p class="indent">Are there any labor laws (e.g., working hours) relevant to your product?</p>
+<h4 id="app01lev2sec67">17b. Standards Requirements</h4>
+<h5 id="app01lev3sec248">Content</h5>
+<p class="noindent">This statement specifies applicable standards and references detailed standards descriptions. A standard does not refer to the law of the land&#8212;instead, think of it as an internal law imposed by your company or by your industry.</p>
+<h5 id="app01lev3sec249">Motivation</h5>
+<p class="noindent">The intention is to comply with standards so as to avoid later delays.</p>
+<h5 id="app01lev3sec250">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note43"></a><strong><em>The product shall comply with MilSpec standards.</em></strong></p>
+<p class="notepara"><strong><em>The product shall comply with insurance industry standards.</em></strong></p>
+<p class="notepara"><strong><em>The product shall be developed according to SSADM standard development steps.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec251">Fit Criterion</h5>
+<p class="noindent">Have the appropriate standard-keeper certify that the standard has been adhered to.</p>
+<h5 id="app01lev3sec252">Considerations</h5>
+<p class="noindent">It is not always apparent that there are applicable standards because their existence is often taken for granted. Consider the following:</p>
+<p class="indenthangingB">&#8226; Do any industry bodies have applicable standards?</p>
+<p class="indenthangingB"><a id="page_457"></a>&#8226; Does the industry have a code of practice, watchdog, or ombudsman?</p>
+<p class="indenthangingB">&#8226; Are there any special development steps for this type of product?</p>
+<h3 id="app01lev1sec25">Project Issues</h3>
+<p class="noindent"><a href="part0024.xhtml#app01lev1sec26">Sections 18</a>&#8211;<a href="part0024.xhtml#app01lev1sec35">27</a> deal with issues that must be faced if the requirements are to be met and the product is to become a reality. These sections also connect the requirements with the project activities that discover and progress the requirements. If you are using a consistent language for communicating requirements, then project managers can use the requirements as input to steering the project. The Volere requirements knowledge model (included with the download of version 16 of the template) provides the basis for a requirements common language by identifying classes of requirements knowledge and the associations between them. Each of the classes of knowledge is cross-referenced to sections in this template.</p>
+<h3 id="app01lev1sec26">18. Open Issues</h3>
+<p class="noindent">Open issues have been raised but do not yet have a conclusion.</p>
+<h5 id="app01lev3sec253">Content</h5>
+<p class="noindent">Provide a statement of factors that are uncertain and might make significant difference to the product.</p>
+<h5 id="app01lev3sec254">Motivation</h5>
+<p class="noindent">The goal is to bring uncertainty out in the open and provide objective input to risk analysis.</p>
+<h5 id="app01lev3sec255">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note44"></a><strong><em>Our investigation into whether the new version of the processor will be suitable for our application is not yet complete.</em></strong></p>
+<p class="notepara"><strong><em>The government is planning to change the rules about who is responsible for ice treatment on the motorways, but we do not know what those changes might be.</em></strong></p>
+<p class="notepara"><strong><em>The feasibility study to determine whether to use the Regional Weather Center&#8217;s online database is not yet complete. This issue affects how we should handle the weather data.</em></strong></p>
+<p class="notepara"><strong><em>Planned changes to working hours for drivers may affect the way that trucks are scheduled and the length of the routes that drivers are permitted to travel. The changes are still in the proposal stage; details will be available by the end of the year.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec256"><a id="page_458"></a>Considerations</h5>
+<p class="noindent">When you are probing around the user&#8217;s business, questions often come to the surface that cannot for the moment be answered. Similarly, as you are gathering the requirements for a future product, it may well be that your stakeholders are unsure of how the work should be done in the future. Have any issues bubbled up from the requirements-gathering process that have not yet been resolved? Have you heard of any changes that might occur in the other organizations or systems on your context diagram? Are there any legislative changes that might affect your system? Are there any rumors about your hardware or software suppliers that might have an impact?</p>
+<h5 id="app01lev3sec257">Form</h5>
+<p class="noindent">Provide a list of open issues containing the following data:</p>
+<p class="indenthangingB">&#8226; Cross-reference to affected requirements (business events, BUCs, PUCs, atomic requirements, dictionary definitions)</p>
+<p class="indenthangingB">&#8226; Summary of the issue</p>
+<p class="indenthangingB">&#8226; Stakeholders involved</p>
+<p class="indenthangingB">&#8226; Action</p>
+<p class="indenthangingB">&#8226; Resolution</p>
+<h3 id="app01lev1sec27">19. Off-the-Shelf Solutions</h3>
+<p class="noindent">This section looks at available solutions and summarizes their applicability to the requirements. This discussion is not intended to be a full feasibility study of the alternatives, but it should tell your client that you have considered some alternatives and determined how closely they match the requirements for the product.</p>
+<h4 id="app01lev2sec68">19a. Ready-Made Products</h4>
+<h5 id="app01lev3sec258">Content</h5>
+<p class="noindent">List the existing products that should be investigated as potential solutions. Reference any surveys that have been done on these products.</p>
+<h5 id="app01lev3sec259">Motivation</h5>
+<p class="noindent">The intention is to give consideration to whether a solution can be bought.</p>
+<h5 id="app01lev3sec260"><a id="page_459"></a>Considerations</h5>
+<p class="noindent">Could you buy something that already exists or is about to become available? It may not be possible at this stage to make this determination with a great deal of confidence, but any likely products should be listed here.</p>
+<p class="indent">Also consider whether some products must <em>not</em> be used.</p>
+<h4 id="app01lev2sec69">19b. Reusable Components</h4>
+<h5 id="app01lev3sec261">Content</h5>
+<p class="noindent">This section includes a description of the candidate components, either bought from outside or built by your company, that could be used by this project. List libraries that could be a source of components.</p>
+<h5 id="app01lev3sec262">Motivation</h5>
+<p class="noindent">Reuse, rather than reinvention, is the goal.</p>
+<h4 id="app01lev2sec70">19c. Products That Can Be Copied</h4>
+<h5 id="app01lev3sec263">Content</h5>
+<p class="noindent">List other similar products or parts of products that you can legally copy or easily modify.</p>
+<h5 id="app01lev3sec264">Motivation</h5>
+<p class="noindent">Reuse, rather than reinvention, is the goal.</p>
+<h5 id="app01lev3sec265">Example</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note45"></a><strong><em>Another electricity company has built a customer service system. Its hardware is different from ours, but we could buy its specification and cut our analysis effort by approximately 60 percent.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec266">Considerations</h5>
+<p class="noindent">While a ready-made solution may not exist, perhaps something, in its essence, is similar enough that you could copy, and possibly modify, it to better effect than starting from scratch. Note that this approach is potentially dangerous because it relies on the base system being of good quality.</p>
+<p class="indent">This question should always be answered. The act of answering it will force you to look at other existing solutions to similar problems.</p>
+<h5 id="app01lev3sec267"><a id="page_460"></a>Form</h5>
+<p class="noindent">For each of <a href="part0024.xhtml#app01lev2sec68">Sections 19a</a>, <a href="part0024.xhtml#app01lev2sec69">19b</a>, and <a href="part0024.xhtml#app01lev2sec70">19c</a>, identify the alternatives that you think are suitable. If your findings are preliminary, then say so. It is useful to add approximate costs, availability, time to implement, and other factors that may have a bearing on the decision.</p>
+<h3 id="app01lev1sec28">20. New Problems</h3>
+<h4 id="app01lev2sec71">20a. Effects on the Current Environment</h4>
+<h5 id="app01lev3sec268">Content</h5>
+<p class="noindent">This section describes how the new product will affect the current implementation environment. It should also cover things that the new product should <em>not</em> do.</p>
+<h5 id="app01lev3sec269">Motivation</h5>
+<p class="noindent">The intention is to discover early any potential conflicts that might otherwise not be realized until implementation time.</p>
+<h5 id="app01lev3sec270">Example</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note46"></a><strong><em>Any change to the scheduling system will affect the work of the engineers in the divisions and the work of the truck drivers.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec271">Considerations</h5>
+<p class="noindent">Is it possible that the new system might damage some existing system? Could people be displaced or otherwise affected by the new system?</p>
+<h5 id="app01lev3sec272">Form</h5>
+<p class="noindent">These issues require a study of the current environment. A model highlighting the effects of the change is a good way to make this information widely understandable.</p>
+<h4 id="app01lev2sec72">20b. Effects on the Installed Systems</h4>
+<h5 id="app01lev3sec273">Content</h5>
+<p class="noindent">This part includes a specification of the interfaces between new and existing systems.</p>
+<h5 id="app01lev3sec274">Motivation</h5>
+<p class="noindent">Very rarely is a new development intended to stand completely alone. Usually the new system must coexist with some older system. This question <a id="page_461"></a>forces you to look carefully at the existing system, examining it for potential conflicts with the new development.</p>
+<h5 id="app01lev3sec275">Form</h5>
+<p class="noindent">Provide a model identifying the interfaces between the new and existing systems supported by data dictionary definitions of the interfaces. The interfaces might also be supported by prototypes or sketches of format.</p>
+<h4 id="app01lev2sec73">20c. Potential User Problems</h4>
+<h5 id="app01lev3sec276">Content</h5>
+<p class="noindent">This section provides details of any adverse reaction that might be suffered by existing users.</p>
+<h5 id="app01lev3sec277">Motivation</h5>
+<p class="noindent">Sometimes existing users are using a product in such a way that they will suffer ill effects from the new system or feature. Identify any likely adverse user reactions, and determine whether we care about those reactions and what precautions we will take.</p>
+<h4 id="app01lev2sec74">20d. Limitations in the Anticipated Implementation Environment That May Inhibit the New Product</h4>
+<h5 id="app01lev3sec278">Content</h5>
+<p class="noindent">This section states any potential problems with the new automated technology or new ways of structuring the organization.</p>
+<h5 id="app01lev3sec279">Motivation</h5>
+<p class="noindent">The intention is to make early discovery of any potential conflicts that might otherwise not be realized until implementation time.</p>
+<h5 id="app01lev3sec280">Examples</h5>
+<div class="note1"><hr/>
+<p class="notepara"><a id="app01note47"></a><strong><em>The planned new server is not powerful enough to cope with our projected growth pattern.</em></strong></p>
+<p class="notepara"><strong><em>The size and weight of the new product do not fit into the physical environment.</em></strong></p>
+<p class="notepara"><strong><em>The power capabilities will not satisfy the new product&#8217;s projected consumption.</em></strong></p>
+<hr/></div>
+<h5 id="app01lev3sec281">Considerations</h5>
+<p class="noindent">This requires a study of the intended implementation environment.</p>
+<h4 id="app01lev2sec75"><a id="page_462"></a>20e. Follow-Up Problems</h4>
+<h5 id="app01lev3sec282">Content</h5>
+<p class="noindent">This part identifies situations that we might not be able to cope with.</p>
+<h5 id="app01lev3sec283">Motivation</h5>
+<p class="noindent">The goal is to guard against situations where the product might fail.</p>
+<h5 id="app01lev3sec284">Considerations</h5>
+<p class="noindent">Will we create a demand for our product that we are not able to service? Will the new system cause us to run afoul of laws that do not currently apply? Will the existing hardware cope with the anticipated demand?</p>
+<p class="indent">There are potentially hundreds of unwanted effects. It pays to answer this question very carefully.</p>
+<h3 id="app01lev1sec29">21. Tasks</h3>
+<p class="noindent">Which steps have to be taken to deliver the product? This section highlights the effort required to build the product, the steps needed to buy a solution, the amount of effort to modify and install a ready-made solution, and so on.</p>
+<h4 id="app01lev2sec76">21a. Project Planning</h4>
+<h5 id="app01lev3sec285">Content</h5>
+<p class="noindent">This section provides details of the life cycle and approach that will be used to deliver the product.</p>
+<h5 id="app01lev3sec286">Motivation</h5>
+<p class="noindent">The intention is to specify the approach that will be taken to deliver the product so that everyone has the same expectations.</p>
+<h5 id="app01lev3sec287">Considerations</h5>
+<p class="noindent">Depending on the maturity level of your process, the new product will be developed using your standard approach. However, some circumstances are unique to a particular product and will necessitate changes to your life cycle. While these considerations are not product requirements, they are needed if the product is to be successfully developed.</p>
+<p class="indent">If possible, attach an estimate of the time and resources needed for each task based on the requirements that you have specified. Attach your estimates to the events, use cases, and/or functional requirements that you specified in <a href="part0024.xhtml#app01lev1sec12">Sections 6</a>, <a href="part0024.xhtml#app01lev1sec14">8</a>, and <a href="part0024.xhtml#app01lev1sec15">9</a>.</p>
+<p class="indent"><a id="page_463"></a>Do not forget issues related to data conversion, user training, and cutover. These needs are usually ignored when projects set implementation dates.</p>
+<h5 id="app01lev3sec288">Form</h5>
+<p class="noindent">A high-level process diagram or a task list showing the tasks and the interfaces between them is a good way to communicate this information. Here you can also identify the strategy that you intend to use to maximize your potential for agility.</p>
+<h4 id="app01lev2sec77">21b. Planning of the Development Phases</h4>
+<h5 id="app01lev3sec289">Content</h5>
+<p class="noindent">This section specifies each phase of development and the components in the operating environment.</p>
+<h5 id="app01lev3sec290">Motivation</h5>
+<p class="noindent">The goal is to identify the phases necessary to implement the operating environment for the new system so that the implementation can be managed.</p>
+<h5 id="app01lev3sec291">Considerations</h5>
+<p class="noindent">Identify which hardware and other devices are necessary for each phase of the new system. This list may not be known at the time of the requirements process, as these devices may be decided at design time.</p>
+<h5 id="app01lev3sec292">Form</h5>
+<p class="noindent">This section usually consists of a mixture of diagrams and text. For each phase of the project, provide the following information:</p>
+<p class="indenthangingB">&#8226; Name of the phase</p>
+<p class="indenthangingB">&#8226; Value/benefit of delivery to the user</p>
+<p class="indenthangingB">&#8226; Required operational date</p>
+<p class="indenthangingB">&#8226; Operating environment components included</p>
+<p class="indenthangingB">&#8226; Functional requirements included</p>
+<p class="indenthangingB">&#8226; Non-functional requirements included</p>
+<h3 id="app01lev1sec30">22. Migration to the New Product</h3>
+<p class="noindent">When you install a new product, some things always have to be done before it can work successfully. For example, databases often have to be converted to a different format. There are usually new data to be collected, procedures <a id="page_464"></a>to be completed, and many other steps to be taken to ensure the successful transition to the new product.</p>
+<p class="indent">In many situations, the organization will run both the old product and the new product in parallel for some period of time until the new one has proved that it is functioning correctly.</p>
+<p class="indent">This section of the specification is where you identify the tasks necessary for the period of transition to the new product. It serves as input to the project planning process.</p>
+<h4 id="app01lev2sec78">22a. Requirements for Migration to the New Product</h4>
+<h5 id="app01lev3sec293">Content</h5>
+<p class="noindent">This section lists the conversion activities and provides a timetable for project implementation.</p>
+<h5 id="app01lev3sec294">Motivation</h5>
+<p class="noindent">The goal is to identify conversion tasks as input to the project planning process.</p>
+<h5 id="app01lev3sec295">Considerations</h5>
+<p class="noindent">Will you use a phased implementation to install the new system? If so, describe which requirements will be implemented by each of the major phases.</p>
+<p class="indent">Which kind of data conversion is necessary? Must special programs be written to transport data from an existing system to the new one? If so, describe the requirements for these programs here.</p>
+<p class="indent">Which kind of manual backup is needed while the new system is installed?</p>
+<p class="indent">When are each of the major components to be put in place? When are the phases of the implementation to be released?</p>
+<p class="indent">Is there a need to run the new product in parallel with the existing product?</p>
+<p class="indent">Will we need additional or different staff?</p>
+<p class="indent">Is any special effort needed to decommission the old product?</p>
+<p class="indent">This section is the timetable for implementation of the new system.</p>
+<h5 id="app01lev3sec296">Form</h5>
+<p class="noindent">A cross-reference between the development tasks, your project phases, and the product use cases and atomic requirements.</p>
+<h4 id="app01lev2sec79"><a id="page_465"></a>22b. Data That Must Be Modified or Translated for the New System</h4>
+<h5 id="app01lev3sec297">Content</h5>
+<p class="noindent">This section lists data translation tasks.</p>
+<h5 id="app01lev3sec298">Motivation</h5>
+<p class="noindent">The intention is to discover missing tasks that will affect the size and boundaries of the project.</p>
+<h5 id="app01lev3sec299">Considerations</h5>
+<p class="noindent">Every time you make an addition to your dictionary (see <a href="part0024.xhtml#app01lev1sec13">Section 7</a>), ask this question: Where is this data currently held, and will the new system affect that implementation?</p>
+<h5 id="app01lev3sec300">Form</h5>
+<p class="indenthangingB">&#8226; Description of the current technology that holds the data</p>
+<p class="indenthangingB">&#8226; Description of the new technology that will hold the data</p>
+<p class="indenthangingB">&#8226; Description of the data translation tasks</p>
+<p class="indenthangingB">&#8226; Foreseeable problems</p>
+<h3 id="app01lev1sec31">23. Risks</h3>
+<p class="noindent">All projects involve risk&#8212;namely, the risk that something will go wrong. Risk is not necessarily a bad thing, as no progress is ever made without taking some risk. Risk becomes a bad thing when the risks are ignored and they evolve into problems. Risk management entails assessing which risks are most likely to apply to the project, deciding a course of action if they become problems, and monitoring projects to give early warnings of risks becoming problems.</p>
+<h5 id="app01lev3sec301">Content</h5>
+<p class="noindent">This section of the specification contains a list of the most likely and the most serious risks for your project. For each risk, include the probability of it becoming a problem and any contingency plans.</p>
+<h5 id="app01lev3sec302">Motivation</h5>
+<p class="noindent">The intention is to discover and manage the risks.</p>
+<h5 id="app01lev3sec303"><a id="page_466"></a>Considerations</h5>
+<p class="noindent">Risks will undoubtedly change during the lifetime of a project. The better you understand the requirements, the better you can identify which risks are most serious for your project. Although the project manager determines how to manage the risks, the requirements specialists and developers provide input on new risks and help identify which risks are turning into problems.</p>
+<p class="indent">Use your knowledge of the requirements as input to discover which risks are most relevant to your project. Use the Volere requirements knowledge model (included with the download of version 16 of the template) as a trigger for identifying relevant risks.</p>
+<p class="indent">Another useful input for project management is the impact on the schedule, and/or the cost, if the risk does become a problem.</p>
+<p class="indent">As an alternative, you may prefer to identify the single largest risk&#8212;the showstopper. If this risk becomes a problem, then the project will definitely fail. Identifying a single risk in this way focuses attention on the single most critical area. Project efforts are then concentrated on not letting this risk become a problem.</p>
+<p class="indent">This book is not intended to be a thorough treatise on risk management, nor is this section of the requirements specification meant to be a substitute for proper risk management. The intention here is to assign risks to requirements and show clearly that requirements are not free&#8212;they carry a cost that can be expressed as an amount of money or time, and as a risk. Later, you can use this information if you need to make choices about which requirements should be given a higher priority.</p>
+<h5 id="app01lev3sec304">Form</h5>
+<p class="noindent">Use a risk list or log. Risk models as defined in the following source: DeMarco, Tom, and Timothy Lister. <em>Waltzing with Bears: Managing Risk on Software Projects.</em> Dorset House, 2003.</p>
+<p class="indent">For each risk, include the probability of that risk becoming a problem. Capers Jones&#8217;s <em>Assessment and Control of Software Risks</em> (Prentice-Hall, Englewood Cliffs, NJ, 1994) gives comprehensive lists of risks and their probabilities; you can use these lists as a starting point. For example, Jones cites the following risks as being the most serious:</p>
+<p class="indenthangingB">&#8226; Inaccurate metrics</p>
+<p class="indenthangingB">&#8226; Inadequate measurement</p>
+<p class="indenthangingB">&#8226; Excessive schedule pressure</p>
+<p class="indenthangingB">&#8226; Management malpractice</p>
+<p class="indenthangingB">&#8226; Inaccurate cost estimating</p>
+<p class="indenthangingB">&#8226; Silver bullet syndrome</p>
+<p class="indenthangingB"><a id="page_467"></a>&#8226; Creeping user requirements</p>
+<p class="indenthangingB">&#8226; Low quality</p>
+<p class="indenthangingB">&#8226; Low productivity</p>
+<p class="indenthangingB">&#8226; Cancelled projects</p>
+<h3 id="app01lev1sec32">24. Costs</h3>
+<p class="noindent">The other cost of requirements is the amount of money or effort that you have to spend building them into a product. Once the requirements specification is complete, you can use one of the estimating methods to assess the cost, expressing the result as a monetary amount or time to build.</p>
+<p class="indent">There is no best method to use when estimating costs. The important point is to create your estimates using metrics directly related to the requirements. If you have specified the requirements in the way we have described, you will have the following metrics:</p>
+<p class="indenthangingB">&#8226; Number of input and output flows on the work context</p>
+<p class="indenthangingB">&#8226; Number of business events</p>
+<p class="indenthangingB">&#8226; Number of product use cases</p>
+<p class="indenthangingB">&#8226; Number of functional requirements</p>
+<p class="indenthangingB">&#8226; Number of non-functional requirements</p>
+<p class="indenthangingB">&#8226; Number of requirements constraints</p>
+<p class="indenthangingB">&#8226; Number of function points</p>
+<p class="indent">The more detailed the work you do on your requirements, the more accurate your estimates will be. Your cost estimate comprises the amount of resources you estimate each type of deliverable will take to produce within your environment. You can create some very early cost estimates based on the work context. At that stage, your knowledge of the work will be general, and you should reflect this vagueness by making the cost estimate a range rather than a single figure. You can use these metrics as the basis for estimating the time, effort, and cost of building the product. First you need to determine what each of these metrics means within the environment in which you are building the product. For example, do you know how long it will take you to do all the work necessary to implement a product use case? If you do not, then you can take one of the use cases and benchmark it.</p>
+<p class="indent">As you increase your knowledge of the requirements, we suggest you try using function point counting&#8212;not because it is an inherently superior method, but because it is so widely accepted. So much is known about function point counting that it is possible to make easy comparisons with other products and other installations&#8217; productivity. For details on how to estimate <a id="page_468"></a>requirements effort and costs, refer to <a href="part0026.xhtml#app03">Appendix C</a>, Function Point Counting: A Simplified Introduction.</p>
+<p class="indent">At this stage, your client should be told what the product is likely to cost. You usually express this amount as the total cost to complete the product, but you may also find it advantageous to point out the cost of the requirements effort, or the costs of individual requirements.</p>
+<p class="indent">Whatever you do, do not leave the costs in the lap of hysterical optimism. Make sure that this section includes meaningful numbers based on tangible deliverables.</p>
+<h3 id="app01lev1sec33">25. User Documentation and Training</h3>
+<p class="noindent">This section specifies the user documentation that will be produced as part of the product-building effort. It is not the documentation itself, but rather a description of what must be produced. The reason for including this description is to establish your client&#8217;s expectations, and to give your usability people and your users the chance to assess whether the proposed documentation will be sufficient.</p>
+<h4 id="app01lev2sec80">25a. User Documentation Requirements</h4>
+<h5 id="app01lev3sec305">Content</h5>
+<p class="noindent">This section lists the user documentation to be supplied as part of the product. Be careful not to waste time defining anything that has already been defined. Bear in mind that the requirements&#8212;especially the product use cases, atomic requirements, and definitions of data&#8212;provide the input for the user documentation.</p>
+<h5 id="app01lev3sec306">Motivation</h5>
+<p class="noindent">The intention is to set expectations for the user manuals and to identify who will be responsible for creating them.</p>
+<h5 id="app01lev3sec307">Examples</h5>
+<p class="indenthangingB">&#8226; Technical specifications to accompany the product</p>
+<p class="indenthangingB">&#8226; User manuals</p>
+<p class="indenthangingB">&#8226; Service manuals (if not covered by the technical specification)</p>
+<p class="indenthangingB">&#8226; Emergency procedure manuals (e.g., the card found in airplanes)</p>
+<p class="indenthangingB">&#8226; Installation manuals</p>
+<h5 id="app01lev3sec308"><a id="page_469"></a>Considerations</h5>
+<p class="noindent">Which documents do you need to deliver, and to whom? Bear in mind that the answer to this question depends on your organizational procedures and roles.</p>
+<p class="indent">For each document, consider these issues:</p>
+<p class="indenthangingB">&#8226; The purpose of the document</p>
+<p class="indenthangingB">&#8226; The people who will use the document</p>
+<p class="indenthangingB">&#8226; Maintenance of the document</p>
+<p class="indent">Which level of documentation is expected? Will the users be involved in the production of the documentation? Who will be responsible for keeping the documentation up-to-date? Which form will the documentation take?</p>
+<p class="indent">Use the requirements that you have already specified as input to writing the user documentation. For example, you have defined all the terms used in the requirements, so then take advantage of this information and use the same definitions and dictionary in the user documentation. Use the product use case (PUC) scenarios as the core of describing how a user can do a particular task. If other people are writing the user documentation, then show them how they can use a lot of the work that has already been done as the basis for user manuals.</p>
+<h4 id="app01lev2sec81">25b. Training Requirements</h4>
+<h5 id="app01lev3sec309">Content</h5>
+<p class="noindent">This section describes the training needed by users of the product. Be careful not to waste time defining anything that has already been defined. Bear in mind that the requirements&#8212;especially the product use cases, atomic requirements, and definitions of data&#8212;provide the input for the user training.</p>
+<h5 id="app01lev3sec310">Motivation</h5>
+<p class="noindent">The goals are twofold: (1) to set expectations for the training and (2) to identify who is responsible for creating and providing that training.</p>
+<h5 id="app01lev3sec311">Considerations</h5>
+<p class="noindent">Which training will be necessary? Who will design the training? Who will provide the training? What are the plans for holding the training sessions?</p>
+<p class="indent">Use the requirements that you have already specified as input to designing the training. For example, you have specified what a PUC must do; use that PUC scenario or model as the basis for building training for the users who will be carrying out that task. Likewise, you have defined all the terms <a id="page_470"></a>used in the requirements, so take advantage of this information and use the same definitions and dictionary in the user training.</p>
+<h3 id="app01lev1sec34">26. Waiting Room</h3>
+<p class="noindent">The waiting room holds requirements that will not, for one reason or another, be part of the initial release of the product. If you are competent at gathering requirements, your users may often be inspired to think of more requirements than you can fit within the constraints of the project. While you may not want to include all of these requirements in the initial version of the product, neither do you want to lose them.</p>
+<p class="indent">If you are doing iterative development, then the waiting room serves as your backlog.</p>
+<h5 id="app01lev3sec312">Content</h5>
+<p class="noindent">This section may include any type of requirement at any level of detail.</p>
+<h5 id="app01lev3sec313">Motivation</h5>
+<p class="noindent">The goal is to capture all requirements, even though some will not be part of the current development. The waiting room ensures that good ideas are not lost and provides a way to manage a backlog.</p>
+<h5 id="app01lev3sec314">Considerations</h5>
+<p class="noindent">The requirements-discovery process often throws up requirements that are beyond the sophistication of, or time allowed for, the current release of the product. This section holds these requirements in waiting. The intention is to avoid stifling the creativity of your users and clients, by using a repository to retain future requirements. You are also managing expectations by making it clear that you take these requirements seriously, although they will not be part of the agreed-upon product.</p>
+<p class="indent">Many people use the waiting room as a way of planning future versions of the product. Each requirement in the waiting room is tagged with its intended version number. As a requirement progresses closer to implementation, then you can spend more time on it and add details such as the cost and benefit attached to that requirement.</p>
+<p class="indent">You might also prioritize the contents of your waiting room. &#8220;Low-hanging fruit&#8221;&#8212;requirements that provide a high benefit at a low cost of implementation&#8212;are the highest-ranking candidates for the next release. You would also give a high waiting room rank to requirements for which there is a pent-up demand. You can think of the waiting room as a way of managing your backlog.</p>
+<p class="indent"><a id="page_471"></a>The waiting room has a calming effect on everyone because it shows their ideas are being taken seriously. Your users and client know the requirements are not forgotten, but merely parked until it is time to review them and make decisions about whether they will be incorporated in the product.</p>
+<h3 id="app01lev1sec35">27. Ideas for Solutions</h3>
+<p class="noindent">Ideas for solutions are obviously not requirements, but it is impossible when gathering requirements not to get ideas for how they might be implemented. Rather than discarding the ideas or&#8212;even worse&#8212;writing them as if they are requirements, a practical idea is to simply set aside a section of your specification to hold these ideas. Record each one faithfully in this area, and then hand them over, along with the requirements, to your designer.</p>
+<h5 id="app01lev3sec315">Content</h5>
+<p class="noindent">This section includes any idea for a solution that you think is worth keeping for future consideration. It can take the form of rough notes, sketches, pointers to other documents, pointers to people, pointers to existing products, prototypes, and so on. The aim is to capture, with the least amount of effort, an idea to which you can return later.</p>
+<h5 id="app01lev3sec316">Motivation</h5>
+<p class="noindent">The intention is to make sure that good ideas are not lost, while keeping requirements separate from solutions.</p>
+<h5 id="app01lev3sec317">Considerations</h5>
+<p class="noindent">While you are gathering requirements, you will inevitably have solution ideas; this section offers a way to capture them. Bear in mind that this section will not necessarily be included in every document that you publish.</p>
+<h5 id="app01lev3sec318">Form</h5>
+<p class="noindent">The ideas for solutions are an ideal subject for a blog. This is, after all, the place for ideas, and blogs are a great place for creativity and building on one another&#8217;s ideas.</p>
+</body></html>

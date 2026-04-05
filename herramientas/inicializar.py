@@ -40,9 +40,8 @@ def _nombre_archivo(item) -> str:
     """Convierte un item del CAPITULO_MAP al nombre de archivo HTML."""
     if isinstance(item, int):
         return f'index_split_{item:03d}.html'
-    if isinstance(item, str) and not item.endswith(('.html', '.xhtml')):
-        return f'{item}.html'
-    return item
+    # Para este proyecto: el nombre es 'partNNNN' o 'cover_page' → buscar el xhtml
+    return item  # devolver el nombre base; buscar_original maneja la extensión
 
 
 def _buscar_original(nombre: str) -> Path | None:
@@ -73,7 +72,9 @@ def crear_capitulo(cap: str, indices: list, verificar: bool = False) -> None:
     n_parrs = 0
     archivos_copiados = []
 
-    for item in indices:
+    # Si indices es string (1 archivo por cap), tratarlo como lista de 1
+    items = [indices] if isinstance(indices, str) else indices
+    for item in items:
         nombre = _nombre_archivo(item)
         src = _buscar_original(nombre)
         if src:
