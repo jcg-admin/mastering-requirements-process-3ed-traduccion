@@ -1,62 +1,153 @@
 #!/usr/bin/env python3
 """
-inicializar.py  —  Crea directorios de capítulos tras definir CAPITULO_MAP
-===========================================================================
-Debe ejecutarse DESPUÉS de:
-  1. extraer.py       (extrae epub_extraido/)
-  2. Definir CAPITULO_MAP en _lib.py
+inicializar.py — Crea la estructura de capítulos siguiendo el patrón qemu/arc42
+=================================================================================
+Para cada capítulo en CAPITULO_MAP crea:
 
-Crea la estructura:
-  capitulos/
-    capNN/
-      fase0/ scripts/
-      fase1/ scripts/
-      fase2/ scripts/
-      fase3/ scripts/   ← aquí van los splits traducidos
-      fase4/ scripts/
-      fase5/ scripts/
+  capitulos/capNN/
+    fase0/
+      scripts/
+      <archivo_original>.html   ← copia del original desde epub_extraido/
+      FASE0_resultado.md        ← generado con métricas reales
+    fase1/scripts/
+    fase2/scripts/
+    fase3/scripts/
+    fase4/scripts/
+    fase5/scripts/
+
+Debe ejecutarse DESPUÉS de:
+  1. extraer.py  (llena epub_extraido/)
+  2. Definir CAPITULO_MAP en _lib.py
 
 Uso:
     python3 herramientas/inicializar.py
-    python3 herramientas/inicializar.py --verificar   # solo verificar
+    python3 herramientas/inicializar.py --verificar
 """
 
+import re
 import sys
 from pathlib import Path
+from datetime import date
 
-BASE    = Path(__file__).parent.parent
-CAP_DIR = BASE / 'capitulos'
+BASE     = Path(__file__).parent.parent
+CAP_DIR  = BASE / 'capitulos'
+EE_DIR   = BASE / 'epub_extraido'
 
 sys.path.insert(0, str(BASE / 'herramientas'))
+
+
+def _nombre_archivo(item) -> str:
+    """Convierte un item del CAPITULO_MAP al nombre de archivo HTML."""
+    if isinstance(item, int):
+        return f'index_split_{item:03d}.html'
+    if isinstance(item, str) and not item.endswith(('.html', '.xhtml')):
+        return f'{item}.html'
+    return item
+
+
+def _buscar_original(nombre: str) -> Path | None:
+    """Busca el archivo original en epub_extraido/ recursivamente."""
+    candidatos = list(EE_DIR.rglob(nombre))
+    if not candidatos:
+        stem = Path(nombre).stem
+        candidatos = (list(EE_DIR.rglob(f'{stem}.html'))
+                      + list(EE_DIR.rglob(f'{stem}.xhtml')))
+    return candidatos[0] if candidatos else None
+
+
+def crear_capitulo(cap: str, indices: list, verificar: bool = False) -> None:
+    import shutil
+
+    cap_dir = CAP_DIR / cap
+
+    for fase in range(6):
+        scripts_dir = cap_dir / f'fase{fase}' / 'scripts'
+        if not verificar:
+            scripts_dir.mkdir(parents=True, exist_ok=True)
+
+    if verificar:
+        return
+
+    # Copiar originales a fase0/
+    hoy = date.today().strftime('%Y-%m-%d')
+    n_parrs = 0
+    archivos_copiados = []
+
+    for item in indices:
+        nombre = _nombre_archivo(item)
+        src = _buscar_original(nombre)
+        if src:
+            dst = cap_dir / 'fase0' / nombre
+            shutil.copy2(src, dst)
+            archivos_copiados.append(nombre)
+            # Contar párrafos para la línea base
+            c = dst.read_text(encoding='utf-8', errors='replace')
+            n_parrs += len(re.findall(r'<p[ >]', c))
+        else:
+            print(f"    ADVERTENCIA: {nombre} no encontrado en epub_extraido/")
+
+    if not archivos_copiados:
+        return
+
+    # Crear FASE0_resultado.md con datos reales
+    archivos_str = ', '.join(archivos_copiados)
+    fase0_md = f"""\
+# FASE 0: Preparación y línea base
+# Capítulo: {cap}
+# Archivos: {archivos_str}
+# Fecha: {hoy}
+
+---
+
+## Línea base
+
+| Métrica | Valor |
+|---|---|
+| Archivos | {len(archivos_copiados)} |
+| Párrafos aproximados | {n_parrs} |
+
+## Checklist
+
+- [x] Original copiado a fase0/
+- [x] Línea base medida
+- [ ] Estructura analizada (FASE 1)
+- [ ] Términos identificados (FASE 2)
+- [ ] Traducción completada (FASE 3)
+- [ ] Validación PASS (FASE 4)
+- [ ] Resultados documentados (FASE 5)
+"""
+    (cap_dir / 'fase0' / 'FASE0_resultado.md').write_text(fase0_md, encoding='utf-8')
+    print(f"  {cap}: {len(archivos_copiados)} archivos copiados a fase0/  ({n_parrs} párrafos)")
+
 
 def main():
     from _lib import CAPITULO_MAP
 
     if not CAPITULO_MAP:
         print("ERROR: CAPITULO_MAP está vacío en _lib.py")
-        print("       Completarlo primero con la estructura real del epub")
+        print("       Completarlo con la estructura real del epub")
         sys.exit(1)
 
     verificar = '--verificar' in sys.argv
 
-    print(f"{'Verificando' if verificar else 'Creando'} estructura de {len(CAPITULO_MAP)} capítulos...")
+    print(f"{'Verificando' if verificar else 'Inicializando'} {len(CAPITULO_MAP)} capítulos...\n")
 
-    for cap in CAPITULO_MAP:
-        for fase in range(6):
-            d = CAP_DIR / cap / f'fase{fase}' / 'scripts'
-            if not verificar:
-                d.mkdir(parents=True, exist_ok=True)
-            estado = 'OK' if d.exists() else 'FALTA'
-            if not d.exists() or not verificar:
-                print(f"  {cap}/fase{fase}/scripts  {estado if verificar else 'creado'}")
+    for cap, indices in CAPITULO_MAP.items():
+        crear_capitulo(cap, indices, verificar)
 
     if not verificar:
-        print("\nEstructura creada.")
-        print("SIGUIENTE: iniciar FASE 0 por capítulo")
+        print()
+        print("Estructura creada. Cada capítulo tiene:")
+        print("  fase0/ — original copiado + FASE0_resultado.md + scripts/")
+        print("  fase1-5/ — scripts/")
+        print()
+        print("SIGUIENTE: revisar fase0/ de cada capítulo")
+        print("  python3 herramientas/validate.py --all  (comenzará a dar info)")
     else:
         caps_ok = sum(
             1 for cap in CAPITULO_MAP
-            if all((CAP_DIR/cap/f'fase{f}'/'scripts').exists() for f in range(6))
+            if all((CAP_DIR / cap / f'fase{f}' / 'scripts').exists()
+                   for f in range(6))
         )
         print(f"\n{caps_ok}/{len(CAPITULO_MAP)} capítulos con estructura completa")
 

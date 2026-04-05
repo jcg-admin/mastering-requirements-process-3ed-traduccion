@@ -1,5 +1,6 @@
 # Mastering the Requirements Process — Traducción EN→ES
-# Directorio: mastering-requirements-process-traduccion/
+# Edición: 3ra (2012/2014)
+# Directorio: mastering-requirements-process-3ed-traduccion/
 # Fecha inicio: 2026-04-04
 
 ---
@@ -15,7 +16,6 @@
 | Formato original | AZW3 (Kindle Format 8) |
 | Idioma original | Inglés |
 | Idioma destino | Español |
-| ISBN (aprox.) | 978-0-321-81574-3 |
 
 ---
 
@@ -23,11 +23,34 @@
 
 | Elemento | Estado |
 |---|---|
-| AZW3 original | PENDIENTE — debe subirse al sistema |
-| epub extraído | PENDIENTE — se genera al subir el AZW3 |
-| CAPITULO_MAP | PENDIENTE — se define tras extraer el epub |
-| Herramientas | LISTAS — adaptadas de proyectos anteriores |
+| AZW3 original | PENDIENTE — subir al sistema |
+| epub extraído | PENDIENTE — ejecutar extraer.py |
+| CAPITULO_MAP | PENDIENTE — definir en _lib.py tras extraer |
+| Herramientas | LISTAS |
+| Capítulos inicializados | PENDIENTE — ejecutar inicializar.py |
 | Traducción | NO INICIADA |
+
+---
+
+## Estructura de cada capítulo (patrón qemu/arc42)
+
+```
+capitulos/capNN/
+  fase0/
+    scripts/
+    chapNN.html           ← ORIGINAL EN (copia de epub_extraido/)
+    FASE0_resultado.md    ← métricas de línea base
+  fase1/scripts/          ← análisis de estructura
+  fase2/scripts/          ← análisis de términos
+  fase3/
+    scripts/              ← scripts de traducción por bloques
+    chapNN.html           ← TRADUCCIÓN ES (fuente de verdad)
+  fase4/scripts/          ← validación
+  fase5/scripts/          ← resultados
+```
+
+El archivo original de cada capítulo se copia a su `fase0/` propio.
+Eso permite trabajar el capítulo de forma autónoma sin depender de epub_extraido/.
 
 ---
 
@@ -37,61 +60,54 @@
 [1] Subir AZW3 → epub_original/
          ↓
 [2] python3 herramientas/extraer.py
-    → convierte AZW3 → epub (via librería mobi)
-    → extrae splits HTML + imágenes → epub_extraido/
-    → genera CAPITULO_MAP automáticamente
+    → convierte AZW3 → epub
+    → extrae splits + imágenes → epub_extraido/
+    → detecta capítulos del TOC
          ↓
-[3] Definir capitulos/ por capítulo
+[3] Definir CAPITULO_MAP en herramientas/_lib.py
          ↓
-[4] FASE 0: Análisis de estructura por capítulo
-[5] FASE 1: Extracción de términos clave
-[6] FASE 2: Traducción (split por split)
-    → detect.py → corrección → validate.py (por split)
+[4] python3 herramientas/inicializar.py
+    → crea capitulos/capNN/faseX/scripts/
+    → copia original de cada cap a su fase0/
+    → genera FASE0_resultado.md por cap
          ↓
-[7] python3 herramientas/ensamblar.py
-    → gate validate.py → version_completa/ → epub
+[5] Por capítulo (cap por cap):
+    FASE 1: Análisis de estructura HTML
+    FASE 2: Identificación de términos
+    FASE 3: Traducción (por bloques de ~15 párrafos)
+             → detect.py --cap capNN    (0 problemas P9/P7)
+             → validate.py --cap capNN  (PASS)
          ↓
-[8] python3 herramientas/verify_epub.py
+[6] python3 herramientas/ensamblar.py
+    → gate validate.py --all
+    → copia fase3/ → version_completa/
+    → genera epub
+         ↓
+[7] python3 herramientas/verify_epub.py *.epub
+    → E1-E7 PASS
 ```
 
 ---
 
 ## Notas sobre el formato AZW3
 
-El AZW3 (Kindle Format 8) es un formato propietario de Amazon.
-Se convierte a epub usando la librería `mobi` (Python):
+El AZW3 (Kindle Format 8) se convierte a epub con la librería `mobi`:
 
 ```python
 import mobi
 tempdir, epub_path = mobi.extract('libro.azw3')
-# epub_path apunta al epub generado en tempdir/mobi8/
 ```
 
-El epub generado puede tener una estructura distinta a epub producidos
-directamente por herramientas como Calibre. La extracción puede generar:
-- Una sola página HTML grande (mobi7) o
-- Múltiples splits (mobi8/KF8)
-
-Se preferirá la versión KF8 (epub con splits) si está disponible.
+La estructura resultante puede ser OEBPS/ o plana según el libro.
+Se determina al ejecutar `extraer.py`.
 
 ---
 
-## Diferencias clave vs proyectos anteriores
+## Diferencias con proyectos anteriores
 
-| Aspecto | arc42 | basiswissen | **mastering-requirements** |
-|---|---|---|---|
-| Formato original | epub | epub | **AZW3** |
-| Idioma orig | EN | DE | **EN** |
-| Estructura | 1 xhtml/cap | múltiples splits | **por determinar** |
-| Imágenes | OEBPS/Images/ | raíz plana | **por determinar** |
-
----
-
-## Pendientes antes de iniciar traducción
-
-1. Subir `Robertson_Mastering_Requirements_3ed.azw3` (o nombre equivalente)
-   al sistema como upload
-2. Ejecutar `python3 herramientas/extraer.py` para extraer el epub
-3. Revisar estructura del epub extraído
-4. Definir CAPITULO_MAP en `herramientas/_lib.py`
-5. Crear directorios de capítulos con `herramientas/inicializar.py`
+| Aspecto | arc42 | basiswissen | qemu | **mastering** |
+|---|---|---|---|---|
+| Formato orig | epub | epub | epub | **AZW3** |
+| Idioma | EN | DE | ZH | **EN** |
+| Estructura | 1 xhtml/cap | splits múltiples | 1 xhtml/cap | **por determinar** |
+| fase0/ | html+xhtml | FASE0_resultado | xhtml+scripts | **html+scripts** |
