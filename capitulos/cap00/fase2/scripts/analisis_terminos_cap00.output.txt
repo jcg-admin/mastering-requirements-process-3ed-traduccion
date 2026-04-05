@@ -1,0 +1,77 @@
+=================================================================
+FASE 2 — ANÁLISIS DE TERMINOLOGÍA: cap00 / cover_page.html
+=================================================================
+
+── 1. TEXTO COMPLETO EXTRAÍBLE ──
+  'Mastering the Requirements Process: Getting Requirements Right, Third Edition svg {padding: 0pt; margin:0pt} body { text-align: center; padding:0pt; margin: 0pt; }'
+
+── 2. ELEMENTO <title> ──
+  Texto completo: 'Mastering the Requirements Process: Getting Requirements Right, Third Edition'
+
+  Tokens del título:
+    [00] 'Mastering'
+    [01] 'the'
+    [02] 'Requirements'
+    [03] 'Process'
+    [04] 'Getting'
+    [05] 'Requirements'
+    [06] 'Right'
+    [07] 'Third'
+    [08] 'Edition'
+
+── 3. CLASIFICACIÓN DE TÉRMINOS ──
+
+  Token           Acción           Resultado / Razón
+  -------------- --------------- -----------------------------------
+  Mastering       TRADUCIR         Dominando
+  the             TRADUCIR         el
+  Requirements    CONSERVAR_EN     Requirements (término técnico central)
+  Process         TRADUCIR         Proceso
+  Getting         TRADUCIR         Obteniendo
+  Requirements    CONSERVAR_EN     Requirements (ídem)
+  Right           TRADUCIR         Correctos
+  Third           TRADUCIR         Tercera
+  Edition         TRADUCIR         Edición
+
+── 4. OPCIONES DE TRADUCCIÓN DEL TÍTULO ──
+
+  A — Traducción literal:
+    'Dominando el Proceso de Requisitos: Obteniendo los Requisitos Correctos, Tercera Edición'
+    → Fiel al original. 'Mastering' → 'Dominando' es la opción más directa.
+
+  B — Traducción adaptada:
+    'El Proceso de Requisitos: Guía para Obtener los Requisitos Correctos, Tercera Edición'
+    → 'Mastering' se neutraliza. Más natural pero pierde la fuerza del original.
+
+  C — Conservar título en inglés:
+    'Mastering the Requirements Process: Getting Requirements Right, Third Edition'
+    → Práctica común en libros técnicos. Mantiene reconocimiento del título original.
+
+  DECISIÓN ADOPTADA: Opción A — Traducción literal
+  Razón: La portada visual (imagen JPEG) no se modifica.
+         El <title> es solo metadata HTML — puede ser más libre.
+         Se adopta A para coherencia con el resto del proyecto.
+
+── 5. TÉRMINOS CONSERVADOS EN INGLÉS (del glosario) ──
+
+  'Requirements': Término técnico central del libro y del proceso Volere
+
+  NOTA: En el título HTML se decide TRADUCIR 'Requirements Process'
+  como 'Proceso de Requisitos' porque es metadata, no contenido.
+  En el cuerpo del libro (cap08+) 'Requirements' se conserva en inglés
+  según metodologia/CRITERIO_TERMINOS.md
+
+=================================================================
+RESUMEN PARA FASE 3
+=================================================================
+
+  Elemento    : <title>
+  Original EN : 'Mastering the Requirements Process: Getting Requirements Right, Third Edition'
+  Traducción  : 'Dominando el Proceso de Requisitos: Obteniendo los Requisitos Correctos, Tercera Edición'
+
+  Atributo    : xml:lang
+  Original    : en
+  Traducción  : es
+
+  Términos EN conservados en este archivo: 0
+  (Requirements en el <title> se traduce por ser metadata)
